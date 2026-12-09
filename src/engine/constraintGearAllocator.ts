@@ -252,6 +252,18 @@ export function allocateGearWithConstraints(
       .filter((s) => s?.owned);
     const maxDup = ownedForChar.reduce((m, s) => Math.max(m, s.dup), -1);
 
+    // 63C / 66C = sum of refinement scores on Weapon + Glove + Accessory
+    const g = assignedPerMember[idx];
+    const offenseGearScoreC =
+      (g['武器']?.refinementScore ?? 0) +
+      (g['手套']?.refinementScore ?? 0) +
+      (g['饰品']?.refinementScore ?? 0);
+
+    // 2026 Affinity gives +50% global Crit Rate; Crit Rate > 100% converts to Crit DMG
+    const totalCritWithAffinity = panel.critRate + 50;
+    const critOverflow = Math.max(0, totalCritWithAffinity - 100);
+    const effectiveCritDmgWithOverflow = Math.round((panel.critDmg + critOverflow) * 10) / 10;
+
     const defGap = Math.max(0, Math.round((spec.targetDef - panel.def) * 10) / 10);
     const mresGap = Math.max(0, Math.round((spec.targetMres - panel.mres) * 10) / 10);
 
@@ -260,8 +272,10 @@ export function allocateGearWithConstraints(
       character: char,
       ownedCostumesCount: ownedForChar.length,
       maxDup: maxDup >= 0 ? maxDup : 0,
-      assignedGear: assignedPerMember[idx],
+      assignedGear: g,
       panel,
+      offenseGearScoreC,
+      effectiveCritDmgWithOverflow,
       defMet: defGap === 0,
       mresMet: mresGap === 0,
       defGap,

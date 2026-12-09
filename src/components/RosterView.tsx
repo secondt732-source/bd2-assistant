@@ -223,19 +223,38 @@ export const RosterView: React.FC<Props> = ({
                               </button>
                             ))}
                           </div>
-                          {c.hasSpPotential && (
-                            <label className="flex items-center gap-1 text-[11px] font-medium text-emerald-700 cursor-pointer">
-                              <input
-                                type="checkbox"
-                                checked={st.spPotential}
-                                onChange={(e) =>
-                                  onUpdateCostumeState(c.id, { spPotential: e.target.checked })
-                                }
-                                className="accent-emerald-600"
-                              />
-                              减费潜能
-                            </label>
-                          )}
+                          <div className="flex items-center gap-2 flex-wrap">
+                            <div className="flex items-center gap-1">
+                              <span className="text-[11px] text-slate-400">爆发:</span>
+                              {([0, 1, 2, 3] as const).map((b) => (
+                                <button
+                                  key={b}
+                                  type="button"
+                                  onClick={() => onUpdateCostumeState(c.id, { burstLevel: b })}
+                                  className={`px-1.5 h-6 rounded-md text-[10px] font-semibold ${
+                                    (st.burstLevel ?? 0) === b
+                                      ? 'bg-rose-600 text-white'
+                                      : 'bg-white border border-slate-200 text-slate-500'
+                                  }`}
+                                >
+                                  B{b}
+                                </button>
+                              ))}
+                            </div>
+                            {c.hasSpPotential && (
+                              <label className="flex items-center gap-1 text-[11px] font-medium text-emerald-700 cursor-pointer">
+                                <input
+                                  type="checkbox"
+                                  checked={st.spPotential}
+                                  onChange={(e) =>
+                                    onUpdateCostumeState(c.id, { spPotential: e.target.checked })
+                                  }
+                                  className="accent-emerald-600"
+                                />
+                                减费潜能
+                              </label>
+                            )}
+                          </div>
                         </div>
                       )}
                     </div>

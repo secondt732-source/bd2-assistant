@@ -19,6 +19,7 @@ import {
   STAT_LABELS,
 } from '../types/bd2';
 import { allocateGearWithConstraints } from '../engine/constraintGearAllocator';
+import { TacticalGrid3x4 } from '../components/TacticalGrid3x4';
 
 interface Props {
   pvpMeta: PvpMetaData | null;
@@ -266,6 +267,15 @@ export const PvpPage: React.FC<Props> = ({
                   <Zap className="w-4 h-4 text-amber-600 shrink-0" />
                   {activeTeam.preemptive}
                 </div>
+              )}
+
+              {/* Embedded 3x4 Tactical Grid from GameKee battle-array */}
+              {activeTeam.battleFlow?.rounds?.[0] && (
+                <TacticalGrid3x4
+                  grid={activeTeam.battleFlow.rounds[0].grid}
+                  actionOrder={activeTeam.battleFlow.rounds[0].actionOrder}
+                  title="3×4 网格站位与 1→5 行动顺序（来自 GameKee 实时战阵）"
+                />
               )}
 
               {gearInventory.length === 0 && (

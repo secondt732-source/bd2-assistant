@@ -14,6 +14,46 @@
       "note": "MirVain的\n泳泰单驱散队（防守）\n大师日常挂机25胜率\nUT妈和光盾的虚无之星皮开先发制人！\n泳泰90，utm90双抗，沙拉90物抗，dj90魔抗，光盾90物抗\n沙拉没有泳装皮就换原皮，胜率会低一些\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n泰瑞丝：\n莎拉：\n贝那卡：\n光盾：\nUT妈：",
       "members": [
         {
+          "displayName": "神圣悠丝缇亚",
+          "characterName": "神圣悠丝缇亚",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "尤里",
+          "characterName": "尤里",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "黎维塔",
+          "characterName": "黎维塔",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "黛安娜",
+          "characterName": "黛安娜",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
           "displayName": "泰瑞丝",
           "characterName": "泰瑞丝",
           "targetDef": 0,
@@ -22,48 +62,147 @@
           "preferDps": false,
           "preferExWeapon": false,
           "requirementNote": "泳泰单驱散队（防守），大师日常挂机25胜率"
-        },
-        {
-          "displayName": "莎拉",
-          "characterName": "莎赫拉查德",
-          "targetDef": 90,
-          "targetMres": 0,
-          "preferHp": false,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "沙拉90物抗"
-        },
-        {
-          "displayName": "贝那卡",
-          "characterName": "贝那卡",
-          "targetDef": 0,
-          "targetMres": 90,
-          "preferHp": false,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "dj90魔抗"
-        },
-        {
-          "displayName": "光盾",
-          "characterName": "格兰希特",
-          "targetDef": 90,
-          "targetMres": 0,
-          "preferHp": false,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "UT妈和光盾的虚无之星皮开先发制人！，泳泰90"
-        },
-        {
-          "displayName": "UT妈",
-          "characterName": "奥利维尔",
-          "targetDef": 90,
-          "targetMres": 0,
-          "preferHp": false,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "UT妈和光盾的虚无之星皮开先发制人！，泳泰90"
         }
       ],
+      "battleFlow": {
+        "tempId": "820",
+        "spSetting": {
+          "total": 15,
+          "roundAdd": 0
+        },
+        "remark": "拐力非常非常足，低练也随便过，没有泳泰的换任意辅助就行",
+        "roundCount": 1,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              null,
+              null,
+              {
+                "pos": 2,
+                "characterName": "黎维塔",
+                "costumeName": "暗黑圣女",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              null,
+              {
+                "pos": 4,
+                "characterName": "尤里",
+                "costumeName": "回归偶像",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/231560.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "pos": 5,
+                "characterName": "神圣悠丝缇亚",
+                "costumeName": "找回的命运",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                "actionType": "skills",
+                "sp": 5
+              },
+              {
+                "pos": 6,
+                "characterName": "黛安娜",
+                "costumeName": "未知探究者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              null,
+              null,
+              null,
+              {
+                "pos": 10,
+                "characterName": "泰瑞丝",
+                "costumeName": "海边天使",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/426028.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "神圣悠丝缇亚",
+                "costumeName": "找回的命运",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                "actionType": "skills",
+                "sp": 5
+              },
+              {
+                "order": 2,
+                "characterName": "尤里",
+                "costumeName": "回归偶像",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/231560.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "order": 3,
+                "characterName": "黎维塔",
+                "costumeName": "暗黑圣女",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "order": 4,
+                "characterName": "黛安娜",
+                "costumeName": "未知探究者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 5,
+                "characterName": "泰瑞丝",
+                "costumeName": "海边天使",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/426028.webp",
+                "actionType": "skills",
+                "sp": 2
+              }
+            ]
+          }
+        ],
+        "requiredCostumes": [
+          {
+            "characterName": "黎维塔",
+            "costumes": [
+              "暗黑圣女"
+            ]
+          },
+          {
+            "characterName": "尤里",
+            "costumes": [
+              "回归偶像"
+            ]
+          },
+          {
+            "characterName": "神圣悠丝缇亚",
+            "costumes": [
+              "找回的命运"
+            ]
+          },
+          {
+            "characterName": "黛安娜",
+            "costumes": [
+              "未知探究者"
+            ]
+          },
+          {
+            "characterName": "泰瑞丝",
+            "costumes": [
+              "海边天使"
+            ]
+          }
+        ]
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_782/h_629/497891/2026/10/23/73142316mwsxonaz.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_628/497891/2026/10/23/87648363mwsxp2kh.png",
@@ -82,56 +221,195 @@
       "note": "MirVain的\n猫盾魅魔强攻队（进攻）\n日常挂机90胜率\n屁弓，风盾90双抗，章鱼，猫盾90魔抗纯血，魅魔140物抗\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n杰尼斯：\n鲁：\n魅魔：\n莱克莉丝：\n马莫尼勒：",
       "members": [
         {
-          "displayName": "杰尼斯",
-          "characterName": "杰尼斯",
-          "targetDef": 90,
-          "targetMres": 90,
-          "preferHp": false,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "屁弓，风盾90双抗"
-        },
-        {
-          "displayName": "鲁",
-          "characterName": "鲁",
-          "targetDef": 90,
-          "targetMres": 0,
-          "preferHp": false,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "猫盾魅魔强攻队（进攻），日常挂机90胜率"
-        },
-        {
-          "displayName": "魅魔",
-          "characterName": "伊柯利普斯",
-          "targetDef": 90,
-          "targetMres": 0,
-          "preferHp": false,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "猫盾魅魔强攻队（进攻），日常挂机90胜率"
-        },
-        {
-          "displayName": "莱克莉丝",
-          "characterName": "莱克莉丝",
-          "targetDef": 90,
-          "targetMres": 90,
-          "preferHp": false,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "风盾90双抗"
-        },
-        {
-          "displayName": "马莫尼勒",
-          "characterName": "马莫尼勒",
+          "displayName": "神圣悠丝缇亚",
+          "characterName": "神圣悠丝缇亚",
           "targetDef": 0,
-          "targetMres": 90,
-          "preferHp": true,
+          "targetMres": 0,
+          "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "章鱼，猫盾90魔抗纯血"
+          "requirementNote": ""
+        },
+        {
+          "displayName": "布莱德",
+          "characterName": "布莱德",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "泰瑞丝",
+          "characterName": "泰瑞丝",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "拉德尔",
+          "characterName": "拉德尔",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "黎维塔",
+          "characterName": "黎维塔",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
         }
       ],
+      "battleFlow": {
+        "tempId": "819",
+        "spSetting": {
+          "total": 0,
+          "roundAdd": 0
+        },
+        "remark": "",
+        "roundCount": 1,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              {
+                "pos": 0,
+                "characterName": "神圣悠丝缇亚",
+                "costumeName": "找回的命运",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                "actionType": "skills",
+                "sp": 5
+              },
+              {
+                "pos": 1,
+                "characterName": "布莱德",
+                "costumeName": "小公主",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/154009.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "pos": 2,
+                "characterName": "泰瑞丝",
+                "costumeName": "海边天使",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/426028.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "pos": 3,
+                "characterName": "拉德尔",
+                "costumeName": "草药猎人",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/242919.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "pos": 4,
+                "characterName": "黎维塔",
+                "costumeName": "暗黑圣女",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "神圣悠丝缇亚",
+                "costumeName": "找回的命运",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                "actionType": "skills",
+                "sp": 5
+              },
+              {
+                "order": 2,
+                "characterName": "布莱德",
+                "costumeName": "小公主",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/154009.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "order": 3,
+                "characterName": "泰瑞丝",
+                "costumeName": "海边天使",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/426028.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 4,
+                "characterName": "拉德尔",
+                "costumeName": "草药猎人",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/242919.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 5,
+                "characterName": "黎维塔",
+                "costumeName": "暗黑圣女",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                "actionType": "skills",
+                "sp": 1
+              }
+            ]
+          }
+        ],
+        "requiredCostumes": [
+          {
+            "characterName": "神圣悠丝缇亚",
+            "costumes": [
+              "找回的命运"
+            ]
+          },
+          {
+            "characterName": "布莱德",
+            "costumes": [
+              "小公主"
+            ]
+          },
+          {
+            "characterName": "泰瑞丝",
+            "costumes": [
+              "海边天使"
+            ]
+          },
+          {
+            "characterName": "拉德尔",
+            "costumes": [
+              "草药猎人"
+            ]
+          },
+          {
+            "characterName": "黎维塔",
+            "costumes": [
+              "暗黑圣女"
+            ]
+          }
+        ]
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_781/h_627/497891/2026/10/23/21247395mwsx4qdp.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_779/h_629/497891/2026/10/23/95790861mwsx53bu.png",
@@ -150,56 +428,195 @@
       "note": "MirVain的\n猫盾爱丽洁队（进攻）\n实测宗师二日常挂机97胜率\n猫盾90魔抗，屁弓90双抗，爱丽杰90魔抗有专武带专武，魅魔90物抗，洛琪希90双抗或者90物抗\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n鲁：\n杰尼斯：\n爱丽洁：\n魅魔：\n洛琪希：",
       "members": [
         {
-          "displayName": "鲁",
-          "characterName": "鲁",
+          "displayName": "黎维塔",
+          "characterName": "黎维塔",
           "targetDef": 0,
           "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "猫盾爱丽洁队（进攻），实测宗师二日常挂机97胜率"
+          "requirementNote": ""
         },
         {
-          "displayName": "杰尼斯",
-          "characterName": "杰尼斯",
-          "targetDef": 90,
-          "targetMres": 90,
-          "preferHp": false,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "屁弓90双抗"
-        },
-        {
-          "displayName": "爱丽洁",
-          "characterName": "爱丽洁",
+          "displayName": "泰瑞丝",
+          "characterName": "泰瑞丝",
           "targetDef": 0,
           "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "猫盾爱丽洁队（进攻），实测宗师二日常挂机97胜率"
+          "requirementNote": ""
         },
         {
-          "displayName": "魅魔",
-          "characterName": "伊柯利普斯",
-          "targetDef": 90,
+          "displayName": "提尔",
+          "characterName": "提尔",
+          "targetDef": 0,
           "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "魅魔90物抗"
+          "requirementNote": ""
         },
         {
-          "displayName": "洛琪希",
-          "characterName": "洛琪希",
-          "targetDef": 90,
-          "targetMres": 90,
+          "displayName": "布莱德",
+          "characterName": "布莱德",
+          "targetDef": 0,
+          "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "洛琪希90双抗或者90物抗"
+          "requirementNote": ""
+        },
+        {
+          "displayName": "悠丝缇亚",
+          "characterName": "悠丝缇亚",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
         }
       ],
+      "battleFlow": {
+        "tempId": "788",
+        "spSetting": {
+          "total": 0,
+          "roundAdd": 0
+        },
+        "remark": "",
+        "roundCount": 1,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              {
+                "pos": 0,
+                "characterName": "黎维塔",
+                "costumeName": "暗黑圣女",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "pos": 1,
+                "characterName": "泰瑞丝",
+                "costumeName": "海边天使",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/426028.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "pos": 2,
+                "characterName": "布莱德",
+                "costumeName": "小公主",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/154009.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "pos": 3,
+                "characterName": "悠丝缇亚",
+                "costumeName": "泳池派对",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/334601.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "pos": 4,
+                "characterName": "提尔",
+                "costumeName": "星光守护者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/25/715105.png",
+                "actionType": "skills",
+                "sp": 4
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "黎维塔",
+                "costumeName": "暗黑圣女",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "order": 2,
+                "characterName": "泰瑞丝",
+                "costumeName": "海边天使",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/426028.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 3,
+                "characterName": "提尔",
+                "costumeName": "星光守护者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/25/715105.png",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "order": 4,
+                "characterName": "布莱德",
+                "costumeName": "小公主",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/154009.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "order": 5,
+                "characterName": "悠丝缇亚",
+                "costumeName": "泳池派对",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/334601.webp",
+                "actionType": "skills",
+                "sp": 1
+              }
+            ]
+          }
+        ],
+        "requiredCostumes": [
+          {
+            "characterName": "黎维塔",
+            "costumes": [
+              "暗黑圣女"
+            ]
+          },
+          {
+            "characterName": "泰瑞丝",
+            "costumes": [
+              "海边天使"
+            ]
+          },
+          {
+            "characterName": "布莱德",
+            "costumes": [
+              "小公主"
+            ]
+          },
+          {
+            "characterName": "悠丝缇亚",
+            "costumes": [
+              "泳池派对"
+            ]
+          },
+          {
+            "characterName": "提尔",
+            "costumes": [
+              "星光守护者"
+            ]
+          }
+        ]
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_775/h_630/497891/2026/10/10/08588249mwa49kg4.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_774/h_626/497891/2026/10/10/12833515mwa49xux.png",
@@ -218,56 +635,195 @@
       "note": "MirVain的\n大魅魔强攻队（进攻）\n宗师2实测日常挂机91胜率\n沙拉90物抗（不能纯输出会被物抗光盾反死）按视频中的配，大魅魔90魔抗或者一件物抗一件魔抗，章鱼根据自己环境调整，90物抗90魔抗双90选一，赛尔3w2血90魔抗或者物抗，风盾双90或者65魔抗，90物抗。\n沙拉爆发2是必开的，不然第一回合会自动放技能\n莎拉：\n魅魔：\n章鱼：\n赛尔：\n莱克莉丝：",
       "members": [
         {
-          "displayName": "莎拉",
-          "characterName": "莎赫拉查德",
-          "targetDef": 90,
-          "targetMres": 0,
-          "preferHp": false,
-          "preferDps": true,
-          "preferExWeapon": false,
-          "requirementNote": "沙拉90物抗（不能纯输出会被物抗光盾反死）按视频中的配"
-        },
-        {
-          "displayName": "魅魔",
-          "characterName": "伊柯利普斯",
+          "displayName": "黎维塔",
+          "characterName": "黎维塔",
           "targetDef": 0,
           "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "大魅魔强攻队（进攻），宗师2实测日常挂机91胜率"
+          "requirementNote": ""
         },
         {
-          "displayName": "章鱼",
-          "characterName": "马莫尼勒",
-          "targetDef": 90,
-          "targetMres": 90,
-          "preferHp": false,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "章鱼根据自己环境调整，90物抗90魔抗双90选一"
-        },
-        {
-          "displayName": "赛尔",
-          "characterName": "赛尔",
+          "displayName": "泰瑞丝",
+          "characterName": "泰瑞丝",
           "targetDef": 0,
-          "targetMres": 90,
-          "preferHp": true,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "赛尔3w2血90魔抗或者物抗"
-        },
-        {
-          "displayName": "莱克莉丝",
-          "characterName": "莱克莉丝",
-          "targetDef": 90,
-          "targetMres": 90,
+          "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "风盾双90或者65魔抗"
+          "requirementNote": ""
+        },
+        {
+          "displayName": "提尔",
+          "characterName": "提尔",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "神圣悠丝缇亚",
+          "characterName": "神圣悠丝缇亚",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "布莱德",
+          "characterName": "布莱德",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
         }
       ],
+      "battleFlow": {
+        "tempId": "769",
+        "spSetting": {
+          "total": 0,
+          "roundAdd": 0
+        },
+        "remark": "",
+        "roundCount": 1,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              null,
+              null,
+              null,
+              {
+                "pos": 3,
+                "characterName": "黎维塔",
+                "costumeName": "暗黑圣女",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "pos": 4,
+                "characterName": "布莱德",
+                "costumeName": "小公主",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/154009.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "pos": 5,
+                "characterName": "神圣悠丝缇亚",
+                "costumeName": "找回的命运",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                "actionType": "skills",
+                "sp": 5
+              },
+              {
+                "pos": 6,
+                "characterName": "提尔",
+                "costumeName": "星光守护者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/25/715105.png",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "pos": 7,
+                "characterName": "泰瑞丝",
+                "costumeName": "海边天使",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/426028.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "黎维塔",
+                "costumeName": "暗黑圣女",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "order": 2,
+                "characterName": "泰瑞丝",
+                "costumeName": "海边天使",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/426028.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 3,
+                "characterName": "提尔",
+                "costumeName": "星光守护者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/25/715105.png",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "order": 4,
+                "characterName": "神圣悠丝缇亚",
+                "costumeName": "找回的命运",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                "actionType": "skills",
+                "sp": 5
+              },
+              {
+                "order": 5,
+                "characterName": "布莱德",
+                "costumeName": "小公主",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/154009.webp",
+                "actionType": "skills",
+                "sp": 4
+              }
+            ]
+          }
+        ],
+        "requiredCostumes": [
+          {
+            "characterName": "黎维塔",
+            "costumes": [
+              "暗黑圣女"
+            ]
+          },
+          {
+            "characterName": "布莱德",
+            "costumes": [
+              "小公主"
+            ]
+          },
+          {
+            "characterName": "神圣悠丝缇亚",
+            "costumes": [
+              "找回的命运"
+            ]
+          },
+          {
+            "characterName": "提尔",
+            "costumes": [
+              "星光守护者"
+            ]
+          },
+          {
+            "characterName": "泰瑞丝",
+            "costumes": [
+              "海边天使"
+            ]
+          }
+        ]
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_773/h_626/497891/2026/10/2/62003129mvz4c4u5.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_779/h_626/497891/2026/10/2/30595824mvz4ckgh.png",
@@ -336,6 +892,58 @@
           "requirementNote": "风盾双90或者90物抗"
         }
       ],
+      "battleFlow": {
+        "tempId": "762",
+        "spSetting": {
+          "total": 15,
+          "roundAdd": 4
+        },
+        "remark": "",
+        "roundCount": 2,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": []
+          },
+          {
+            "roundIndex": 2,
+            "turnLabel": "T3",
+            "extraAdd": 0,
+            "grid": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": []
+          }
+        ],
+        "requiredCostumes": []
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_781/h_627/497891/2026/9/27/64383445mvqak4uc.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_777/h_625/497891/2026/9/27/77364666mvqakkgm.png",
@@ -354,56 +962,195 @@
       "note": "MirVain的\n暗弓爱丽洁强攻队（进攻）\n宗师1日常挂机实测90胜率\n抗性选择黎伟塔90魔抗纯血，暗弓90魔抗，爱丽杰90物抗，屁弓90物抗纯输出，沙拉90物抗，沙拉可以替换小公主，火兔或者大范围角色\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n黎维塔：\n暗弓：\n爱丽洁：\n杰尼斯：\n莎拉：",
       "members": [
         {
-          "displayName": "黎维塔",
-          "characterName": "黎维塔",
+          "displayName": "墨菲亚",
+          "characterName": "墨菲亚",
           "targetDef": 0,
-          "targetMres": 90,
-          "preferHp": true,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "抗性选择黎伟塔90魔抗纯血"
-        },
-        {
-          "displayName": "暗弓",
-          "characterName": "艾瑞克",
-          "targetDef": 90,
           "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "暗弓爱丽洁强攻队（进攻），宗师1日常挂机实测90胜率"
+          "requirementNote": ""
         },
         {
-          "displayName": "爱丽洁",
-          "characterName": "爱丽洁",
-          "targetDef": 90,
+          "displayName": "米卡埃拉",
+          "characterName": "米卡埃拉",
+          "targetDef": 0,
           "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "暗弓爱丽洁强攻队（进攻），宗师1日常挂机实测90胜率"
+          "requirementNote": ""
         },
         {
-          "displayName": "杰尼斯",
-          "characterName": "杰尼斯",
-          "targetDef": 90,
-          "targetMres": 0,
-          "preferHp": false,
-          "preferDps": true,
-          "preferExWeapon": false,
-          "requirementNote": "屁弓90物抗纯输出"
-        },
-        {
-          "displayName": "莎拉",
-          "characterName": "莎赫拉查德",
-          "targetDef": 90,
+          "displayName": "内布利斯",
+          "characterName": "内布利斯",
+          "targetDef": 0,
           "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "沙拉90物抗"
+          "requirementNote": ""
+        },
+        {
+          "displayName": "莱维亚",
+          "characterName": "莱维亚",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "布莱德",
+          "characterName": "布莱德",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "沙拉可以替换小公主，火兔或者大范围角色"
         }
       ],
+      "battleFlow": {
+        "tempId": "757",
+        "spSetting": {
+          "total": 0,
+          "roundAdd": 0
+        },
+        "remark": "",
+        "roundCount": 1,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              {
+                "pos": 0,
+                "characterName": "墨菲亚",
+                "costumeName": "海滨度假",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/241047.webp",
+                "actionType": "skills",
+                "sp": 5
+              },
+              {
+                "pos": 1,
+                "characterName": "米卡埃拉",
+                "costumeName": "海边正义",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/144909.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "pos": 2,
+                "characterName": "内布利斯",
+                "costumeName": "松散的救生员",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/17/390267.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "pos": 3,
+                "characterName": "莱维亚",
+                "costumeName": "过热",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/883823.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "pos": 4,
+                "characterName": "布莱德",
+                "costumeName": "小公主",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/154009.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "墨菲亚",
+                "costumeName": "海滨度假",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/241047.webp",
+                "actionType": "skills",
+                "sp": 5
+              },
+              {
+                "order": 2,
+                "characterName": "米卡埃拉",
+                "costumeName": "海边正义",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/144909.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "order": 3,
+                "characterName": "内布利斯",
+                "costumeName": "松散的救生员",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/17/390267.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "order": 4,
+                "characterName": "莱维亚",
+                "costumeName": "过热",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/883823.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "order": 5,
+                "characterName": "布莱德",
+                "costumeName": "小公主",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/154009.webp",
+                "actionType": "skills",
+                "sp": 4
+              }
+            ]
+          }
+        ],
+        "requiredCostumes": [
+          {
+            "characterName": "墨菲亚",
+            "costumes": [
+              "海滨度假"
+            ]
+          },
+          {
+            "characterName": "米卡埃拉",
+            "costumes": [
+              "海边正义"
+            ]
+          },
+          {
+            "characterName": "内布利斯",
+            "costumes": [
+              "松散的救生员"
+            ]
+          },
+          {
+            "characterName": "莱维亚",
+            "costumes": [
+              "过热"
+            ]
+          },
+          {
+            "characterName": "布莱德",
+            "costumes": [
+              "小公主"
+            ]
+          }
+        ]
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_776/h_623/497891/2026/9/26/65937322mvop1ga0.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_779/h_626/497891/2026/9/26/84431298mvop1u26.png",
@@ -462,6 +1209,58 @@
           "requirementNote": "黎伟塔90物抗纯血"
         }
       ],
+      "battleFlow": {
+        "tempId": "756",
+        "spSetting": {
+          "total": 0,
+          "roundAdd": 0
+        },
+        "remark": "",
+        "roundCount": 2,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": []
+          },
+          {
+            "roundIndex": 2,
+            "turnLabel": "T3",
+            "extraAdd": 0,
+            "grid": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": []
+          }
+        ],
+        "requiredCostumes": []
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_629/497891/2026/9/26/37754064mvoov2zw.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_624/497891/2026/9/26/96654591mvoovovi.png",
@@ -480,56 +1279,164 @@
       "note": "b站MirVain的\n爆发ut闪避队（进攻）\n卫冕阵容 全分段胜率85到90多之间\nutm开先发\n，抗性要求猫盾90物抗纯血或者全部百分比血量（装备最好是2个数值加一百分比），屁弓双90，utm90物抗，ut90魔抗其他叠攻击，沙拉120物抗其他叠魔法\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\nUT：\n鲁：\n莎拉：\n杰尼斯：\nUT妈：",
       "members": [
         {
-          "displayName": "UT",
-          "characterName": "悠丝缇亚",
-          "targetDef": 90,
+          "displayName": "提尔",
+          "characterName": "提尔",
+          "targetDef": 0,
           "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "爆发ut闪避队（进攻），卫冕阵容 全分段胜率85到90多之间"
+          "requirementNote": ""
         },
         {
-          "displayName": "鲁",
-          "characterName": "鲁",
-          "targetDef": 90,
-          "targetMres": 0,
-          "preferHp": true,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "抗性要求猫盾90物抗纯血或者全部百分比血量（装备最好是2个数值加一百分比）"
-        },
-        {
-          "displayName": "莎拉",
-          "characterName": "莎赫拉查德",
-          "targetDef": 120,
+          "displayName": "黎维塔",
+          "characterName": "黎维塔",
+          "targetDef": 0,
           "targetMres": 0,
           "preferHp": false,
-          "preferDps": true,
+          "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "沙拉120物抗其他叠魔法"
+          "requirementNote": ""
         },
         {
-          "displayName": "杰尼斯",
-          "characterName": "杰尼斯",
-          "targetDef": 90,
-          "targetMres": 90,
+          "displayName": "拉德尔",
+          "characterName": "拉德尔",
+          "targetDef": 0,
+          "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "屁弓双90"
+          "requirementNote": ""
         },
         {
-          "displayName": "UT妈",
-          "characterName": "奥利维尔",
-          "targetDef": 90,
+          "displayName": "内布利斯",
+          "characterName": "内布利斯",
+          "targetDef": 0,
           "targetMres": 0,
-          "preferHp": true,
+          "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "utm开先发，抗性要求猫盾90物抗纯血或者全部百分比血量（装备最好是2个数值加一百分比）"
+          "requirementNote": ""
         }
       ],
+      "battleFlow": {
+        "tempId": "716",
+        "spSetting": {
+          "total": 0,
+          "roundAdd": 0
+        },
+        "remark": "",
+        "roundCount": 1,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              null,
+              null,
+              null,
+              null,
+              {
+                "pos": 4,
+                "characterName": "提尔",
+                "costumeName": "星光守护者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/25/715105.png",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "pos": 5,
+                "characterName": "内布利斯",
+                "costumeName": "新进员工",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/17/952472.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              null,
+              {
+                "pos": 7,
+                "characterName": "黎维塔",
+                "costumeName": "暗黑圣女",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              null,
+              {
+                "pos": 9,
+                "characterName": "拉德尔",
+                "costumeName": "霍尔蒙克斯",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/574083.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              null,
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "提尔",
+                "costumeName": "星光守护者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/25/715105.png",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "order": 2,
+                "characterName": "黎维塔",
+                "costumeName": "暗黑圣女",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "order": 3,
+                "characterName": "拉德尔",
+                "costumeName": "霍尔蒙克斯",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/574083.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "order": 4,
+                "characterName": "内布利斯",
+                "costumeName": "新进员工",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/17/952472.webp",
+                "actionType": "skills",
+                "sp": 3
+              }
+            ]
+          }
+        ],
+        "requiredCostumes": [
+          {
+            "characterName": "提尔",
+            "costumes": [
+              "星光守护者"
+            ]
+          },
+          {
+            "characterName": "内布利斯",
+            "costumes": [
+              "新进员工"
+            ]
+          },
+          {
+            "characterName": "黎维塔",
+            "costumes": [
+              "暗黑圣女"
+            ]
+          },
+          {
+            "characterName": "拉德尔",
+            "costumes": [
+              "霍尔蒙克斯"
+            ]
+          }
+        ]
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_785/h_625/497891/2026/9/9/92053023mv0ngljg.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_627/497891/2026/9/9/86915874mv0nhr7g.png",
@@ -548,48 +1455,48 @@
       "note": "b站MirVain的\n新6sp防守队（防守）\nUT妈和光盾偶像皮开先发！\n这个队伍\n适合防没有猫盾的双嘲讽\n，黎伟塔90物抗纯血，暗弓90魔抗，utm90物抗，艾瑞克90物抗，光盾根据自己当前环境选择，艾瑞克可以换泳装沙拉或者尤里\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n艾瑞克：\n暗弓:\n黎维塔：\nUT妈：\n光盾：",
       "members": [
         {
-          "displayName": "艾瑞克",
-          "characterName": "艾瑞克",
+          "displayName": "厄尔比斯",
+          "characterName": "厄尔比斯",
           "targetDef": 0,
-          "targetMres": 90,
-          "preferHp": false,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "暗弓90魔抗"
-        },
-        {
-          "displayName": "暗弓",
-          "characterName": "艾瑞克",
-          "targetDef": 0,
-          "targetMres": 90,
-          "preferHp": false,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "暗弓90魔抗"
-        },
-        {
-          "displayName": "黎维塔",
-          "characterName": "黎维塔",
-          "targetDef": 90,
           "targetMres": 0,
-          "preferHp": true,
+          "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "黎伟塔90物抗纯血"
+          "requirementNote": ""
         },
         {
-          "displayName": "UT妈",
+          "displayName": "海伦娜",
+          "characterName": "海伦娜",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "泰瑞丝",
+          "characterName": "泰瑞丝",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "芮彼泰雅",
+          "characterName": "芮彼泰雅",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "奥利维尔",
           "characterName": "奥利维尔",
-          "targetDef": 0,
-          "targetMres": 0,
-          "preferHp": false,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "UT妈和光盾偶像皮开先发！，这个队伍"
-        },
-        {
-          "displayName": "光盾",
-          "characterName": "格兰希特",
           "targetDef": 0,
           "targetMres": 0,
           "preferHp": false,
@@ -598,6 +1505,145 @@
           "requirementNote": "UT妈和光盾偶像皮开先发！，这个队伍"
         }
       ],
+      "battleFlow": {
+        "tempId": "690",
+        "spSetting": {
+          "total": 15,
+          "roundAdd": 4
+        },
+        "remark": "",
+        "roundCount": 1,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              null,
+              null,
+              {
+                "pos": 2,
+                "characterName": "厄尔比斯",
+                "costumeName": "救赎之手",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/971885.png",
+                "actionType": "skills",
+                "sp": 2
+              },
+              null,
+              {
+                "pos": 4,
+                "characterName": "奥利维尔",
+                "costumeName": "堕落之翼",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/17/321473.png",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "pos": 5,
+                "characterName": "芮彼泰雅",
+                "costumeName": "贪婪之星",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/957254.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "pos": 6,
+                "characterName": "泰瑞丝",
+                "costumeName": "保健部",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/589868.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              null,
+              null,
+              null,
+              {
+                "pos": 10,
+                "characterName": "海伦娜",
+                "costumeName": "B级偶像",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "厄尔比斯",
+                "costumeName": "救赎之手",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/971885.png",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 2,
+                "characterName": "海伦娜",
+                "costumeName": "B级偶像",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "order": 3,
+                "characterName": "泰瑞丝",
+                "costumeName": "保健部",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/589868.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "order": 4,
+                "characterName": "芮彼泰雅",
+                "costumeName": "贪婪之星",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/957254.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 5,
+                "characterName": "奥利维尔",
+                "costumeName": "堕落之翼",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/17/321473.png",
+                "actionType": "skills",
+                "sp": 1
+              }
+            ]
+          }
+        ],
+        "requiredCostumes": [
+          {
+            "characterName": "厄尔比斯",
+            "costumes": [
+              "救赎之手"
+            ]
+          },
+          {
+            "characterName": "奥利维尔",
+            "costumes": [
+              "堕落之翼"
+            ]
+          },
+          {
+            "characterName": "芮彼泰雅",
+            "costumes": [
+              "贪婪之星"
+            ]
+          },
+          {
+            "characterName": "泰瑞丝",
+            "costumes": [
+              "保健部"
+            ]
+          },
+          {
+            "characterName": "海伦娜",
+            "costumes": [
+              "B级偶像"
+            ]
+          }
+        ]
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_776/h_624/497891/2026/8/30/56634049munqzc4d.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_773/h_622/497891/2026/8/30/86074679munr7gfo.png",
@@ -616,56 +1662,245 @@
       "note": "b站MirVain的\n新版黎维塔强攻队（进攻）\n抗性选择黎伟塔90物抗纯血，屁弓90双抗，爱丽杰90魔抗，暗弓90魔抗，风盾90双抗\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n杰尼斯：\n黎维塔：\n爱丽洁：\n莱克莉丝：\n暗弓：",
       "members": [
         {
-          "displayName": "杰尼斯",
-          "characterName": "杰尼斯",
-          "targetDef": 90,
-          "targetMres": 90,
-          "preferHp": false,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "屁弓90双抗"
-        },
-        {
-          "displayName": "黎维塔",
-          "characterName": "黎维塔",
-          "targetDef": 90,
+          "displayName": "格兰希特",
+          "characterName": "格兰希特",
+          "targetDef": 0,
           "targetMres": 0,
-          "preferHp": true,
+          "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "新版黎维塔强攻队（进攻），抗性选择黎伟塔90物抗纯血"
+          "requirementNote": ""
         },
         {
-          "displayName": "爱丽洁",
-          "characterName": "爱丽洁",
+          "displayName": "艾莉丝",
+          "characterName": "艾莉丝",
           "targetDef": 0,
-          "targetMres": 90,
+          "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "爱丽杰90魔抗"
+          "requirementNote": ""
         },
         {
-          "displayName": "莱克莉丝",
-          "characterName": "莱克莉丝",
-          "targetDef": 90,
-          "targetMres": 90,
-          "preferHp": false,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "风盾90双抗"
-        },
-        {
-          "displayName": "暗弓",
-          "characterName": "艾瑞克",
+          "displayName": "达丽安",
+          "characterName": "达丽安",
           "targetDef": 0,
-          "targetMres": 90,
+          "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "暗弓90魔抗"
+          "requirementNote": ""
+        },
+        {
+          "displayName": "神圣悠丝缇亚",
+          "characterName": "神圣悠丝缇亚",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
         }
       ],
+      "battleFlow": {
+        "tempId": "686",
+        "spSetting": {
+          "total": 0,
+          "roundAdd": 0
+        },
+        "remark": "",
+        "roundCount": 2,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              {
+                "pos": 0,
+                "characterName": "格兰希特",
+                "costumeName": "恶作剧幽灵",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/9/23/470909.png",
+                "actionType": "skills",
+                "sp": 5
+              },
+              {
+                "pos": 1,
+                "characterName": "艾莉丝",
+                "costumeName": "只属于你的猫咪",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/931960.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "pos": 2,
+                "characterName": "达丽安",
+                "costumeName": "启示之梦",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/29/215120.png",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "pos": 3,
+                "characterName": "神圣悠丝缇亚",
+                "costumeName": "找回的命运",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                "actionType": "skills",
+                "sp": 5
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "格兰希特",
+                "costumeName": "恶作剧幽灵",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/9/23/470909.png",
+                "actionType": "skills",
+                "sp": 5
+              },
+              {
+                "order": 2,
+                "characterName": "艾莉丝",
+                "costumeName": "只属于你的猫咪",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/931960.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "order": 3,
+                "characterName": "达丽安",
+                "costumeName": "启示之梦",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/29/215120.png",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "order": 4,
+                "characterName": "神圣悠丝缇亚",
+                "costumeName": "找回的命运",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                "actionType": "skills",
+                "sp": 5
+              }
+            ]
+          },
+          {
+            "roundIndex": 2,
+            "turnLabel": "T3",
+            "extraAdd": 0,
+            "grid": [
+              {
+                "pos": 0,
+                "characterName": "格兰希特",
+                "costumeName": "恶作剧幽灵",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/9/23/470909.png",
+                "actionType": "skills",
+                "sp": 5
+              },
+              {
+                "pos": 1,
+                "characterName": "艾莉丝",
+                "costumeName": "只属于你的猫咪",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/931960.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "pos": 2,
+                "characterName": "达丽安",
+                "costumeName": "启示之梦",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/29/215120.png",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "pos": 3,
+                "characterName": "神圣悠丝缇亚",
+                "costumeName": "找回的命运",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                "actionType": "skills",
+                "sp": 5
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "格兰希特",
+                "costumeName": "恶作剧幽灵",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/9/23/470909.png",
+                "actionType": "skills",
+                "sp": 5
+              },
+              {
+                "order": 2,
+                "characterName": "艾莉丝",
+                "costumeName": "只属于你的猫咪",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/931960.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "order": 3,
+                "characterName": "达丽安",
+                "costumeName": "启示之梦",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/29/215120.png",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "order": 4,
+                "characterName": "神圣悠丝缇亚",
+                "costumeName": "找回的命运",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                "actionType": "skills",
+                "sp": 5
+              }
+            ]
+          }
+        ],
+        "requiredCostumes": [
+          {
+            "characterName": "格兰希特",
+            "costumes": [
+              "恶作剧幽灵"
+            ]
+          },
+          {
+            "characterName": "艾莉丝",
+            "costumes": [
+              "只属于你的猫咪"
+            ]
+          },
+          {
+            "characterName": "达丽安",
+            "costumes": [
+              "启示之梦"
+            ]
+          },
+          {
+            "characterName": "神圣悠丝缇亚",
+            "costumes": [
+              "找回的命运"
+            ]
+          }
+        ]
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_775/h_625/497891/2026/8/29/70000246mumbmxbv.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_776/h_624/497891/2026/8/29/29859802mumbnwhw.png",
@@ -684,14 +1919,24 @@
       "note": "b站MirVain的\n6SP防守队（防守）\nUT妈和光盾偶像皮开先发！\n爱丽杰90物抗，dj90魔抗，屁弓双90，光盾根据当前环境自行选择，屁弓可以替换任意3sp角色，例如章鱼\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n爱丽洁：\n杰尼斯：\nDJ：\n光盾：\nUT妈：",
       "members": [
         {
-          "displayName": "爱丽洁",
-          "characterName": "爱丽洁",
-          "targetDef": 90,
+          "displayName": "芮彼泰雅",
+          "characterName": "芮彼泰雅",
+          "targetDef": 0,
           "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "爱丽杰90物抗"
+          "requirementNote": ""
+        },
+        {
+          "displayName": "黎维塔",
+          "characterName": "黎维塔",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
         },
         {
           "displayName": "杰尼斯",
@@ -704,36 +1949,718 @@
           "requirementNote": "屁弓双90"
         },
         {
-          "displayName": "DJ",
-          "characterName": "贝那卡",
+          "displayName": "黛安娜",
+          "characterName": "黛安娜",
           "targetDef": 0,
-          "targetMres": 90,
-          "preferHp": false,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "dj90魔抗"
-        },
-        {
-          "displayName": "光盾",
-          "characterName": "格兰希特",
-          "targetDef": 90,
           "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "UT妈和光盾偶像皮开先发！，爱丽杰90物抗"
+          "requirementNote": ""
         },
         {
-          "displayName": "UT妈",
-          "characterName": "奥利维尔",
-          "targetDef": 90,
+          "displayName": "威廉明娜",
+          "characterName": "威廉明娜",
+          "targetDef": 0,
           "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "UT妈和光盾偶像皮开先发！，爱丽杰90物抗"
+          "requirementNote": ""
         }
       ],
+      "battleFlow": {
+        "tempId": "645",
+        "spSetting": {
+          "total": 15,
+          "roundAdd": 7
+        },
+        "remark": "",
+        "roundCount": 8,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              {
+                "pos": 9,
+                "characterName": "艾莉丝",
+                "costumeName": "受祝福的冒险家",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/94052.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              null,
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "芮彼泰雅",
+                "costumeName": "贪婪之星",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/957254.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 2,
+                "characterName": "黎维塔",
+                "costumeName": "暗黑圣女",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "order": 3,
+                "characterName": "杰尼斯",
+                "costumeName": "罗宾汉",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/250182.webp",
+                "actionType": "skills",
+                "sp": 0
+              },
+              {
+                "order": 4,
+                "characterName": "黛安娜",
+                "costumeName": "未知探究者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 5,
+                "characterName": "威廉明娜",
+                "costumeName": "水上乐园女王",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/827858.png",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "order": 6,
+                "characterName": "席比雅",
+                "costumeName": "剑后",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/269502.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "order": 7,
+                "characterName": "艾莉丝",
+                "costumeName": "受祝福的冒险家",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/94052.webp",
+                "actionType": "skills",
+                "sp": 3
+              }
+            ]
+          },
+          {
+            "roundIndex": 2,
+            "turnLabel": "T3",
+            "extraAdd": 8,
+            "grid": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "芮彼泰雅",
+                "costumeName": "纯白祝福",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 2,
+                "characterName": "黎维塔",
+                "costumeName": "温泉管理员",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/432621.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 3,
+                "characterName": "杰尼斯",
+                "costumeName": "水上守护者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/3/120508.png",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 4,
+                "characterName": "黛安娜",
+                "costumeName": "未知探究者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                "actionType": "damage",
+                "sp": 2
+              },
+              {
+                "order": 5,
+                "characterName": "艾莉丝",
+                "costumeName": "只属于你的猫咪",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/931960.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "order": 6,
+                "characterName": "威廉明娜",
+                "costumeName": "钢铁君主",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/3/10/963211.png",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "order": 7,
+                "characterName": "席比雅",
+                "costumeName": "比基尼特工",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/7/14/731340.png",
+                "actionType": "skills",
+                "sp": 4
+              }
+            ]
+          },
+          {
+            "roundIndex": 3,
+            "turnLabel": "T5",
+            "extraAdd": 0,
+            "grid": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "芮彼泰雅",
+                "costumeName": "纯白祝福",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 2,
+                "characterName": "黎维塔",
+                "costumeName": "暗黑圣女",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "order": 3,
+                "characterName": "杰尼斯",
+                "costumeName": "罗宾汉",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/250182.webp",
+                "actionType": "skills",
+                "sp": 0
+              },
+              {
+                "order": 4,
+                "characterName": "黛安娜",
+                "costumeName": "未知探究者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                "actionType": "damage",
+                "sp": 2
+              },
+              {
+                "order": 5,
+                "characterName": "威廉明娜",
+                "costumeName": "钢铁君主",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/3/10/963211.png",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "order": 6,
+                "characterName": "艾莉丝",
+                "costumeName": "受祝福的冒险家",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/94052.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "order": 7,
+                "characterName": "席比雅",
+                "costumeName": "海军队长",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/149982.webp",
+                "actionType": "skills",
+                "sp": 3
+              }
+            ]
+          },
+          {
+            "roundIndex": 4,
+            "turnLabel": "T7",
+            "extraAdd": 12,
+            "grid": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "芮彼泰雅",
+                "costumeName": "纯白祝福",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 2,
+                "characterName": "杰尼斯",
+                "costumeName": "水上守护者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/3/120508.png",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 3,
+                "characterName": "黎维塔",
+                "costumeName": "暗黑圣女",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                "actionType": "damage",
+                "sp": 1
+              },
+              {
+                "order": 4,
+                "characterName": "黛安娜",
+                "costumeName": "未知探究者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                "actionType": "damage",
+                "sp": 2
+              },
+              {
+                "order": 5,
+                "characterName": "艾莉丝",
+                "costumeName": "只属于你的猫咪",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/931960.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "order": 6,
+                "characterName": "威廉明娜",
+                "costumeName": "水上乐园女王",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/827858.png",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "order": 7,
+                "characterName": "席比雅",
+                "costumeName": "比基尼特工",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/7/14/731340.png",
+                "actionType": "skills",
+                "sp": 4
+              }
+            ]
+          },
+          {
+            "roundIndex": 5,
+            "turnLabel": "T9",
+            "extraAdd": 1,
+            "grid": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "芮彼泰雅",
+                "costumeName": "贪婪之星",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/957254.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 2,
+                "characterName": "杰尼斯",
+                "costumeName": "罗宾汉",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/250182.webp",
+                "actionType": "skills",
+                "sp": 0
+              },
+              {
+                "order": 3,
+                "characterName": "黎维塔",
+                "costumeName": "暗黑圣女",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "order": 4,
+                "characterName": "黛安娜",
+                "costumeName": "未知探究者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 5,
+                "characterName": "威廉明娜",
+                "costumeName": "钢铁君主",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/3/10/963211.png",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "order": 6,
+                "characterName": "艾莉丝",
+                "costumeName": "受祝福的冒险家",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/94052.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "order": 7,
+                "characterName": "席比雅",
+                "costumeName": "剑后",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/269502.webp",
+                "actionType": "skills",
+                "sp": 1
+              }
+            ]
+          },
+          {
+            "roundIndex": 6,
+            "turnLabel": "T11",
+            "extraAdd": 14,
+            "grid": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "芮彼泰雅",
+                "costumeName": "纯白祝福",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 2,
+                "characterName": "杰尼斯",
+                "costumeName": "水上守护者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/3/120508.png",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 3,
+                "characterName": "黎维塔",
+                "costumeName": "温泉管理员",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/432621.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 4,
+                "characterName": "黛安娜",
+                "costumeName": "未知探究者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                "actionType": "damage",
+                "sp": 2
+              },
+              {
+                "order": 5,
+                "characterName": "艾莉丝",
+                "costumeName": "只属于你的猫咪",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/931960.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "order": 6,
+                "characterName": "威廉明娜",
+                "costumeName": "钢铁君主",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/3/10/963211.png",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "order": 7,
+                "characterName": "席比雅",
+                "costumeName": "比基尼特工",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/7/14/731340.png",
+                "actionType": "skills",
+                "sp": 4
+              }
+            ]
+          },
+          {
+            "roundIndex": 7,
+            "turnLabel": "T13",
+            "extraAdd": 1,
+            "grid": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              {
+                "pos": 9,
+                "characterName": "黛安娜",
+                "costumeName": "未知探究者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                "actionType": "damage",
+                "sp": 2
+              },
+              null,
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "芮彼泰雅",
+                "costumeName": "纯白祝福",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 2,
+                "characterName": "杰尼斯",
+                "costumeName": "罗宾汉",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/250182.webp",
+                "actionType": "skills",
+                "sp": 0
+              },
+              {
+                "order": 3,
+                "characterName": "黎维塔",
+                "costumeName": "暗黑圣女",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "order": 4,
+                "characterName": "黛安娜",
+                "costumeName": "未知探究者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                "actionType": "damage",
+                "sp": 2
+              },
+              {
+                "order": 5,
+                "characterName": "艾莉丝",
+                "costumeName": "受祝福的冒险家",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/94052.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "order": 6,
+                "characterName": "威廉明娜",
+                "costumeName": "水上乐园女王",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/827858.png",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "order": 7,
+                "characterName": "席比雅",
+                "costumeName": "海军队长",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/149982.webp",
+                "actionType": "skills",
+                "sp": 3
+              }
+            ]
+          },
+          {
+            "roundIndex": 8,
+            "turnLabel": "T15",
+            "extraAdd": 15,
+            "grid": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "芮彼泰雅",
+                "costumeName": "纯白祝福",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 2,
+                "characterName": "杰尼斯",
+                "costumeName": "水上守护者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/3/120508.png",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 3,
+                "characterName": "黎维塔",
+                "costumeName": "暗黑圣女",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                "actionType": "damage",
+                "sp": 1
+              },
+              {
+                "order": 4,
+                "characterName": "黛安娜",
+                "costumeName": "未知探究者",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                "actionType": "damage",
+                "sp": 2
+              },
+              {
+                "order": 5,
+                "characterName": "艾莉丝",
+                "costumeName": "只属于你的猫咪",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/931960.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "order": 6,
+                "characterName": "威廉明娜",
+                "costumeName": "钢铁君主",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/3/10/963211.png",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "order": 7,
+                "characterName": "席比雅",
+                "costumeName": "比基尼特工",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/7/14/731340.png",
+                "actionType": "skills",
+                "sp": 4
+              }
+            ]
+          }
+        ],
+        "requiredCostumes": [
+          {
+            "characterName": "艾莉丝",
+            "costumes": [
+              "受祝福的冒险家",
+              "只属于你的猫咪"
+            ]
+          },
+          {
+            "characterName": "杰尼斯",
+            "costumes": [
+              "罗宾汉",
+              "水上守护者"
+            ]
+          },
+          {
+            "characterName": "芮彼泰雅",
+            "costumes": [
+              "贪婪之星",
+              "纯白祝福"
+            ]
+          },
+          {
+            "characterName": "席比雅",
+            "costumes": [
+              "剑后",
+              "比基尼特工",
+              "海军队长"
+            ]
+          },
+          {
+            "characterName": "黎维塔",
+            "costumes": [
+              "暗黑圣女",
+              "温泉管理员"
+            ]
+          },
+          {
+            "characterName": "威廉明娜",
+            "costumes": [
+              "水上乐园女王",
+              "钢铁君主"
+            ]
+          },
+          {
+            "characterName": "黛安娜",
+            "costumes": [
+              "未知探究者"
+            ]
+          }
+        ]
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_779/h_626/497891/2026/8/17/08455916mu56lxcc.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_782/h_630/497891/2026/8/17/25555555mu56mpet.png",
@@ -802,6 +2729,38 @@
           "requirementNote": "UT妈开先发制人！，抗性选择沙拉尤里暗弓90物抗700爆伤（沙拉是特例要带爆伤戒指没到也没事）"
         }
       ],
+      "battleFlow": {
+        "tempId": "599",
+        "spSetting": {
+          "total": 15,
+          "roundAdd": 4
+        },
+        "remark": "",
+        "roundCount": 1,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": []
+          }
+        ],
+        "requiredCostumes": []
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_775/h_626/497891/2026/8/9/30109677mttvz97t.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_773/h_626/497891/2026/8/9/56638170mttw0d7c.png",
@@ -820,14 +2779,14 @@
       "note": "b站MirVain的\n猫盾章鱼队（防守）\n大师快40胜率 宗师25胜率上下\n光盾偶像皮开先发制人！\n抗性鲁90物抗纯血，泰瑞斯3w物抗血其他堆魔抗或者输出，章鱼90魔抗或者90物抗纯血，风盾双90，光盾抗性根据自己目前环境选择\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n鲁：\n泰瑞丝：\n章鱼：\n莱克莉丝：\n光盾：",
       "members": [
         {
-          "displayName": "鲁",
-          "characterName": "鲁",
+          "displayName": "海伦娜",
+          "characterName": "海伦娜",
           "targetDef": 0,
           "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "猫盾章鱼队（防守），大师快40胜率 宗师25胜率上下"
+          "requirementNote": ""
         },
         {
           "displayName": "泰瑞丝",
@@ -840,36 +2799,175 @@
           "requirementNote": "泰瑞斯3w物抗血其他堆魔抗或者输出"
         },
         {
-          "displayName": "章鱼",
-          "characterName": "马莫尼勒",
+          "displayName": "厄尔比斯",
+          "characterName": "厄尔比斯",
           "targetDef": 0,
           "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "猫盾章鱼队（防守），大师快40胜率 宗师25胜率上下"
+          "requirementNote": ""
         },
         {
-          "displayName": "莱克莉丝",
-          "characterName": "莱克莉丝",
-          "targetDef": 90,
-          "targetMres": 90,
+          "displayName": "罗安",
+          "characterName": "罗安",
+          "targetDef": 0,
+          "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "风盾双90"
+          "requirementNote": ""
         },
         {
-          "displayName": "光盾",
-          "characterName": "格兰希特",
-          "targetDef": 90,
+          "displayName": "贝那卡",
+          "characterName": "贝那卡",
+          "targetDef": 0,
           "targetMres": 0,
-          "preferHp": true,
+          "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "光盾偶像皮开先发制人！，抗性鲁90物抗纯血"
+          "requirementNote": ""
         }
       ],
+      "battleFlow": {
+        "tempId": "565",
+        "spSetting": {
+          "total": 0,
+          "roundAdd": 0
+        },
+        "remark": "",
+        "roundCount": 1,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              null,
+              {
+                "pos": 1,
+                "characterName": "海伦娜",
+                "costumeName": "B级偶像",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              null,
+              null,
+              {
+                "pos": 4,
+                "characterName": "罗安",
+                "costumeName": "名人兔女郎",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/889321.webp",
+                "actionType": "skills",
+                "sp": 6
+              },
+              {
+                "pos": 5,
+                "characterName": "贝那卡",
+                "costumeName": "DJ",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/17/507879.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "pos": 6,
+                "characterName": "泰瑞丝",
+                "costumeName": "保健部",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/589868.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              null,
+              null,
+              {
+                "pos": 9,
+                "characterName": "厄尔比斯",
+                "costumeName": "救赎之手",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/971885.png",
+                "actionType": "skills",
+                "sp": 2
+              },
+              null,
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "海伦娜",
+                "costumeName": "B级偶像",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "order": 2,
+                "characterName": "泰瑞丝",
+                "costumeName": "保健部",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/589868.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "order": 3,
+                "characterName": "厄尔比斯",
+                "costumeName": "救赎之手",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/971885.png",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 4,
+                "characterName": "罗安",
+                "costumeName": "名人兔女郎",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/889321.webp",
+                "actionType": "skills",
+                "sp": 6
+              },
+              {
+                "order": 5,
+                "characterName": "贝那卡",
+                "costumeName": "DJ",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/17/507879.webp",
+                "actionType": "skills",
+                "sp": 3
+              }
+            ]
+          }
+        ],
+        "requiredCostumes": [
+          {
+            "characterName": "海伦娜",
+            "costumes": [
+              "B级偶像"
+            ]
+          },
+          {
+            "characterName": "罗安",
+            "costumes": [
+              "名人兔女郎"
+            ]
+          },
+          {
+            "characterName": "贝那卡",
+            "costumes": [
+              "DJ"
+            ]
+          },
+          {
+            "characterName": "泰瑞丝",
+            "costumes": [
+              "保健部"
+            ]
+          },
+          {
+            "characterName": "厄尔比斯",
+            "costumes": [
+              "救赎之手"
+            ]
+          }
+        ]
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_627/497891/2026/8/2/17546784mtjotiya.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_774/h_625/497891/2026/8/2/98867745mtjouasn.png",
@@ -888,17 +2986,37 @@
       "note": "b站MirVain的\n新版戴盾队（进攻）\n实测日常宗师90胜率\n原创为萌新果泥，\n海伦娜章鱼风盾抗性双90，沙拉物抗105，戴安娜90魔抗其他堆魔法力\n（章鱼的最好带魔法暴击项链，加海伦娜的buff可以直接a死没有魔抗的c位，如果是物理的有时候会处理不掉）\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n海伦娜：\n戴安娜：\n莎拉：\n章鱼：\n莱克莉丝：",
       "members": [
         {
-          "displayName": "海伦娜",
-          "characterName": "海伦娜",
-          "targetDef": 90,
-          "targetMres": 90,
+          "displayName": "厄尔比斯",
+          "characterName": "厄尔比斯",
+          "targetDef": 0,
+          "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "海伦娜章鱼风盾抗性双90"
+          "requirementNote": ""
         },
         {
-          "displayName": "戴安娜",
+          "displayName": "葛兰西特",
+          "characterName": "葛兰西特",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "尤里",
+          "characterName": "尤里",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "黛安娜",
           "characterName": "黛安娜",
           "targetDef": 0,
           "targetMres": 90,
@@ -908,36 +3026,155 @@
           "requirementNote": "戴安娜90魔抗其他堆魔法力"
         },
         {
-          "displayName": "莎拉",
-          "characterName": "莎赫拉查德",
-          "targetDef": 105,
+          "displayName": "克蕾西亚",
+          "characterName": "克蕾西亚",
+          "targetDef": 0,
           "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "沙拉物抗105"
-        },
-        {
-          "displayName": "章鱼",
-          "characterName": "马莫尼勒",
-          "targetDef": 90,
-          "targetMres": 90,
-          "preferHp": false,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "海伦娜章鱼风盾抗性双90"
-        },
-        {
-          "displayName": "莱克莉丝",
-          "characterName": "莱克莉丝",
-          "targetDef": 90,
-          "targetMres": 90,
-          "preferHp": false,
-          "preferDps": false,
-          "preferExWeapon": false,
-          "requirementNote": "海伦娜章鱼风盾抗性双90"
+          "requirementNote": ""
         }
       ],
+      "battleFlow": {
+        "tempId": "531",
+        "spSetting": {
+          "total": 0,
+          "roundAdd": 0
+        },
+        "remark": "",
+        "roundCount": 1,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              {
+                "pos": 0,
+                "characterName": "厄尔比斯",
+                "costumeName": "救赎之手",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/971885.png",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "pos": 1,
+                "characterName": "葛兰西特",
+                "costumeName": "虚无之星",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/708750.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "pos": 2,
+                "characterName": "尤里",
+                "costumeName": "回归偶像",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/231560.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "pos": 3,
+                "characterName": "黛安娜",
+                "costumeName": "反乌托邦",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/308156.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "pos": 4,
+                "characterName": "克蕾西亚",
+                "costumeName": "纠察队",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/699994.webp",
+                "actionType": "skills",
+                "sp": 2
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "厄尔比斯",
+                "costumeName": "救赎之手",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/971885.png",
+                "actionType": "skills",
+                "sp": 2
+              },
+              {
+                "order": 2,
+                "characterName": "葛兰西特",
+                "costumeName": "虚无之星",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/708750.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "order": 3,
+                "characterName": "尤里",
+                "costumeName": "回归偶像",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/231560.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "order": 4,
+                "characterName": "黛安娜",
+                "costumeName": "反乌托邦",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/308156.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "order": 5,
+                "characterName": "克蕾西亚",
+                "costumeName": "纠察队",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/699994.webp",
+                "actionType": "skills",
+                "sp": 2
+              }
+            ]
+          }
+        ],
+        "requiredCostumes": [
+          {
+            "characterName": "厄尔比斯",
+            "costumes": [
+              "救赎之手"
+            ]
+          },
+          {
+            "characterName": "葛兰西特",
+            "costumes": [
+              "虚无之星"
+            ]
+          },
+          {
+            "characterName": "尤里",
+            "costumes": [
+              "回归偶像"
+            ]
+          },
+          {
+            "characterName": "黛安娜",
+            "costumes": [
+              "反乌托邦"
+            ]
+          },
+          {
+            "characterName": "克蕾西亚",
+            "costumes": [
+              "纠察队"
+            ]
+          }
+        ]
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_573/h_470/497891/2026/7/25/59099336mt89ghdd.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_585/h_472/497891/2026/7/25/16853808mt89i125.png",
@@ -1006,6 +3243,38 @@
           "requirementNote": "鲁："
         }
       ],
+      "battleFlow": {
+        "tempId": "525",
+        "spSetting": {
+          "total": 0,
+          "roundAdd": 0
+        },
+        "remark": "",
+        "roundCount": 1,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": []
+          }
+        ],
+        "requiredCostumes": []
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_627/497891/2026/7/21/32925489mt2ktaxg.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_779/h_626/497891/2026/7/21/46679303mt2ku8mz.png",
@@ -1024,56 +3293,195 @@
       "note": "b站MirVain的\n海伦娜莎拉队（进攻）\n实测宗师胜率80%左右\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n海伦娜：\n莎拉：\n黎维塔：\n杰尼斯：\nUT妈：",
       "members": [
         {
-          "displayName": "海伦娜",
-          "characterName": "海伦娜",
+          "displayName": "艾莉丝",
+          "characterName": "艾莉丝",
           "targetDef": 0,
           "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "海伦娜莎拉队（进攻），实测宗师胜率80%左右"
+          "requirementNote": ""
         },
         {
-          "displayName": "莎拉",
-          "characterName": "莎赫拉查德",
+          "displayName": "洛琪希",
+          "characterName": "洛琪希",
           "targetDef": 0,
           "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "海伦娜莎拉队（进攻），实测宗师胜率80%左右"
+          "requirementNote": ""
         },
         {
-          "displayName": "黎维塔",
-          "characterName": "黎维塔",
+          "displayName": "索妮亚",
+          "characterName": "索妮亚",
           "targetDef": 0,
           "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "黎维塔：，杰尼斯："
+          "requirementNote": ""
         },
         {
-          "displayName": "杰尼斯",
-          "characterName": "杰尼斯",
+          "displayName": "伊柯利普斯",
+          "characterName": "伊柯利普斯",
           "targetDef": 0,
           "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "杰尼斯：，UT妈："
+          "requirementNote": ""
         },
         {
-          "displayName": "UT妈",
-          "characterName": "奥利维尔",
+          "displayName": "安洁莉卡",
+          "characterName": "安洁莉卡",
           "targetDef": 0,
           "targetMres": 0,
           "preferHp": false,
           "preferDps": false,
           "preferExWeapon": false,
-          "requirementNote": "UT妈："
+          "requirementNote": ""
         }
       ],
+      "battleFlow": {
+        "tempId": "520",
+        "spSetting": {
+          "total": 0,
+          "roundAdd": 0
+        },
+        "remark": "",
+        "roundCount": 1,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              {
+                "pos": 0,
+                "characterName": "艾莉丝",
+                "costumeName": "只属于你的猫咪",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/931960.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "pos": 1,
+                "characterName": "洛琪希",
+                "costumeName": "泄露的欲望",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/549646.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "pos": 2,
+                "characterName": "索妮亚",
+                "costumeName": "潜藏的梦",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/11/302504.png",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "pos": 3,
+                "characterName": "伊柯利普斯",
+                "costumeName": "海滨度假",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/504984.png",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "pos": 4,
+                "characterName": "安洁莉卡",
+                "costumeName": "泳池派对",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/661388.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "艾莉丝",
+                "costumeName": "只属于你的猫咪",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/931960.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "order": 2,
+                "characterName": "洛琪希",
+                "costumeName": "泄露的欲望",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/549646.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "order": 3,
+                "characterName": "索妮亚",
+                "costumeName": "潜藏的梦",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/11/302504.png",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "order": 4,
+                "characterName": "伊柯利普斯",
+                "costumeName": "海滨度假",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/504984.png",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "order": 5,
+                "characterName": "安洁莉卡",
+                "costumeName": "泳池派对",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/661388.webp",
+                "actionType": "skills",
+                "sp": 3
+              }
+            ]
+          }
+        ],
+        "requiredCostumes": [
+          {
+            "characterName": "艾莉丝",
+            "costumes": [
+              "只属于你的猫咪"
+            ]
+          },
+          {
+            "characterName": "洛琪希",
+            "costumes": [
+              "泄露的欲望"
+            ]
+          },
+          {
+            "characterName": "索妮亚",
+            "costumes": [
+              "潜藏的梦"
+            ]
+          },
+          {
+            "characterName": "伊柯利普斯",
+            "costumes": [
+              "海滨度假"
+            ]
+          },
+          {
+            "characterName": "安洁莉卡",
+            "costumes": [
+              "泳池派对"
+            ]
+          }
+        ]
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_439/h_352/497891/2026/7/21/97793884mt2jfyvb.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_772/h_627/497891/2026/7/21/33832566mt2jhqi6.png",
@@ -1142,6 +3550,38 @@
           "requirementNote": "章鱼："
         }
       ],
+      "battleFlow": {
+        "tempId": "521",
+        "spSetting": {
+          "total": 0,
+          "roundAdd": 0
+        },
+        "remark": "",
+        "roundCount": 1,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": []
+          }
+        ],
+        "requiredCostumes": []
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_774/h_624/497891/2026/7/21/75059126mt2js3b0.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_776/h_623/497891/2026/7/21/54174886mt2jsxst.png",
@@ -1210,6 +3650,38 @@
           "requirementNote": "沙拉和魅魔t3可以看对面站位来调技能顺序，pvp对装备要求较高"
         }
       ],
+      "battleFlow": {
+        "tempId": "523",
+        "spSetting": {
+          "total": 0,
+          "roundAdd": 0
+        },
+        "remark": "",
+        "roundCount": 1,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": []
+          }
+        ],
+        "requiredCostumes": []
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_774/h_621/497891/2026/7/21/21094801mt2k31qo.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_781/h_626/497891/2026/7/21/39822272mt2k4rgb.png",
@@ -1278,6 +3750,38 @@
           "requirementNote": "UT妈和光盾偶像皮开先发制人！，原创@萌新果泥"
         }
       ],
+      "battleFlow": {
+        "tempId": "524",
+        "spSetting": {
+          "total": 0,
+          "roundAdd": 0
+        },
+        "remark": "",
+        "roundCount": 1,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "actionOrder": []
+          }
+        ],
+        "requiredCostumes": []
+      },
       "images": [
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_775/h_625/497891/2026/7/21/22756455mt2khu7p.png",
         "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_621/497891/2026/7/21/65362271mt2kj6qx.png",

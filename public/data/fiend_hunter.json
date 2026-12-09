@@ -17,7 +17,47 @@
       "configText": "攻略组CprilKat的\n神UT标准轴（74e+）\n此轴适合服装更齐全的宝子抄，是这次魔兽的标准轴\n此轴打的\n挑战难度\n队伍代码：\nFHA7JE3P8G\n（如复制不上请手动输入）\n配置：\n神UT：3622/366.56%（66C）绑圣诞皮\n输出：神UT圣诞+3，命运+5\n辅助：全满，好感度全满，\n如使用代码需海伦娜顶级偶像+5\n如SP不足可手动打、少开火，根据自身状况微调。\n如泰瑞丝扛不住需额外穿戴血量装备。\n本轴神UT可不开火，只影响伤害不影响轴。\n1队不需要穿装备，2队只要两套物理防装",
       "members": [
         {
-          "characterName": "悠丝缇亚",
+          "characterName": "芮彼泰雅",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "布莱德",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "海伦娜",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "露比雅",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "伊柯利普斯",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "神圣悠丝缇亚",
           "role": "主C输出",
           "targetDef": 0,
           "targetMres": 0,
@@ -31,14 +71,147 @@
           "targetMres": 0,
           "preferDps": false,
           "preferHp": true
-        },
+        }
+      ],
+      "battleFlows": [
         {
-          "characterName": "海伦娜",
-          "role": "辅助/抗伤",
-          "targetDef": 90,
-          "targetMres": 0,
-          "preferDps": false,
-          "preferHp": true
+          "tempId": "858",
+          "spSetting": {
+            "total": 0,
+            "roundAdd": 0
+          },
+          "remark": "",
+          "roundCount": 1,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                {
+                  "pos": 0,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "纯白祝福",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "pos": 1,
+                  "characterName": "布莱德",
+                  "costumeName": "小公主",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/154009.webp",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "pos": 2,
+                  "characterName": "海伦娜",
+                  "costumeName": "顶尖偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/708052.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "pos": 3,
+                  "characterName": "露比雅",
+                  "costumeName": "女仆代号C",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/215805.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "pos": 4,
+                  "characterName": "伊柯利普斯",
+                  "costumeName": "海滨度假",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/504984.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "纯白祝福",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 2,
+                  "characterName": "布莱德",
+                  "costumeName": "小公主",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/154009.webp",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "order": 3,
+                  "characterName": "海伦娜",
+                  "costumeName": "顶尖偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/708052.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 4,
+                  "characterName": "露比雅",
+                  "costumeName": "女仆代号C",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/215805.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 5,
+                  "characterName": "伊柯利普斯",
+                  "costumeName": "海滨度假",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/504984.png",
+                  "actionType": "skills",
+                  "sp": 3
+                }
+              ]
+            }
+          ],
+          "requiredCostumes": [
+            {
+              "characterName": "芮彼泰雅",
+              "costumes": [
+                "纯白祝福"
+              ]
+            },
+            {
+              "characterName": "布莱德",
+              "costumes": [
+                "小公主"
+              ]
+            },
+            {
+              "characterName": "海伦娜",
+              "costumes": [
+                "顶尖偶像"
+              ]
+            },
+            {
+              "characterName": "露比雅",
+              "costumes": [
+                "女仆代号C"
+              ]
+            },
+            {
+              "characterName": "伊柯利普斯",
+              "costumes": [
+                "海滨度假"
+              ]
+            }
+          ]
         }
       ],
       "images": [
@@ -55,7 +228,23 @@
       "configText": "B站超高校级的颠佬的\n神UT高配标准轴（85e）\n此轴带了天守克蕾西亚，以及优化了1队相关的阵容，用到的火会多一些，伤害也会高一些。\n此轴打的\n挑战难度\n队伍代码：\nFH93B6UEBA\n（如复制不上请手动输入）\n配置：\n海伦娜需要堆部分生命力，穿物抗装备，顶偶+3以上\n小公主开1火，帕莱特+1就够\n用到了克蕾西亚的纠察社，+1够用\n神UT双皮满破，绑圣诞皮\n海伦娜和神UT",
       "members": [
         {
-          "characterName": "悠丝缇亚",
+          "characterName": "索妮亚",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "威廉明娜",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "奥利维尔",
           "role": "主C输出",
           "targetDef": 0,
           "targetMres": 0,
@@ -71,12 +260,20 @@
           "preferHp": true
         },
         {
-          "characterName": "布莱德",
+          "characterName": "泰瑞丝",
           "role": "辅助/抗伤",
           "targetDef": 90,
           "targetMres": 0,
           "preferDps": false,
           "preferHp": true
+        },
+        {
+          "characterName": "神圣悠丝缇亚",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
         },
         {
           "characterName": "克蕾西亚",
@@ -85,6 +282,633 @@
           "targetMres": 0,
           "preferDps": false,
           "preferHp": true
+        }
+      ],
+      "battleFlows": [
+        {
+          "tempId": "873",
+          "spSetting": {
+            "total": 0,
+            "roundAdd": 0
+          },
+          "remark": "",
+          "roundCount": 6,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 4,
+                  "characterName": "索妮亚",
+                  "costumeName": "潜藏的梦",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/11/302504.png",
+                  "actionType": "damage",
+                  "sp": 3
+                },
+                {
+                  "pos": 5,
+                  "characterName": "威廉明娜",
+                  "costumeName": "钢铁君主",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/3/10/963211.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "pos": 6,
+                  "characterName": "奥利维尔",
+                  "costumeName": "信实之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/10/18/984753.png",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "pos": 9,
+                  "characterName": "泰瑞丝",
+                  "costumeName": "毁灭天使",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/80746.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 2,
+                  "characterName": "泰瑞丝",
+                  "costumeName": "毁灭天使",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/80746.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                {
+                  "order": 3,
+                  "characterName": "索妮亚",
+                  "costumeName": "潜藏的梦",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/11/302504.png",
+                  "actionType": "damage",
+                  "sp": 3
+                },
+                {
+                  "order": 4,
+                  "characterName": "威廉明娜",
+                  "costumeName": "钢铁君主",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/3/10/963211.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 5,
+                  "characterName": "奥利维尔",
+                  "costumeName": "信实之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/10/18/984753.png",
+                  "actionType": "damage",
+                  "sp": 2
+                }
+              ]
+            },
+            {
+              "roundIndex": 2,
+              "turnLabel": "T3",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 4,
+                  "characterName": "索妮亚",
+                  "costumeName": "潜藏的梦",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/11/302504.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "pos": 5,
+                  "characterName": "威廉明娜",
+                  "costumeName": "水上乐园女王",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/827858.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "pos": 6,
+                  "characterName": "奥利维尔",
+                  "costumeName": "信实之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/10/18/984753.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "海伦娜",
+                  "costumeName": "顶尖偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/708052.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "pos": 9,
+                  "characterName": "泰瑞丝",
+                  "costumeName": "毁灭天使",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/80746.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "海伦娜",
+                  "costumeName": "顶尖偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/708052.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 2,
+                  "characterName": "泰瑞丝",
+                  "costumeName": "毁灭天使",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/80746.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 3,
+                  "characterName": "威廉明娜",
+                  "costumeName": "水上乐园女王",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/827858.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "order": 4,
+                  "characterName": "索妮亚",
+                  "costumeName": "潜藏的梦",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/11/302504.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 5,
+                  "characterName": "奥利维尔",
+                  "costumeName": "信实之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/10/18/984753.png",
+                  "actionType": "skills",
+                  "sp": 2
+                }
+              ]
+            },
+            {
+              "roundIndex": 3,
+              "turnLabel": "T5",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 4,
+                  "characterName": "索妮亚",
+                  "costumeName": "卖南瓜的少女",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/9/28/919435.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "pos": 5,
+                  "characterName": "威廉明娜",
+                  "costumeName": "钢铁君主",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/3/10/963211.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "pos": 6,
+                  "characterName": "奥利维尔",
+                  "costumeName": "堕落之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/17/321473.png",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "pos": 9,
+                  "characterName": "泰瑞丝",
+                  "costumeName": "保健部",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/589868.webp",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 2,
+                  "characterName": "泰瑞丝",
+                  "costumeName": "保健部",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/589868.webp",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 3,
+                  "characterName": "索妮亚",
+                  "costumeName": "卖南瓜的少女",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/9/28/919435.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "order": 4,
+                  "characterName": "威廉明娜",
+                  "costumeName": "钢铁君主",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/3/10/963211.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 5,
+                  "characterName": "奥利维尔",
+                  "costumeName": "堕落之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/17/321473.png",
+                  "actionType": "skills",
+                  "sp": 1
+                }
+              ]
+            },
+            {
+              "roundIndex": 4,
+              "turnLabel": "T7",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 4,
+                  "characterName": "索妮亚",
+                  "costumeName": "潜藏的梦",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/11/302504.png",
+                  "actionType": "damage",
+                  "sp": 3
+                },
+                {
+                  "pos": 5,
+                  "characterName": "威廉明娜",
+                  "costumeName": "水上乐园女王",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/827858.png",
+                  "actionType": "damage",
+                  "sp": 4
+                },
+                {
+                  "pos": 6,
+                  "characterName": "奥利维尔",
+                  "costumeName": "使者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/31/221586.png",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "海伦娜",
+                  "costumeName": "顶尖偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/708052.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "pos": 9,
+                  "characterName": "泰瑞丝",
+                  "costumeName": "毁灭天使",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/80746.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "海伦娜",
+                  "costumeName": "顶尖偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/708052.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 2,
+                  "characterName": "泰瑞丝",
+                  "costumeName": "毁灭天使",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/80746.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                {
+                  "order": 3,
+                  "characterName": "索妮亚",
+                  "costumeName": "潜藏的梦",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/11/302504.png",
+                  "actionType": "damage",
+                  "sp": 3
+                },
+                {
+                  "order": 4,
+                  "characterName": "威廉明娜",
+                  "costumeName": "水上乐园女王",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/827858.png",
+                  "actionType": "damage",
+                  "sp": 4
+                },
+                {
+                  "order": 5,
+                  "characterName": "奥利维尔",
+                  "costumeName": "使者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/31/221586.png",
+                  "actionType": "skills",
+                  "sp": 1
+                }
+              ]
+            },
+            {
+              "roundIndex": 5,
+              "turnLabel": "T9",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 4,
+                  "characterName": "索妮亚",
+                  "costumeName": "潜藏的梦",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/11/302504.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "pos": 5,
+                  "characterName": "威廉明娜",
+                  "costumeName": "水上乐园女王",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/827858.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "pos": 6,
+                  "characterName": "奥利维尔",
+                  "costumeName": "信实之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/10/18/984753.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "pos": 9,
+                  "characterName": "泰瑞丝",
+                  "costumeName": "毁灭天使",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/80746.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 2,
+                  "characterName": "泰瑞丝",
+                  "costumeName": "毁灭天使",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/80746.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 3,
+                  "characterName": "威廉明娜",
+                  "costumeName": "水上乐园女王",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/827858.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "order": 4,
+                  "characterName": "索妮亚",
+                  "costumeName": "潜藏的梦",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/11/302504.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 5,
+                  "characterName": "奥利维尔",
+                  "costumeName": "信实之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/10/18/984753.png",
+                  "actionType": "skills",
+                  "sp": 2
+                }
+              ]
+            },
+            {
+              "roundIndex": 6,
+              "turnLabel": "T11",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 4,
+                  "characterName": "索妮亚",
+                  "costumeName": "卖南瓜的少女",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/9/28/919435.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "pos": 5,
+                  "characterName": "威廉明娜",
+                  "costumeName": "钢铁君主",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/3/10/963211.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "pos": 6,
+                  "characterName": "奥利维尔",
+                  "costumeName": "堕落之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/17/321473.png",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "海伦娜",
+                  "costumeName": "顶尖偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/708052.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "pos": 9,
+                  "characterName": "泰瑞丝",
+                  "costumeName": "保健部",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/589868.webp",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "海伦娜",
+                  "costumeName": "顶尖偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/708052.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 2,
+                  "characterName": "泰瑞丝",
+                  "costumeName": "保健部",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/589868.webp",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 3,
+                  "characterName": "索妮亚",
+                  "costumeName": "卖南瓜的少女",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/9/28/919435.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "order": 4,
+                  "characterName": "威廉明娜",
+                  "costumeName": "钢铁君主",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/3/10/963211.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 5,
+                  "characterName": "奥利维尔",
+                  "costumeName": "堕落之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/17/321473.png",
+                  "actionType": "skills",
+                  "sp": 1
+                }
+              ]
+            }
+          ],
+          "requiredCostumes": [
+            {
+              "characterName": "索妮亚",
+              "costumes": [
+                "潜藏的梦",
+                "卖南瓜的少女"
+              ]
+            },
+            {
+              "characterName": "威廉明娜",
+              "costumes": [
+                "钢铁君主",
+                "水上乐园女王"
+              ]
+            },
+            {
+              "characterName": "奥利维尔",
+              "costumes": [
+                "信实之翼",
+                "堕落之翼",
+                "使者"
+              ]
+            },
+            {
+              "characterName": "海伦娜",
+              "costumes": [
+                "B级偶像",
+                "顶尖偶像"
+              ]
+            },
+            {
+              "characterName": "泰瑞丝",
+              "costumes": [
+                "毁灭天使",
+                "保健部"
+              ]
+            }
+          ]
         }
       ],
       "images": [
@@ -100,12 +924,953 @@
       "configText": "攻略组元太的\n神UT简单标准轴（72e）\n此轴适合至少全减费，以及配置比较好的宝子抄，本质单队，一队只打了一回合。\n此轴打的挑战难度\n队伍代码：\nFHRYZ53B2Z\n（如复制不上请手动输入）\n配置：\n神Ut双皮+5，63c潜力绑圣诞皮，副词条尽量全攻击力\n辅助基本全满，好感度全满\n辅助正常带全物抗就行",
       "members": [
         {
-          "characterName": "悠丝缇亚",
+          "characterName": "黛安娜",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "海伦娜",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "杰尼斯",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "芮彼泰雅",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "赛尔",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "奥利维尔",
           "role": "主C输出",
           "targetDef": 0,
           "targetMres": 0,
           "preferDps": true,
           "preferHp": false
+        },
+        {
+          "characterName": "威廉明娜",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "神圣悠丝缇亚",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        }
+      ],
+      "battleFlows": [
+        {
+          "tempId": "846",
+          "spSetting": {
+            "total": 14,
+            "roundAdd": 2
+          },
+          "remark": "UTM先发制人，13回合开机甲，15回合进狂暴",
+          "roundCount": 9,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "黛安娜",
+                  "costumeName": "反乌托邦",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/308156.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                {
+                  "pos": 9,
+                  "characterName": "海伦娜",
+                  "costumeName": "顶尖偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/708052.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "贪婪之星",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/957254.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 2,
+                  "characterName": "海伦娜",
+                  "costumeName": "顶尖偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/708052.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 3,
+                  "characterName": "杰尼斯",
+                  "costumeName": "罗宾汉",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/250182.webp",
+                  "actionType": "skills",
+                  "sp": 0
+                },
+                {
+                  "order": 4,
+                  "characterName": "赛尔",
+                  "costumeName": "新进员工",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/647861.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 5,
+                  "characterName": "威廉明娜",
+                  "costumeName": "水上乐园女王",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/827858.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "order": 6,
+                  "characterName": "黛安娜",
+                  "costumeName": "反乌托邦",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/308156.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                {
+                  "order": 7,
+                  "characterName": "奥利维尔",
+                  "costumeName": "使者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/31/221586.png",
+                  "actionType": "damage",
+                  "sp": 1
+                }
+              ]
+            },
+            {
+              "roundIndex": 2,
+              "turnLabel": "T3",
+              "extraAdd": 10,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "pos": 9,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "水上精灵",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/25/803519.png",
+                  "actionType": "skills",
+                  "sp": 6
+                },
+                {
+                  "order": 2,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 3,
+                  "characterName": "杰尼斯",
+                  "costumeName": "水上守护者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/3/120508.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 4,
+                  "characterName": "威廉明娜",
+                  "costumeName": "钢铁君主",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/3/10/963211.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 5,
+                  "characterName": "赛尔",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/879788.png",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 6,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 7,
+                  "characterName": "奥利维尔",
+                  "costumeName": "信实之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/10/18/984753.png",
+                  "actionType": "skills",
+                  "sp": 2
+                }
+              ]
+            },
+            {
+              "roundIndex": 3,
+              "turnLabel": "T5",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "pos": 9,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "纯白祝福",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 2,
+                  "characterName": "杰尼斯",
+                  "costumeName": "罗宾汉",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/250182.webp",
+                  "actionType": "skills",
+                  "sp": 0
+                },
+                {
+                  "order": 3,
+                  "characterName": "威廉明娜",
+                  "costumeName": "水上乐园女王",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/827858.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "order": 4,
+                  "characterName": "赛尔",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/879788.png",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                {
+                  "order": 5,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                {
+                  "order": 6,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "order": 7,
+                  "characterName": "奥利维尔",
+                  "costumeName": "堕落之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/17/321473.png",
+                  "actionType": "skills",
+                  "sp": 1
+                }
+              ]
+            },
+            {
+              "roundIndex": 4,
+              "turnLabel": "T7",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "pos": 9,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "贪婪之星",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/957254.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 2,
+                  "characterName": "杰尼斯",
+                  "costumeName": "水上守护者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/3/120508.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 3,
+                  "characterName": "威廉明娜",
+                  "costumeName": "钢铁君主",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/3/10/963211.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 4,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 5,
+                  "characterName": "赛尔",
+                  "costumeName": "新进员工",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/647861.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 6,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "order": 7,
+                  "characterName": "奥利维尔",
+                  "costumeName": "信实之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/10/18/984753.png",
+                  "actionType": "skills",
+                  "sp": 2
+                }
+              ]
+            },
+            {
+              "roundIndex": 5,
+              "turnLabel": "T9",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "pos": 9,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "纯白祝福",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 2,
+                  "characterName": "杰尼斯",
+                  "costumeName": "罗宾汉",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/250182.webp",
+                  "actionType": "skills",
+                  "sp": 0
+                },
+                {
+                  "order": 3,
+                  "characterName": "威廉明娜",
+                  "costumeName": "水上乐园女王",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/827858.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "order": 4,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                {
+                  "order": 5,
+                  "characterName": "赛尔",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/879788.png",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 6,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "order": 7,
+                  "characterName": "奥利维尔",
+                  "costumeName": "堕落之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/17/321473.png",
+                  "actionType": "skills",
+                  "sp": 1
+                }
+              ]
+            },
+            {
+              "roundIndex": 6,
+              "turnLabel": "T11",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "pos": 9,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "水上精灵",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/25/803519.png",
+                  "actionType": "skills",
+                  "sp": 6
+                },
+                {
+                  "order": 2,
+                  "characterName": "杰尼斯",
+                  "costumeName": "水上守护者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/3/120508.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 3,
+                  "characterName": "威廉明娜",
+                  "costumeName": "钢铁君主",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/3/10/963211.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 4,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 5,
+                  "characterName": "赛尔",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/879788.png",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                {
+                  "order": 6,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 7,
+                  "characterName": "奥利维尔",
+                  "costumeName": "使者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/31/221586.png",
+                  "actionType": "skills",
+                  "sp": 1
+                }
+              ]
+            },
+            {
+              "roundIndex": 7,
+              "turnLabel": "T13",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "pos": 9,
+                  "characterName": "海伦娜",
+                  "costumeName": "顶尖偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/708052.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "纯白祝福",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 2,
+                  "characterName": "杰尼斯",
+                  "costumeName": "罗宾汉",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/250182.webp",
+                  "actionType": "skills",
+                  "sp": 0
+                },
+                {
+                  "order": 3,
+                  "characterName": "威廉明娜",
+                  "costumeName": "水上乐园女王",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/827858.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "order": 4,
+                  "characterName": "海伦娜",
+                  "costumeName": "顶尖偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/708052.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 5,
+                  "characterName": "赛尔",
+                  "costumeName": "新进员工",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/647861.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 6,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "order": 7,
+                  "characterName": "奥利维尔",
+                  "costumeName": "堕落之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/17/321473.png",
+                  "actionType": "skills",
+                  "sp": 1
+                }
+              ]
+            },
+            {
+              "roundIndex": 8,
+              "turnLabel": "T15",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "pos": 9,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "贪婪之星",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/957254.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 2,
+                  "characterName": "杰尼斯",
+                  "costumeName": "水上守护者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/3/120508.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 3,
+                  "characterName": "威廉明娜",
+                  "costumeName": "钢铁君主",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/3/10/963211.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 4,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 5,
+                  "characterName": "赛尔",
+                  "costumeName": "新进员工",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/647861.png",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "order": 6,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "order": 7,
+                  "characterName": "奥利维尔",
+                  "costumeName": "信实之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/10/18/984753.png",
+                  "actionType": "skills",
+                  "sp": 2
+                }
+              ]
+            },
+            {
+              "roundIndex": 9,
+              "turnLabel": "T17",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "pos": 9,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "纯白祝福",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 2,
+                  "characterName": "杰尼斯",
+                  "costumeName": "罗宾汉",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/250182.webp",
+                  "actionType": "skills",
+                  "sp": 0
+                },
+                {
+                  "order": 3,
+                  "characterName": "威廉明娜",
+                  "costumeName": "水上乐园女王",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/827858.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "order": 4,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                {
+                  "order": 5,
+                  "characterName": "赛尔",
+                  "costumeName": "新进员工",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/647861.png",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "order": 6,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "order": 7,
+                  "characterName": "奥利维尔",
+                  "costumeName": "堕落之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/17/321473.png",
+                  "actionType": "skills",
+                  "sp": 1
+                }
+              ]
+            }
+          ],
+          "requiredCostumes": [
+            {
+              "characterName": "黛安娜",
+              "costumes": [
+                "反乌托邦",
+                "未知探究者"
+              ]
+            },
+            {
+              "characterName": "海伦娜",
+              "costumes": [
+                "顶尖偶像",
+                "B级偶像"
+              ]
+            },
+            {
+              "characterName": "杰尼斯",
+              "costumes": [
+                "罗宾汉",
+                "水上守护者"
+              ]
+            },
+            {
+              "characterName": "芮彼泰雅",
+              "costumes": [
+                "贪婪之星",
+                "水上精灵",
+                "纯白祝福"
+              ]
+            },
+            {
+              "characterName": "赛尔",
+              "costumes": [
+                "新进员工",
+                "B级偶像"
+              ]
+            },
+            {
+              "characterName": "奥利维尔",
+              "costumes": [
+                "使者",
+                "信实之翼",
+                "堕落之翼"
+              ]
+            },
+            {
+              "characterName": "威廉明娜",
+              "costumes": [
+                "水上乐园女王",
+                "钢铁君主"
+              ]
+            }
+          ]
         }
       ],
       "images": []
@@ -119,12 +1884,953 @@
       "configText": "攻略组元太的\n神UT双皮+1无专绝望轴（23e）\n此轴适合辅助初步抽齐，点出必需爆发，然后神UT双皮齐全的萌新\n此轴打的\n挑战难度\n队伍代码：\nFH745CX2BZ\n（如复制不上请手动输入）\n配置：\n神UT双皮+1无专，63c，潜力绑圣诞皮，副词条尽量全攻击力\n潜能最好全点，原皮点出3级爆发，圣诞点出2级爆发\n辅助潜能最好点满，每期都会用\n1队不需要装备\n2队：神UT绑圣诞皮",
       "members": [
         {
-          "characterName": "悠丝缇亚",
+          "characterName": "黛安娜",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "海伦娜",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "杰尼斯",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "芮彼泰雅",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "赛尔",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "奥利维尔",
           "role": "主C输出",
           "targetDef": 0,
           "targetMres": 0,
           "preferDps": true,
           "preferHp": false
+        },
+        {
+          "characterName": "威廉明娜",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "神圣悠丝缇亚",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        }
+      ],
+      "battleFlows": [
+        {
+          "tempId": "845",
+          "spSetting": {
+            "total": 14,
+            "roundAdd": 2
+          },
+          "remark": "UTM先发制人，13回合开机甲，15回合进狂暴",
+          "roundCount": 9,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "黛安娜",
+                  "costumeName": "反乌托邦",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/308156.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                {
+                  "pos": 9,
+                  "characterName": "海伦娜",
+                  "costumeName": "顶尖偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/708052.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "贪婪之星",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/957254.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 2,
+                  "characterName": "海伦娜",
+                  "costumeName": "顶尖偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/708052.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 3,
+                  "characterName": "杰尼斯",
+                  "costumeName": "罗宾汉",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/250182.webp",
+                  "actionType": "skills",
+                  "sp": 0
+                },
+                {
+                  "order": 4,
+                  "characterName": "赛尔",
+                  "costumeName": "新进员工",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/647861.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 5,
+                  "characterName": "威廉明娜",
+                  "costumeName": "水上乐园女王",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/827858.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "order": 6,
+                  "characterName": "黛安娜",
+                  "costumeName": "反乌托邦",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/308156.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                {
+                  "order": 7,
+                  "characterName": "奥利维尔",
+                  "costumeName": "使者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/31/221586.png",
+                  "actionType": "damage",
+                  "sp": 1
+                }
+              ]
+            },
+            {
+              "roundIndex": 2,
+              "turnLabel": "T3",
+              "extraAdd": 10,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "pos": 9,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "水上精灵",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/25/803519.png",
+                  "actionType": "skills",
+                  "sp": 6
+                },
+                {
+                  "order": 2,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 3,
+                  "characterName": "杰尼斯",
+                  "costumeName": "水上守护者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/3/120508.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 4,
+                  "characterName": "威廉明娜",
+                  "costumeName": "钢铁君主",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/3/10/963211.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 5,
+                  "characterName": "赛尔",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/879788.png",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 6,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 7,
+                  "characterName": "奥利维尔",
+                  "costumeName": "信实之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/10/18/984753.png",
+                  "actionType": "skills",
+                  "sp": 2
+                }
+              ]
+            },
+            {
+              "roundIndex": 3,
+              "turnLabel": "T5",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "pos": 9,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "纯白祝福",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 2,
+                  "characterName": "杰尼斯",
+                  "costumeName": "罗宾汉",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/250182.webp",
+                  "actionType": "skills",
+                  "sp": 0
+                },
+                {
+                  "order": 3,
+                  "characterName": "威廉明娜",
+                  "costumeName": "水上乐园女王",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/827858.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "order": 4,
+                  "characterName": "赛尔",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/879788.png",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                {
+                  "order": 5,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                {
+                  "order": 6,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "order": 7,
+                  "characterName": "奥利维尔",
+                  "costumeName": "堕落之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/17/321473.png",
+                  "actionType": "damage",
+                  "sp": 1
+                }
+              ]
+            },
+            {
+              "roundIndex": 4,
+              "turnLabel": "T7",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "pos": 9,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "贪婪之星",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/957254.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 2,
+                  "characterName": "杰尼斯",
+                  "costumeName": "水上守护者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/3/120508.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 3,
+                  "characterName": "威廉明娜",
+                  "costumeName": "钢铁君主",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/3/10/963211.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 4,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 5,
+                  "characterName": "赛尔",
+                  "costumeName": "新进员工",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/647861.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 6,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "order": 7,
+                  "characterName": "奥利维尔",
+                  "costumeName": "信实之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/10/18/984753.png",
+                  "actionType": "skills",
+                  "sp": 2
+                }
+              ]
+            },
+            {
+              "roundIndex": 5,
+              "turnLabel": "T9",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "pos": 9,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "纯白祝福",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 2,
+                  "characterName": "杰尼斯",
+                  "costumeName": "罗宾汉",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/250182.webp",
+                  "actionType": "skills",
+                  "sp": 0
+                },
+                {
+                  "order": 3,
+                  "characterName": "威廉明娜",
+                  "costumeName": "水上乐园女王",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/827858.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "order": 4,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                {
+                  "order": 5,
+                  "characterName": "赛尔",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/879788.png",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 6,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "order": 7,
+                  "characterName": "奥利维尔",
+                  "costumeName": "堕落之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/17/321473.png",
+                  "actionType": "skills",
+                  "sp": 1
+                }
+              ]
+            },
+            {
+              "roundIndex": 6,
+              "turnLabel": "T11",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "pos": 9,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "水上精灵",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/25/803519.png",
+                  "actionType": "skills",
+                  "sp": 6
+                },
+                {
+                  "order": 2,
+                  "characterName": "杰尼斯",
+                  "costumeName": "水上守护者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/3/120508.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 3,
+                  "characterName": "威廉明娜",
+                  "costumeName": "钢铁君主",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/3/10/963211.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 4,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 5,
+                  "characterName": "赛尔",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/879788.png",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                {
+                  "order": 6,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 7,
+                  "characterName": "奥利维尔",
+                  "costumeName": "使者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/31/221586.png",
+                  "actionType": "skills",
+                  "sp": 1
+                }
+              ]
+            },
+            {
+              "roundIndex": 7,
+              "turnLabel": "T13",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "pos": 9,
+                  "characterName": "海伦娜",
+                  "costumeName": "顶尖偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/708052.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "纯白祝福",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 2,
+                  "characterName": "杰尼斯",
+                  "costumeName": "罗宾汉",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/250182.webp",
+                  "actionType": "skills",
+                  "sp": 0
+                },
+                {
+                  "order": 3,
+                  "characterName": "威廉明娜",
+                  "costumeName": "水上乐园女王",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/827858.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "order": 4,
+                  "characterName": "海伦娜",
+                  "costumeName": "顶尖偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/708052.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 5,
+                  "characterName": "赛尔",
+                  "costumeName": "新进员工",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/647861.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 6,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "order": 7,
+                  "characterName": "奥利维尔",
+                  "costumeName": "堕落之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/17/321473.png",
+                  "actionType": "skills",
+                  "sp": 1
+                }
+              ]
+            },
+            {
+              "roundIndex": 8,
+              "turnLabel": "T15",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "pos": 9,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "贪婪之星",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/957254.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 2,
+                  "characterName": "杰尼斯",
+                  "costumeName": "水上守护者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/3/120508.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 3,
+                  "characterName": "威廉明娜",
+                  "costumeName": "钢铁君主",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/3/10/963211.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 4,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 5,
+                  "characterName": "赛尔",
+                  "costumeName": "新进员工",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/647861.png",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "order": 6,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "order": 7,
+                  "characterName": "奥利维尔",
+                  "costumeName": "信实之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/10/18/984753.png",
+                  "actionType": "skills",
+                  "sp": 2
+                }
+              ]
+            },
+            {
+              "roundIndex": 9,
+              "turnLabel": "T17",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "pos": 9,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "纯白祝福",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 2,
+                  "characterName": "杰尼斯",
+                  "costumeName": "罗宾汉",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/250182.webp",
+                  "actionType": "skills",
+                  "sp": 0
+                },
+                {
+                  "order": 3,
+                  "characterName": "威廉明娜",
+                  "costumeName": "水上乐园女王",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/827858.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "order": 4,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "damage",
+                  "sp": 1
+                },
+                {
+                  "order": 5,
+                  "characterName": "赛尔",
+                  "costumeName": "新进员工",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/647861.png",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "order": 6,
+                  "characterName": "黛安娜",
+                  "costumeName": "未知探究者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/926152.webp",
+                  "actionType": "damage",
+                  "sp": 2
+                },
+                {
+                  "order": 7,
+                  "characterName": "奥利维尔",
+                  "costumeName": "堕落之翼",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/17/321473.png",
+                  "actionType": "skills",
+                  "sp": 1
+                }
+              ]
+            }
+          ],
+          "requiredCostumes": [
+            {
+              "characterName": "黛安娜",
+              "costumes": [
+                "反乌托邦",
+                "未知探究者"
+              ]
+            },
+            {
+              "characterName": "海伦娜",
+              "costumes": [
+                "顶尖偶像",
+                "B级偶像"
+              ]
+            },
+            {
+              "characterName": "杰尼斯",
+              "costumes": [
+                "罗宾汉",
+                "水上守护者"
+              ]
+            },
+            {
+              "characterName": "芮彼泰雅",
+              "costumes": [
+                "贪婪之星",
+                "水上精灵",
+                "纯白祝福"
+              ]
+            },
+            {
+              "characterName": "赛尔",
+              "costumes": [
+                "新进员工",
+                "B级偶像"
+              ]
+            },
+            {
+              "characterName": "奥利维尔",
+              "costumes": [
+                "使者",
+                "信实之翼",
+                "堕落之翼"
+              ]
+            },
+            {
+              "characterName": "威廉明娜",
+              "costumes": [
+                "水上乐园女王",
+                "钢铁君主"
+              ]
+            }
+          ]
         }
       ],
       "images": [
@@ -141,12 +2847,44 @@
       "configText": "accleracter的\n三队高配卷分轴（120e+）\n此轴适合老登玩家卷排名，用到的火以及输出很多，中登萌新慎抄\n此轴打的\n挑战难度\n队伍代码：\nFH6UC8D4HG\n（如复制不上请手动输入）\n配置：\n输出辅助全满，好感全满\n全员穿物抗装。\n注意尤里，米卡，赛尔需要堆适量生命值！请参考下方装备参考，生命值不能比参考低。\n尤里，绑回归偶像，生命值不能比这个低\n米卡埃拉，绑办公室OL皮，生命值不能比这个低\n赛尔\n神UT，绑圣诞皮",
       "members": [
         {
-          "characterName": "悠丝缇亚",
+          "characterName": "阿里内斯",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "鲁",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "神圣悠丝缇亚",
           "role": "主C输出",
           "targetDef": 0,
           "targetMres": 0,
           "preferDps": true,
           "preferHp": false
+        },
+        {
+          "characterName": "布莱德",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "黎维塔",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
         },
         {
           "characterName": "赛尔",
@@ -158,19 +2896,160 @@
         },
         {
           "characterName": "尤里",
-          "role": "辅助/抗伤",
-          "targetDef": 90,
+          "role": "主C输出",
+          "targetDef": 0,
           "targetMres": 0,
-          "preferDps": false,
-          "preferHp": true
+          "preferDps": true,
+          "preferHp": false
         },
         {
           "characterName": "米卡埃拉",
-          "role": "辅助/抗伤",
-          "targetDef": 90,
+          "role": "主C输出",
+          "targetDef": 0,
           "targetMres": 0,
-          "preferDps": false,
-          "preferHp": true
+          "preferDps": true,
+          "preferHp": false
+        }
+      ],
+      "battleFlows": [
+        {
+          "tempId": "859",
+          "spSetting": {
+            "total": 15,
+            "roundAdd": 4
+          },
+          "remark": "",
+          "roundCount": 1,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                {
+                  "pos": 0,
+                  "characterName": "阿里内斯",
+                  "costumeName": "活力祭司",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/43637/2025/2/17/487749.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                null,
+                null,
+                {
+                  "pos": 3,
+                  "characterName": "鲁",
+                  "costumeName": "小红帽",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/17/733807.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "pos": 4,
+                  "characterName": "神圣悠丝缇亚",
+                  "costumeName": "找回的命运",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                  "actionType": "skills",
+                  "sp": 5
+                },
+                {
+                  "pos": 5,
+                  "characterName": "布莱德",
+                  "costumeName": "小公主",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/154009.webp",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 10,
+                  "characterName": "黎维塔",
+                  "costumeName": "暗黑圣女",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "阿里内斯",
+                  "costumeName": "活力祭司",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/43637/2025/2/17/487749.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 2,
+                  "characterName": "黎维塔",
+                  "costumeName": "暗黑圣女",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 3,
+                  "characterName": "鲁",
+                  "costumeName": "小红帽",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/17/733807.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 4,
+                  "characterName": "神圣悠丝缇亚",
+                  "costumeName": "找回的命运",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                  "actionType": "skills",
+                  "sp": 5
+                },
+                {
+                  "order": 5,
+                  "characterName": "布莱德",
+                  "costumeName": "小公主",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/154009.webp",
+                  "actionType": "skills",
+                  "sp": 4
+                }
+              ]
+            }
+          ],
+          "requiredCostumes": [
+            {
+              "characterName": "阿里内斯",
+              "costumes": [
+                "活力祭司"
+              ]
+            },
+            {
+              "characterName": "鲁",
+              "costumes": [
+                "小红帽"
+              ]
+            },
+            {
+              "characterName": "神圣悠丝缇亚",
+              "costumes": [
+                "找回的命运"
+              ]
+            },
+            {
+              "characterName": "布莱德",
+              "costumes": [
+                "小公主"
+              ]
+            },
+            {
+              "characterName": "黎维塔",
+              "costumes": [
+                "暗黑圣女"
+              ]
+            }
+          ]
         }
       ],
       "images": [

@@ -198,6 +198,41 @@ export interface DataMeta {
   sourceHashes: Record<string, string>;
 }
 
+export interface BattleGridCell {
+  pos: number; // 0..11 (3 rows x 4 cols)
+  characterName: string;
+  costumeName: string;
+  icon: string;
+  actionType: 'skills' | 'attack' | 'dead' | string;
+  sp: number | null;
+}
+
+export interface BattleActionStep {
+  order: number;
+  characterName: string;
+  costumeName: string;
+  icon: string;
+  actionType: string;
+  sp: number | null;
+}
+
+export interface BattleRoundFlow {
+  roundIndex: number;
+  turnLabel: string; // T1, T3, T5...
+  extraAdd: number;
+  grid: Array<BattleGridCell | null>;
+  actionOrder: BattleActionStep[];
+}
+
+export interface BattleFlowData {
+  tempId: string;
+  spSetting: { total: number; roundAdd: number };
+  remark: string;
+  roundCount: number;
+  rounds: BattleRoundFlow[];
+  requiredCostumes: Array<{ characterName: string; costumes: string[] }>;
+}
+
 /** Latest Fiend Hunter (本期魔兽) structured guide */
 export interface FiendMemberTarget {
   characterName: string;
@@ -216,6 +251,7 @@ export interface FiendRotation {
   battleCode: string;
   configText: string;
   members: FiendMemberTarget[];
+  battleFlows?: BattleFlowData[];
   images: string[];
 }
 
@@ -255,6 +291,7 @@ export interface PvpTeam {
   preemptive: string;
   note: string;
   members: PvpMemberTarget[];
+  battleFlow?: BattleFlowData | null;
   images: string[];
 }
 
@@ -280,6 +317,7 @@ export interface OwnedCostumeState {
   dup: 0 | 1 | 2 | 3 | 4 | 5;
   spPotential: boolean;
   maxPotential: boolean;
+  burstLevel?: 0 | 1 | 2 | 3;
 }
 
 export interface UserDataExport {
@@ -364,6 +402,10 @@ export interface ConstraintMemberResult {
   maxDup: number;
   assignedGear: Partial<Record<GearSlot, GearItem>>;
   panel: ComputedCharPanel;
+  /** Sum of refinement scores on Weapon + Glove + Accessory (e.g., 63C / 66C) */
+  offenseGearScoreC: number;
+  /** Crit rate overflow converted into Crit DMG (2026 Affinity +50% Crit mechanic) */
+  effectiveCritDmgWithOverflow: number;
   defMet: boolean;
   mresMet: boolean;
   defGap: number;

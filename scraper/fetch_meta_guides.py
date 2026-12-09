@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
-"""Fetch & parse the latest Fiend Hunter (本期魔兽), Mirror Wars PVP (PVP最新阵容),
-and Golden Colosseum (黄金竞技场) guides from GameKee into:
-  - public/data/fiend_hunter.json
-  - public/data/pvp_meta.json
+"""v3 Meta Guide Scraper:
+Fetches & structures:
+  1. Latest Fiend Hunter (本期魔兽) + all embedded `battle-array` turn-by-turn flows
+     via /v1/userBattleTemp/detail?id=<tempId> (R1..R9, 3x4 grid, 1..5 action order, costume switches)
+     -> public/data/fiend_hunter.json
+  2. Latest Mirror Wars PVP (PVP最新阵容, 攻/守) + embedded `battle-array` 3x4 grids & turn orders
+     + Golden Colosseum (黄金竞技场)
+     -> public/data/pvp_meta.json
 """
 
 import json
@@ -29,20 +33,25 @@ HEADERS = {
     "game-id": "50118",
 }
 
-# Common Chinese BD2 community nicknames -> canonical character name in characters.json
+# Accurate BD2 nickname -> canonical character name (神圣悠丝缇亚 != 悠丝缇亚!)
 NICKNAME_MAP: Dict[str, str] = {
-    "神ut": "悠丝缇亚",
+    "神圣悠丝缇亚": "神圣悠丝缇亚",
+    "神ut": "神圣悠丝缇亚",
     "ut妈": "奥利维尔",
     "utm": "奥利维尔",
+    "奥利维尔": "奥利维尔",
     "ut": "悠丝缇亚",
+    "悠丝缇亚": "悠丝缇亚",
     "泳泰": "泰瑞丝",
     "泰瑞斯": "泰瑞丝",
     "泰瑞丝": "泰瑞丝",
     "沙拉": "莎赫拉查德",
     "莎拉": "莎赫拉查德",
+    "莎赫拉查德": "莎赫拉查德",
     "dj": "贝那卡",
     "贝那卡": "贝那卡",
     "光盾": "格兰希特",
+    "格兰希特": "格兰希特",
     "风盾": "莱克莉丝",
     "莱克莉丝": "莱克莉丝",
     "屁弓": "杰尼斯",
@@ -66,27 +75,48 @@ NICKNAME_MAP: Dict[str, str] = {
     "戴安娜": "黛安娜",
     "黛安娜": "黛安娜",
     "芮彼": "芮彼泰雅",
+    "芮彼泰雅": "芮彼泰雅",
     "赛尔": "赛尔",
     "尤里": "尤里",
     "米卡": "米卡埃拉",
+    "米卡埃拉": "米卡埃拉",
     "小公主": "布莱德",
-    "克蕾西亚": "克蕾西亚",
+    "布莱德": "布莱德",
     "天守克蕾西亚": "克蕾西亚",
+    "克蕾西亚": "克蕾西亚",
     "露比雅": "露比雅",
     "西利亚": "西利亚",
     "内布利斯": "内布利斯",
     "威廉明娜": "威廉明娜",
+    "索妮亚": "索妮亚",
     "罗安": "罗安",
     "莱维亚": "莱维亚",
     "斐杰": "斐杰",
     "提尔": "提尔",
+    "阿里内斯": "阿里内斯",
+    "帕莱特": "帕莱特",
 }
 
 ELEM_WEAKNESS = {"暗": "光", "光": "暗", "火": "水", "水": "风", "风": "火"}
+CARRY_NAMES = {
+    "神圣悠丝缇亚",
+    "悠丝缇亚",
+    "奥利维尔",
+    "斐杰",
+    "内布利斯",
+    "罗安",
+    "提尔",
+    "威廉明娜",
+    "尤里",
+    "米卡埃拉",
+    "布莱德",
+    "马莫尼勒",
+    "露比雅",
+}
 
 
 def polite_get(url: str) -> requests.Response:
-    time.sleep(1.05)
+    time.sleep(0.9)
     r = requests.get(url, headers=HEADERS, timeout=15)
     r.raise_for_status()
     return r
@@ -95,17 +125,25 @@ def polite_get(url: str) -> requests.Response:
 def norm_img(src: str) -> str:
     if not src:
         return ""
-    return ("https:" + src) if src.startswith("//") else src
+    s = str(src).strip()
+    return ("https:" + s) if s.startswith("//") else s
 
 
-def extract_block_text_and_images(block: Any) -> Tuple[str, List[str]]:
+def extract_block_parts(block: Any) -> Tuple[str, List[str], List[str]]:
+    """Extract (text, image_urls, battle_array_temp_ids) from a GameKee Slate block."""
     texts: List[str] = []
     imgs: List[str] = []
+    temp_ids: List[str] = []
 
     def walk(n: Any) -> None:
         if isinstance(n, dict):
-            if n.get("type") == "image" and n.get("src"):
-                imgs.append(norm_img(str(n["src"])))
+            ntype = n.get("type")
+            if ntype == "image" and n.get("src"):
+                imgs.append(norm_img(n["src"]))
+            elif ntype == "battle-array":
+                tid = (n.get("data") or {}).get("tempId")
+                if tid:
+                    temp_ids.append(str(tid))
             if isinstance(n.get("text"), str) and n["text"].strip():
                 texts.append(n["text"].strip())
             for v in n.values():
@@ -115,31 +153,121 @@ def extract_block_text_and_images(block: Any) -> Tuple[str, List[str]]:
                 walk(it)
 
     walk(block)
-    return "\n".join(texts), imgs
+    return "\n".join(texts), imgs, list(dict.fromkeys(temp_ids))
+
+
+def fetch_battle_temp(temp_id: str) -> Optional[Dict[str, Any]]:
+    """Fetch structured turn-by-turn 3x4 grid & action order from /v1/userBattleTemp/detail."""
+    try:
+        resp = polite_get(f"https://www.gamekee.com/v1/userBattleTemp/detail?id={temp_id}").json()
+        data = resp.get("data")
+        if not data or not data.get("content"):
+            return None
+        content = json.loads(data["content"])
+        sp_setting = content.get("spSetting") or {"total": 0, "roundAdd": 0}
+        raw_rounds = content.get("roundInfos") or []
+
+        rounds: List[Dict[str, Any]] = []
+        unique_chars: Dict[str, List[str]] = {}  # charName -> [costumeNames]
+
+        for r_idx, rd in enumerate(raw_rounds):
+            grid_cells: List[Optional[Dict[str, Any]]] = []
+            for pos, cell in enumerate(rd.get("ourPositionData") or []):
+                if isinstance(cell, dict) and cell.get("name"):
+                    cname = str(cell.get("name")).strip()
+                    cskin = cell.get("currentSkin") or {}
+                    skin_name = str(cskin.get("name") or "").strip()
+                    cstr = cell.get("currentStrengthen") or {}
+                    sp_val = cstr.get("sp")
+                    sp_int = int(re.search(r"-?\d+", str(sp_val)).group(0)) if sp_val is not None and re.search(r"-?\d+", str(sp_val)) else None
+                    icon = norm_img(cskin.get("icon") or cell.get("icon_1") or cell.get("icon") or "")
+                    grid_cells.append(
+                        {
+                            "pos": pos,
+                            "characterName": cname,
+                            "costumeName": skin_name,
+                            "icon": icon,
+                            "actionType": cell.get("actionType") or "skills",
+                            "sp": sp_int,
+                        }
+                    )
+                    if cname not in unique_chars:
+                        unique_chars[cname] = []
+                    if skin_name and skin_name not in unique_chars[cname]:
+                        unique_chars[cname].append(skin_name)
+                else:
+                    grid_cells.append(None)
+
+            # Pad grid to 12 cells (3 rows x 4 cols)
+            while len(grid_cells) < 12:
+                grid_cells.append(None)
+
+            action_order: List[Dict[str, Any]] = []
+            for s_idx, item in enumerate(rd.get("ourSortData") or []):
+                if not isinstance(item, dict) or not item.get("name"):
+                    continue
+                cname = str(item.get("name")).strip()
+                cskin = item.get("currentSkin") or {}
+                skin_name = str(cskin.get("name") or "").strip()
+                cstr = item.get("currentStrengthen") or {}
+                sp_val = cstr.get("sp")
+                sp_int = int(re.search(r"-?\d+", str(sp_val)).group(0)) if sp_val is not None and re.search(r"-?\d+", str(sp_val)) else None
+                icon = norm_img(cskin.get("icon") or item.get("icon_1") or item.get("icon") or "")
+                action_order.append(
+                    {
+                        "order": s_idx + 1,
+                        "characterName": cname,
+                        "costumeName": skin_name,
+                        "icon": icon,
+                        "actionType": item.get("actionType") or "skills",
+                        "sp": sp_int,
+                    }
+                )
+                if cname not in unique_chars:
+                    unique_chars[cname] = []
+                if skin_name and skin_name not in unique_chars[cname]:
+                    unique_chars[cname].append(skin_name)
+
+            rounds.append(
+                {
+                    "roundIndex": r_idx + 1,
+                    "turnLabel": f"T{r_idx * 2 + 1}",
+                    "extraAdd": rd.get("extraAdd") or 0,
+                    "grid": grid_cells[:12],
+                    "actionOrder": action_order,
+                }
+            )
+
+        return {
+            "tempId": str(temp_id),
+            "spSetting": sp_setting,
+            "remark": content.get("remark") or "",
+            "roundCount": len(rounds),
+            "rounds": rounds,
+            "requiredCostumes": [
+                {"characterName": k, "costumes": v} for k, v in unique_chars.items()
+            ],
+        }
+    except Exception as exc:
+        print(f"  [WARN] fetch_battle_temp({temp_id}) failed: {exc}")
+        return None
 
 
 def resolve_nickname(raw: str) -> str:
     low = raw.strip().lower()
     if low in NICKNAME_MAP:
         return NICKNAME_MAP[low]
-    for k, v in NICKNAME_MAP.items():
-        if k == low:
-            return v
     return raw.strip()
 
 
 def parse_pvp_member_targets(text: str, member_names: List[str]) -> List[Dict[str, Any]]:
-    """Parse per-member resistance & build targets (e.g., 90双抗, 90物抗, 140物抗, 90魔抗纯血, 专武)
-    from the PVP guide's text."""
-    # Reverse map canonical -> list of aliases to search in text
     aliases_by_canon: Dict[str, List[str]] = {}
     for nick, canon in NICKNAME_MAP.items():
         aliases_by_canon.setdefault(canon, []).append(nick)
 
-    # Split text into clauses by Chinese/English commas and newlines
     clauses = re.split(r"[，,。\n；;]+", text)
-
     members: List[Dict[str, Any]] = []
+
     for raw_name in member_names:
         canon = resolve_nickname(raw_name)
         aliases = list(dict.fromkeys([raw_name.lower(), canon.lower()] + aliases_by_canon.get(canon, [])))
@@ -151,12 +279,10 @@ def parse_pvp_member_targets(text: str, member_names: List[str]) -> List[Dict[st
         prefer_ex = False
         req_note = ""
 
-        # Check clauses mentioning this member (also handles grouped clauses like "屁弓，风盾90双抗")
         matched_clause = ""
         for idx, cl in enumerate(clauses):
             cl_low = cl.lower()
             if any(a in cl_low for a in aliases):
-                # If this clause has no numbers/keywords, check next clause (e.g. "屁弓，风盾90双抗")
                 combined = cl
                 if not re.search(r"(90|105|120|140|双抗|物抗|魔抗|纯血|输出|爆伤|专武)", cl) and idx + 1 < len(clauses):
                     combined = cl + "，" + clauses[idx + 1]
@@ -170,13 +296,10 @@ def parse_pvp_member_targets(text: str, member_names: List[str]) -> List[Dict[st
                 target_mres = max(target_mres, 90)
             m_def = re.search(r"(\d{2,3})\s*物抗|物抗\s*(\d{2,3})", matched_clause)
             if m_def:
-                val = int(m_def.group(1) or m_def.group(2))
-                target_def = max(target_def, val)
+                target_def = max(target_def, int(m_def.group(1) or m_def.group(2)))
             m_mres = re.search(r"(\d{2,3})\s*魔抗|魔抗\s*(\d{2,3})", matched_clause)
             if m_mres:
-                val = int(m_mres.group(1) or m_mres.group(2))
-                target_mres = max(target_mres, val)
-            # Generic "泳泰90" without 物/魔 -> 90 def/mres
+                target_mres = max(target_mres, int(m_mres.group(1) or m_mres.group(2)))
             if target_def == 0 and target_mres == 0 and re.search(r"90", matched_clause):
                 target_def = 90
             if "纯血" in matched_clause or "血" in matched_clause:
@@ -212,7 +335,6 @@ def fetch_fiend_hunter(content_id: int) -> Dict[str, Any]:
     title = meta.get("title") or "本期魔兽"
     blocks = json.loads(polite_get("https:" + meta["content_cdn"]).json()["content"])
 
-    # Detect element & boss damage type
     m_elem = re.search(r"[（(]([水火风光暗])[）)]", title)
     boss_element = m_elem.group(1) if m_elem else "未知"
     weakness_element = ELEM_WEAKNESS.get(boss_element, "未知")
@@ -221,15 +343,14 @@ def fetch_fiend_hunter(content_id: int) -> Dict[str, Any]:
     rotations: List[Dict[str, Any]] = []
     extra_codes: List[Dict[str, str]] = []
     current_category = "标准轴"
-
     boss_dmg_type = "物理"
     low_bar = ""
     despair_bar = ""
 
     for idx, b in enumerate(blocks):
         btype = b.get("type")
-        txt, imgs = extract_block_text_and_images(b)
-        if not txt and not imgs:
+        txt, imgs, temp_ids = extract_block_parts(b)
+        if not txt and not imgs and not temp_ids:
             continue
 
         if btype in ("header3", "header4", "header2"):
@@ -265,24 +386,34 @@ def fetch_fiend_hunter(content_id: int) -> Dict[str, Any]:
             code_m = re.search(r"\b(FH[A-Z0-9]{6,12})\b", full_text)
             battle_code = code_m.group(1) if code_m else ""
 
-            # Title usually in first 2 lines
-            rot_title = " ".join(lines[:2])[:55] if lines else f"{current_category} #{len(rotations)+1}"
+            rot_title = " ".join(lines[:2])[:58] if lines else f"{current_category} #{len(rotations)+1}"
             dmg_m = re.search(r"[（(]([\d.]+[eE亿]\+?)[）)]", full_text)
             est_dmg = dmg_m.group(1) if dmg_m else ""
 
-            # Extract mentioned characters (canonicalized, deduplicated)
-            mentioned: List[str] = []
-            low_full = full_text.lower()
-            for nick, canon in NICKNAME_MAP.items():
-                if len(nick) >= 2 and nick in low_full and canon not in mentioned:
-                    mentioned.append(canon)
-            if not mentioned:
-                mentioned = ["悠丝缇亚", "海伦娜", "泰瑞丝", "黛安娜"]
+            # Fetch real turn-by-turn battle-array flows!
+            battle_flows: List[Dict[str, Any]] = []
+            for tid in temp_ids:
+                bt = fetch_battle_temp(tid)
+                if bt:
+                    battle_flows.append(bt)
 
-            # Build per-member gear targets: 1st carry = DPS, others = boss resistance (90% DEF or 90% MRES)
+            # Build exact member list from real battle_flows first, then supplement from text
+            member_names: List[str] = []
+            for bf in battle_flows:
+                for rc in bf.get("requiredCostumes") or []:
+                    cn = rc["characterName"]
+                    if cn not in member_names:
+                        member_names.append(cn)
+            low_full = full_text.lower()
+            for nick in ("神ut", "海伦娜", "泰瑞丝", "黛安娜", "黎维塔", "芮彼", "赛尔", "克蕾西亚", "布莱德", "尤里", "米卡", "威廉明娜"):
+                if nick in low_full:
+                    cn = NICKNAME_MAP[nick]
+                    if cn not in member_names:
+                        member_names.append(cn)
+
             members = []
-            for m_i, cname in enumerate(mentioned[:10]):
-                is_carry = m_i == 0 or cname in ("悠丝缇亚", "斐杰", "内布利斯", "罗安", "提尔", "威廉明娜")
+            for cname in member_names[:10]:
+                is_carry = cname in CARRY_NAMES
                 members.append(
                     {
                         "characterName": cname,
@@ -303,6 +434,7 @@ def fetch_fiend_hunter(content_id: int) -> Dict[str, Any]:
                     "battleCode": battle_code,
                     "configText": full_text,
                     "members": members,
+                    "battleFlows": battle_flows,
                     "images": imgs,
                 }
             )
@@ -338,11 +470,11 @@ def fetch_pvp_and_colosseum(pvp_id: int = 618249, tier_id: int = 673845, colosse
 
     for idx, b in enumerate(blocks):
         btype = b.get("type")
-        txt, imgs = extract_block_text_and_images(b)
+        txt, imgs, temp_ids = extract_block_parts(b)
         if btype in ("header4", "header3"):
             clean_h = txt.replace("\ufeff", "").strip()
             if "低保" in clean_h:
-                break  # Keep the latest main meta section clean
+                break
             if clean_h:
                 section_title = clean_h
             continue
@@ -361,23 +493,23 @@ def fetch_pvp_and_colosseum(pvp_id: int = 618249, tier_id: int = 673845, colosse
             pre_m = re.search(r"([^\n]*先发[^\n]*)", full_text)
             preemptive = pre_m.group(1).strip()[:80] if pre_m else ""
 
-            # Extract member names from lines ending with ':' or '：' (e.g. "泰瑞丝：", "UT妈：")
-            member_raw: List[str] = []
-            for ln in lines:
-                m_mem = re.match(r"^([^\s：:]{1,10})[：:]$", ln)
-                if m_mem:
-                    nm = m_mem.group(1)
-                    if nm not in ("配置", "注意", "备注", "装备", "抗性"):
-                        member_raw.append(nm)
+            # Fetch real 3x4 battle-array if embedded
+            battle_flow = fetch_battle_temp(temp_ids[0]) if temp_ids else None
 
-            # Fallback if no colon lines found
+            member_raw: List[str] = []
+            if battle_flow and battle_flow.get("rounds"):
+                r0 = battle_flow["rounds"][0]
+                for act in r0.get("actionOrder") or []:
+                    if act["characterName"] not in member_raw:
+                        member_raw.append(act["characterName"])
+
             if len(member_raw) < 3:
-                low_t = full_text.lower()
-                for nick in ("泰瑞丝", "泳泰", "沙拉", "莎拉", "dj", "光盾", "风盾", "ut妈", "utm", "屁弓", "杰尼斯", "猫盾", "鲁", "魅魔", "章鱼", "爱丽洁", "黎维塔", "暗弓", "海伦娜", "戴安娜", "赛尔", "洛琪希"):
-                    if nick in low_t and len(member_raw) < 5:
-                        canon = resolve_nickname(nick)
-                        if all(resolve_nickname(x) != canon for x in member_raw):
-                            member_raw.append(nick)
+                for ln in lines:
+                    m_mem = re.match(r"^([^\s：:]{1,10})[：:]$", ln)
+                    if m_mem:
+                        nm = m_mem.group(1)
+                        if nm not in ("配置", "注意", "备注", "装备", "抗性") and nm not in member_raw:
+                            member_raw.append(nm)
 
             members = parse_pvp_member_targets(full_text, member_raw[:5])
 
@@ -391,11 +523,12 @@ def fetch_pvp_and_colosseum(pvp_id: int = 618249, tier_id: int = 673845, colosse
                     "preemptive": preemptive,
                     "note": full_text,
                     "members": members,
+                    "battleFlow": battle_flow,
                     "images": imgs,
                 }
             )
 
-    # Fetch Golden Colosseum guide summary & images
+    # Golden Colosseum
     col_meta = polite_get(f"https://www.gamekee.com/v1/content/detail/{colosseum_id}").json()["data"]
     col_date = (
         datetime.fromtimestamp(col_meta.get("updated_at"), tz=timezone.utc).strftime("%Y-%m-%d")
@@ -406,7 +539,7 @@ def fetch_pvp_and_colosseum(pvp_id: int = 618249, tier_id: int = 673845, colosse
     col_texts: List[str] = []
     col_imgs: List[str] = []
     for b in col_blocks:
-        t, im = extract_block_text_and_images(b)
+        t, im, _ = extract_block_parts(b)
         if t:
             col_texts.append(t)
         col_imgs.extend(im)
@@ -429,7 +562,6 @@ def fetch_pvp_and_colosseum(pvp_id: int = 618249, tier_id: int = 673845, colosse
 
 def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    # Dynamically discover latest 本期魔兽 content_id from GameKee entry tree
     entries = polite_get("https://www.gamekee.com/v1/wiki/entry").json()["data"]["entry_list"]
     fh_id = 733349
     for top in entries:
@@ -440,19 +572,24 @@ def main() -> None:
                     fh_id = int(leaf["content_id"])
                     break
 
-    print(f"[MetaGuides] Fetching latest Fiend Hunter (id={fh_id})...")
+    print(f"[MetaGuides v3] Fetching latest Fiend Hunter (id={fh_id}) + battle-array flows...")
     fh_data = fetch_fiend_hunter(fh_id)
     (OUT_DIR / "fiend_hunter.json").write_text(
         json.dumps(fh_data, ensure_ascii=False, indent=2), encoding="utf-8"
     )
-    print(f"  -> {fh_data['title']} | rotations={len(fh_data['rotations'])} | extraCodes={len(fh_data['extraCodes'])}")
+    total_rounds = sum(
+        sum(bf["roundCount"] for bf in r.get("battleFlows", []))
+        for r in fh_data["rotations"]
+    )
+    print(f"  -> {fh_data['title']} | rotations={len(fh_data['rotations'])} | total_battle_rounds={total_rounds}")
 
-    print("[MetaGuides] Fetching latest Mirror Wars PVP & Golden Colosseum...")
+    print("[MetaGuides v3] Fetching latest Mirror Wars PVP + 3x4 battle-array grids...")
     pvp_data = fetch_pvp_and_colosseum()
     (OUT_DIR / "pvp_meta.json").write_text(
         json.dumps(pvp_data, ensure_ascii=False, indent=2), encoding="utf-8"
     )
-    print(f"  -> PVP teams={len(pvp_data['teams'])} (攻={sum(1 for t in pvp_data['teams'] if t['side']=='进攻')}, 守={sum(1 for t in pvp_data['teams'] if t['side']=='防守')})")
+    with_grid = sum(1 for t in pvp_data["teams"] if t.get("battleFlow"))
+    print(f"  -> PVP teams={len(pvp_data['teams'])} | with_3x4_grid={with_grid}")
 
 
 if __name__ == "__main__":
