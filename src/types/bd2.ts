@@ -32,13 +32,13 @@ export const STAT_LABELS: Record<StatType, string> = {
   critRate: '致命率%',
   hpFlat: '固定生命',
   hpPct: '生命力%',
-  defPct: '防御力%',
-  mresPct: '魔法抵抗%',
+  defPct: '物抗(防御)%',
+  mresPct: '魔抗%',
 };
 
 export interface StatLine {
   type: StatType;
-  value: number; // e.g., 45 for 45%, or 67 for +67 flat
+  value: number;
 }
 
 export interface GearItem {
@@ -46,14 +46,14 @@ export interface GearItem {
   name: string;
   slot: GearSlot;
   grade: GearGrade;
-  /** If set, this is an Exclusive Weapon bound to this character name */
   exclusiveToCharacter?: string;
-  /** Refinement score (0-24, e.g., BBB=15, BBS=18, BSS=20, SSS=24; defaults to 18) */
+  /** Miraheze Wiki: Gear Score 6~24 only affects Basic Attributes, NOT substat options */
   refinementScore: number;
-  /** Refinement grade letters like BBS / CBS / SSS (optional display) */
   refinementLabel?: string;
-  /** Main + sub stats combined or listed individually */
+  /** Combined stats (used directly; basicStats + subStats optional detailed split) */
   stats: StatLine[];
+  basicStats?: StatLine[];
+  subStats?: StatLine[];
   note?: string;
 }
 
@@ -83,7 +83,7 @@ export interface CharacterData {
   avatar: string;
   rarity: string;
   element: string;
-  attackType: string; // '物理' | '魔法'
+  attackType: string;
   target: string;
   knockback: string;
   role: string;
@@ -198,7 +198,83 @@ export interface DataMeta {
   sourceHashes: Record<string, string>;
 }
 
-/** User's owned costume state (stored in localStorage) */
+/** Latest Fiend Hunter (本期魔兽) structured guide */
+export interface FiendMemberTarget {
+  characterName: string;
+  role: string;
+  targetDef: number;
+  targetMres: number;
+  preferDps: boolean;
+  preferHp: boolean;
+}
+
+export interface FiendRotation {
+  id: string;
+  category: string;
+  title: string;
+  estimatedDamage: string;
+  battleCode: string;
+  configText: string;
+  members: FiendMemberTarget[];
+  images: string[];
+}
+
+export interface FiendHunterData {
+  contentId: number;
+  title: string;
+  bossElement: string;
+  weaknessElement: string;
+  bossDamageType: '物理' | '魔法' | string;
+  lowBarDamage: string;
+  despairDamage: string;
+  intro: string;
+  rotations: FiendRotation[];
+  extraCodes: Array<{ code: string; desc: string }>;
+  sourceUrl: string;
+  dataDate: string;
+}
+
+/** Latest Mirror Wars PVP & Golden Colosseum structured guide */
+export interface PvpMemberTarget {
+  displayName: string;
+  characterName: string;
+  targetDef: number;
+  targetMres: number;
+  preferHp: boolean;
+  preferDps: boolean;
+  preferExWeapon: boolean;
+  requirementNote: string;
+}
+
+export interface PvpTeam {
+  id: string;
+  title: string;
+  side: '进攻' | '防守';
+  initialSp: number;
+  winrate: string;
+  preemptive: string;
+  note: string;
+  members: PvpMemberTarget[];
+  images: string[];
+}
+
+export interface ColosseumData {
+  title: string;
+  sourceUrl: string;
+  dataDate: string;
+  summary: string;
+  images: string[];
+}
+
+export interface PvpMetaData {
+  sectionTitle: string;
+  pvpSourceUrl: string;
+  pvpTierUrl: string;
+  pvpDate: string;
+  teams: PvpTeam[];
+  colosseum: ColosseumData;
+}
+
 export interface OwnedCostumeState {
   owned: boolean;
   dup: 0 | 1 | 2 | 3 | 4 | 5;
@@ -245,7 +321,7 @@ export interface CalculatedTeamResult {
   title: string;
   mode: string;
   sourceType: 'guide_match' | 'auto_build';
-  matchRate?: number; // 0..100 for guide_match
+  matchRate?: number;
   missingCount?: number;
   totalSpCost: number;
   totalSpRecover: number;
@@ -267,4 +343,29 @@ export interface CalculatedTeamResult {
   note: string;
   sourceUrl?: string;
   dataDate?: string;
+}
+
+export interface ConstraintMemberSpec {
+  displayName: string;
+  characterName: string;
+  roleLabel: string;
+  targetDef: number;
+  targetMres: number;
+  preferDps: boolean;
+  preferHp: boolean;
+  preferExWeapon?: boolean;
+  requirementNote?: string;
+}
+
+export interface ConstraintMemberResult {
+  spec: ConstraintMemberSpec;
+  character?: CharacterData;
+  ownedCostumesCount: number;
+  maxDup: number;
+  assignedGear: Partial<Record<GearSlot, GearItem>>;
+  panel: ComputedCharPanel;
+  defMet: boolean;
+  mresMet: boolean;
+  defGap: number;
+  mresGap: number;
 }

@@ -4,7 +4,9 @@
 
 @layer base {
   body {
-    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
   }
 }
 
@@ -13,12 +15,12 @@
   height: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #0c0e14;
+  background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: #2a3146;
-  border-radius: 3px;
+  background: #cbd5e1;
+  border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #3f4a6b;
+  background: #94a3b8;
 }

@@ -1,0 +1,1308 @@
+{
+  "sectionTitle": "新版本pvp推荐阵容（26年11月23日更新）",
+  "pvpSourceUrl": "https://www.gamekee.com/zsca2/618249.html",
+  "pvpTierUrl": "https://www.gamekee.com/zsca2/673845.html",
+  "pvpDate": "2026-11-23",
+  "teams": [
+    {
+      "id": "pvp_618249_10",
+      "title": "MirVain的 泳泰单驱散队（防守）",
+      "side": "防守",
+      "initialSp": 6,
+      "winrate": "大师日常挂机25胜率",
+      "preemptive": "UT妈和光盾的虚无之星皮开先发制人！",
+      "note": "MirVain的\n泳泰单驱散队（防守）\n大师日常挂机25胜率\nUT妈和光盾的虚无之星皮开先发制人！\n泳泰90，utm90双抗，沙拉90物抗，dj90魔抗，光盾90物抗\n沙拉没有泳装皮就换原皮，胜率会低一些\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n泰瑞丝：\n莎拉：\n贝那卡：\n光盾：\nUT妈：",
+      "members": [
+        {
+          "displayName": "泰瑞丝",
+          "characterName": "泰瑞丝",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "泳泰单驱散队（防守），大师日常挂机25胜率"
+        },
+        {
+          "displayName": "莎拉",
+          "characterName": "莎赫拉查德",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "沙拉90物抗"
+        },
+        {
+          "displayName": "贝那卡",
+          "characterName": "贝那卡",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "dj90魔抗"
+        },
+        {
+          "displayName": "光盾",
+          "characterName": "格兰希特",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "UT妈和光盾的虚无之星皮开先发制人！，泳泰90"
+        },
+        {
+          "displayName": "UT妈",
+          "characterName": "奥利维尔",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "UT妈和光盾的虚无之星皮开先发制人！，泳泰90"
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_782/h_629/497891/2026/10/23/73142316mwsxonaz.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_628/497891/2026/10/23/87648363mwsxp2kh.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_780/h_627/497891/2026/10/23/45139359mwsxpg7a.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_626/497891/2026/10/23/30036045mwsxrxzp.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_781/h_627/497891/2026/10/23/69246449mwsxsf14.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_12",
+      "title": "MirVain的 猫盾魅魔强攻队（进攻）",
+      "side": "进攻",
+      "initialSp": 5,
+      "winrate": "日常挂机90胜率",
+      "preemptive": "",
+      "note": "MirVain的\n猫盾魅魔强攻队（进攻）\n日常挂机90胜率\n屁弓，风盾90双抗，章鱼，猫盾90魔抗纯血，魅魔140物抗\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n杰尼斯：\n鲁：\n魅魔：\n莱克莉丝：\n马莫尼勒：",
+      "members": [
+        {
+          "displayName": "杰尼斯",
+          "characterName": "杰尼斯",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "屁弓，风盾90双抗"
+        },
+        {
+          "displayName": "鲁",
+          "characterName": "鲁",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "猫盾魅魔强攻队（进攻），日常挂机90胜率"
+        },
+        {
+          "displayName": "魅魔",
+          "characterName": "伊柯利普斯",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "猫盾魅魔强攻队（进攻），日常挂机90胜率"
+        },
+        {
+          "displayName": "莱克莉丝",
+          "characterName": "莱克莉丝",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "风盾90双抗"
+        },
+        {
+          "displayName": "马莫尼勒",
+          "characterName": "马莫尼勒",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferHp": true,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "章鱼，猫盾90魔抗纯血"
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_781/h_627/497891/2026/10/23/21247395mwsx4qdp.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_779/h_629/497891/2026/10/23/95790861mwsx53bu.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_777/h_628/497891/2026/10/23/73090141mwsx8ga0.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_781/h_629/497891/2026/10/23/72450608mwsx8y3p.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_779/h_630/497891/2026/10/23/18898388mwsx9dlz.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_14",
+      "title": "MirVain的 猫盾爱丽洁队（进攻）",
+      "side": "进攻",
+      "initialSp": 5,
+      "winrate": "实测宗师二日常挂机97胜率",
+      "preemptive": "",
+      "note": "MirVain的\n猫盾爱丽洁队（进攻）\n实测宗师二日常挂机97胜率\n猫盾90魔抗，屁弓90双抗，爱丽杰90魔抗有专武带专武，魅魔90物抗，洛琪希90双抗或者90物抗\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n鲁：\n杰尼斯：\n爱丽洁：\n魅魔：\n洛琪希：",
+      "members": [
+        {
+          "displayName": "鲁",
+          "characterName": "鲁",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "猫盾爱丽洁队（进攻），实测宗师二日常挂机97胜率"
+        },
+        {
+          "displayName": "杰尼斯",
+          "characterName": "杰尼斯",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "屁弓90双抗"
+        },
+        {
+          "displayName": "爱丽洁",
+          "characterName": "爱丽洁",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "猫盾爱丽洁队（进攻），实测宗师二日常挂机97胜率"
+        },
+        {
+          "displayName": "魅魔",
+          "characterName": "伊柯利普斯",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "魅魔90物抗"
+        },
+        {
+          "displayName": "洛琪希",
+          "characterName": "洛琪希",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "洛琪希90双抗或者90物抗"
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_775/h_630/497891/2026/10/10/08588249mwa49kg4.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_774/h_626/497891/2026/10/10/12833515mwa49xux.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_777/h_625/497891/2026/10/10/13322495mwa4abt1.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_776/h_627/497891/2026/10/10/10813683mwa4c6z4.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_777/h_629/497891/2026/10/10/64755688mwa4cng5.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_16",
+      "title": "MirVain的 大魅魔强攻队（进攻）",
+      "side": "进攻",
+      "initialSp": 5,
+      "winrate": "宗师2实测日常挂机91胜率",
+      "preemptive": "",
+      "note": "MirVain的\n大魅魔强攻队（进攻）\n宗师2实测日常挂机91胜率\n沙拉90物抗（不能纯输出会被物抗光盾反死）按视频中的配，大魅魔90魔抗或者一件物抗一件魔抗，章鱼根据自己环境调整，90物抗90魔抗双90选一，赛尔3w2血90魔抗或者物抗，风盾双90或者65魔抗，90物抗。\n沙拉爆发2是必开的，不然第一回合会自动放技能\n莎拉：\n魅魔：\n章鱼：\n赛尔：\n莱克莉丝：",
+      "members": [
+        {
+          "displayName": "莎拉",
+          "characterName": "莎赫拉查德",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": true,
+          "preferExWeapon": false,
+          "requirementNote": "沙拉90物抗（不能纯输出会被物抗光盾反死）按视频中的配"
+        },
+        {
+          "displayName": "魅魔",
+          "characterName": "伊柯利普斯",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "大魅魔强攻队（进攻），宗师2实测日常挂机91胜率"
+        },
+        {
+          "displayName": "章鱼",
+          "characterName": "马莫尼勒",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "章鱼根据自己环境调整，90物抗90魔抗双90选一"
+        },
+        {
+          "displayName": "赛尔",
+          "characterName": "赛尔",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferHp": true,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "赛尔3w2血90魔抗或者物抗"
+        },
+        {
+          "displayName": "莱克莉丝",
+          "characterName": "莱克莉丝",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "风盾双90或者65魔抗"
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_773/h_626/497891/2026/10/2/62003129mvz4c4u5.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_779/h_626/497891/2026/10/2/30595824mvz4ckgh.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_781/h_626/497891/2026/10/2/05081162mvz4czi4.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_626/497891/2026/10/2/69909629mvz4dig1.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_774/h_625/497891/2026/10/2/12902643mvz4dy4s.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_18",
+      "title": "MirVain的 双嘲讽强攻队（进攻）",
+      "side": "进攻",
+      "initialSp": 5,
+      "winrate": "日常挂机大师二93胜率",
+      "preemptive": "",
+      "note": "MirVain的\n双嘲讽强攻队（进攻）\n日常挂机大师二93胜率\n沙拉90物抗，黎伟塔90物抗纯血，章鱼双90，赛尔双90，风盾双90或者90物抗，65魔抗，黎伟塔的爆发可以不开！\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n莎拉：\n黎维塔：\n章鱼：\n赛尔：\n莱克莉丝：",
+      "members": [
+        {
+          "displayName": "莎拉",
+          "characterName": "莎赫拉查德",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "沙拉90物抗"
+        },
+        {
+          "displayName": "黎维塔",
+          "characterName": "黎维塔",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": true,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "黎伟塔90物抗纯血"
+        },
+        {
+          "displayName": "章鱼",
+          "characterName": "马莫尼勒",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "章鱼双90"
+        },
+        {
+          "displayName": "赛尔",
+          "characterName": "赛尔",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "赛尔双90"
+        },
+        {
+          "displayName": "莱克莉丝",
+          "characterName": "莱克莉丝",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "风盾双90或者90物抗"
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_781/h_627/497891/2026/9/27/64383445mvqak4uc.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_777/h_625/497891/2026/9/27/77364666mvqakkgm.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_779/h_625/497891/2026/9/27/86323510mvqakxh8.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_779/h_628/497891/2026/9/27/25009351mvqalbyj.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_777/h_626/497891/2026/9/27/61122216mvqalvwk.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_20",
+      "title": "MirVain的 暗弓爱丽洁强攻队（进攻）",
+      "side": "进攻",
+      "initialSp": 5,
+      "winrate": "宗师1日常挂机实测90胜率",
+      "preemptive": "",
+      "note": "MirVain的\n暗弓爱丽洁强攻队（进攻）\n宗师1日常挂机实测90胜率\n抗性选择黎伟塔90魔抗纯血，暗弓90魔抗，爱丽杰90物抗，屁弓90物抗纯输出，沙拉90物抗，沙拉可以替换小公主，火兔或者大范围角色\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n黎维塔：\n暗弓：\n爱丽洁：\n杰尼斯：\n莎拉：",
+      "members": [
+        {
+          "displayName": "黎维塔",
+          "characterName": "黎维塔",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferHp": true,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "抗性选择黎伟塔90魔抗纯血"
+        },
+        {
+          "displayName": "暗弓",
+          "characterName": "艾瑞克",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "暗弓爱丽洁强攻队（进攻），宗师1日常挂机实测90胜率"
+        },
+        {
+          "displayName": "爱丽洁",
+          "characterName": "爱丽洁",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "暗弓爱丽洁强攻队（进攻），宗师1日常挂机实测90胜率"
+        },
+        {
+          "displayName": "杰尼斯",
+          "characterName": "杰尼斯",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": true,
+          "preferExWeapon": false,
+          "requirementNote": "屁弓90物抗纯输出"
+        },
+        {
+          "displayName": "莎拉",
+          "characterName": "莎赫拉查德",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "沙拉90物抗"
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_776/h_623/497891/2026/9/26/65937322mvop1ga0.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_779/h_626/497891/2026/9/26/84431298mvop1u26.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_777/h_628/497891/2026/9/26/80176762mvop27xj.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_777/h_626/497891/2026/9/26/85986716mvop2oeh.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_779/h_629/497891/2026/9/26/07906830mvop349d.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_22",
+      "title": "MirVain的 单嘲讽强攻队（进攻）",
+      "side": "进攻",
+      "initialSp": 5,
+      "winrate": "日常挂机大师3九十三胜率",
+      "preemptive": "",
+      "note": "MirVain的\n单嘲讽强攻队（进攻）\n日常挂机大师3九十三胜率\n屁弓双90，dj魔抗，暗弓90物抗可以选着纯输出可以过所有光盾或者视频里的9000血暗弓不会被反击光盾反死，黎伟塔90物抗纯血，风盾双90或者65魔抗90物抗\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n杰尼斯：\ndj：\n暗弓:\n黎维塔：\n莱克莉丝",
+      "members": [
+        {
+          "displayName": "杰尼斯",
+          "characterName": "杰尼斯",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "屁弓双90"
+        },
+        {
+          "displayName": "dj",
+          "characterName": "贝那卡",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "dj魔抗"
+        },
+        {
+          "displayName": "暗弓",
+          "characterName": "艾瑞克",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": true,
+          "preferDps": true,
+          "preferExWeapon": false,
+          "requirementNote": "暗弓90物抗可以选着纯输出可以过所有光盾或者视频里的9000血暗弓不会被反击光盾反死"
+        },
+        {
+          "displayName": "黎维塔",
+          "characterName": "黎维塔",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": true,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "黎伟塔90物抗纯血"
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_629/497891/2026/9/26/37754064mvoov2zw.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_624/497891/2026/9/26/96654591mvoovovi.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_628/497891/2026/9/26/17851562mvoow45t.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_777/h_627/497891/2026/9/26/93029852mvoowkx5.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_777/h_624/497891/2026/9/26/56126443mvoox01l.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_24",
+      "title": "b站MirVain的 爆发ut闪避队（进攻）",
+      "side": "进攻",
+      "initialSp": 5,
+      "winrate": "卫冕阵容 全分段胜率85到90多之间",
+      "preemptive": "utm开先发",
+      "note": "b站MirVain的\n爆发ut闪避队（进攻）\n卫冕阵容 全分段胜率85到90多之间\nutm开先发\n，抗性要求猫盾90物抗纯血或者全部百分比血量（装备最好是2个数值加一百分比），屁弓双90，utm90物抗，ut90魔抗其他叠攻击，沙拉120物抗其他叠魔法\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\nUT：\n鲁：\n莎拉：\n杰尼斯：\nUT妈：",
+      "members": [
+        {
+          "displayName": "UT",
+          "characterName": "悠丝缇亚",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "爆发ut闪避队（进攻），卫冕阵容 全分段胜率85到90多之间"
+        },
+        {
+          "displayName": "鲁",
+          "characterName": "鲁",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": true,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "抗性要求猫盾90物抗纯血或者全部百分比血量（装备最好是2个数值加一百分比）"
+        },
+        {
+          "displayName": "莎拉",
+          "characterName": "莎赫拉查德",
+          "targetDef": 120,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": true,
+          "preferExWeapon": false,
+          "requirementNote": "沙拉120物抗其他叠魔法"
+        },
+        {
+          "displayName": "杰尼斯",
+          "characterName": "杰尼斯",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "屁弓双90"
+        },
+        {
+          "displayName": "UT妈",
+          "characterName": "奥利维尔",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": true,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "utm开先发，抗性要求猫盾90物抗纯血或者全部百分比血量（装备最好是2个数值加一百分比）"
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_785/h_625/497891/2026/9/9/92053023mv0ngljg.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_627/497891/2026/9/9/86915874mv0nhr7g.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_782/h_628/497891/2026/9/9/07351602mv0nldix.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_775/h_628/497891/2026/9/9/39610120mv0nm5n6.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_779/h_627/497891/2026/9/9/41340185mv0nmx3v.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_26",
+      "title": "b站MirVain的 新6sp防守队（防守）",
+      "side": "防守",
+      "initialSp": 6,
+      "winrate": "",
+      "preemptive": "UT妈和光盾偶像皮开先发！",
+      "note": "b站MirVain的\n新6sp防守队（防守）\nUT妈和光盾偶像皮开先发！\n这个队伍\n适合防没有猫盾的双嘲讽\n，黎伟塔90物抗纯血，暗弓90魔抗，utm90物抗，艾瑞克90物抗，光盾根据自己当前环境选择，艾瑞克可以换泳装沙拉或者尤里\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n艾瑞克：\n暗弓:\n黎维塔：\nUT妈：\n光盾：",
+      "members": [
+        {
+          "displayName": "艾瑞克",
+          "characterName": "艾瑞克",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "暗弓90魔抗"
+        },
+        {
+          "displayName": "暗弓",
+          "characterName": "艾瑞克",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "暗弓90魔抗"
+        },
+        {
+          "displayName": "黎维塔",
+          "characterName": "黎维塔",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": true,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "黎伟塔90物抗纯血"
+        },
+        {
+          "displayName": "UT妈",
+          "characterName": "奥利维尔",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "UT妈和光盾偶像皮开先发！，这个队伍"
+        },
+        {
+          "displayName": "光盾",
+          "characterName": "格兰希特",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "UT妈和光盾偶像皮开先发！，这个队伍"
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_776/h_624/497891/2026/8/30/56634049munqzc4d.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_773/h_622/497891/2026/8/30/86074679munr7gfo.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_771/h_620/497891/2026/8/30/35006012munraut3.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_775/h_624/497891/2026/8/30/80206486munrd32g.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_773/h_623/497891/2026/8/30/77836955munrfbg1.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_28",
+      "title": "b站MirVain的 新版黎维塔强攻队（进攻）",
+      "side": "进攻",
+      "initialSp": 5,
+      "winrate": "",
+      "preemptive": "",
+      "note": "b站MirVain的\n新版黎维塔强攻队（进攻）\n抗性选择黎伟塔90物抗纯血，屁弓90双抗，爱丽杰90魔抗，暗弓90魔抗，风盾90双抗\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n杰尼斯：\n黎维塔：\n爱丽洁：\n莱克莉丝：\n暗弓：",
+      "members": [
+        {
+          "displayName": "杰尼斯",
+          "characterName": "杰尼斯",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "屁弓90双抗"
+        },
+        {
+          "displayName": "黎维塔",
+          "characterName": "黎维塔",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": true,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "新版黎维塔强攻队（进攻），抗性选择黎伟塔90物抗纯血"
+        },
+        {
+          "displayName": "爱丽洁",
+          "characterName": "爱丽洁",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "爱丽杰90魔抗"
+        },
+        {
+          "displayName": "莱克莉丝",
+          "characterName": "莱克莉丝",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "风盾90双抗"
+        },
+        {
+          "displayName": "暗弓",
+          "characterName": "艾瑞克",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "暗弓90魔抗"
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_775/h_625/497891/2026/8/29/70000246mumbmxbv.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_776/h_624/497891/2026/8/29/29859802mumbnwhw.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_780/h_628/497891/2026/8/29/28234028mumbojiu.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_779/h_625/497891/2026/8/29/93923153mumburzh.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_775/h_626/497891/2026/8/29/62974619mumbv7yi.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_30",
+      "title": "b站MirVain的 6SP防守队（防守）",
+      "side": "防守",
+      "initialSp": 6,
+      "winrate": "",
+      "preemptive": "UT妈和光盾偶像皮开先发！",
+      "note": "b站MirVain的\n6SP防守队（防守）\nUT妈和光盾偶像皮开先发！\n爱丽杰90物抗，dj90魔抗，屁弓双90，光盾根据当前环境自行选择，屁弓可以替换任意3sp角色，例如章鱼\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n爱丽洁：\n杰尼斯：\nDJ：\n光盾：\nUT妈：",
+      "members": [
+        {
+          "displayName": "爱丽洁",
+          "characterName": "爱丽洁",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "爱丽杰90物抗"
+        },
+        {
+          "displayName": "杰尼斯",
+          "characterName": "杰尼斯",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "屁弓双90"
+        },
+        {
+          "displayName": "DJ",
+          "characterName": "贝那卡",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "dj90魔抗"
+        },
+        {
+          "displayName": "光盾",
+          "characterName": "格兰希特",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "UT妈和光盾偶像皮开先发！，爱丽杰90物抗"
+        },
+        {
+          "displayName": "UT妈",
+          "characterName": "奥利维尔",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "UT妈和光盾偶像皮开先发！，爱丽杰90物抗"
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_779/h_626/497891/2026/8/17/08455916mu56lxcc.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_782/h_630/497891/2026/8/17/25555555mu56mpet.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_630/497891/2026/8/17/61320414mu56ni4x.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_777/h_626/497891/2026/8/17/61932735mu56oite.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_774/h_624/497891/2026/8/17/30697540mu56pmt2.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_32",
+      "title": "b站MirVain的 11SP防守队（防守）",
+      "side": "防守",
+      "initialSp": 6,
+      "winrate": "",
+      "preemptive": "UT妈开先发制人！",
+      "note": "b站MirVain的\n11SP防守队（防守）\n适合双嘲讽多的环境，偶尔也防的住强攻\nUT妈开先发制人！\n抗性选择沙拉尤里暗弓90物抗700爆伤（沙拉是特例要带爆伤戒指没到也没事），utm90魔抗700爆伤，章鱼90魔抗纯血\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n暗弓：\n莎拉：\n尤里：\n章鱼：\nUT妈：",
+      "members": [
+        {
+          "displayName": "暗弓",
+          "characterName": "艾瑞克",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": true,
+          "preferExWeapon": false,
+          "requirementNote": "抗性选择沙拉尤里暗弓90物抗700爆伤（沙拉是特例要带爆伤戒指没到也没事）"
+        },
+        {
+          "displayName": "莎拉",
+          "characterName": "莎赫拉查德",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": true,
+          "preferExWeapon": false,
+          "requirementNote": "抗性选择沙拉尤里暗弓90物抗700爆伤（沙拉是特例要带爆伤戒指没到也没事）"
+        },
+        {
+          "displayName": "尤里",
+          "characterName": "尤里",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": true,
+          "preferExWeapon": false,
+          "requirementNote": "抗性选择沙拉尤里暗弓90物抗700爆伤（沙拉是特例要带爆伤戒指没到也没事）"
+        },
+        {
+          "displayName": "章鱼",
+          "characterName": "马莫尼勒",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferHp": true,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "章鱼90魔抗纯血"
+        },
+        {
+          "displayName": "UT妈",
+          "characterName": "奥利维尔",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": true,
+          "preferExWeapon": false,
+          "requirementNote": "UT妈开先发制人！，抗性选择沙拉尤里暗弓90物抗700爆伤（沙拉是特例要带爆伤戒指没到也没事）"
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_775/h_626/497891/2026/8/9/30109677mttvz97t.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_773/h_626/497891/2026/8/9/56638170mttw0d7c.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_767/h_625/497891/2026/8/9/58076742mttw14vy.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_773/h_626/497891/2026/8/9/10658470mttwc5fk.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_780/h_624/497891/2026/8/9/05795870mttwdcgz.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_34",
+      "title": "b站MirVain的 猫盾章鱼队（防守）",
+      "side": "防守",
+      "initialSp": 6,
+      "winrate": "大师快40胜率 宗师25胜率上下",
+      "preemptive": "光盾偶像皮开先发制人！",
+      "note": "b站MirVain的\n猫盾章鱼队（防守）\n大师快40胜率 宗师25胜率上下\n光盾偶像皮开先发制人！\n抗性鲁90物抗纯血，泰瑞斯3w物抗血其他堆魔抗或者输出，章鱼90魔抗或者90物抗纯血，风盾双90，光盾抗性根据自己目前环境选择\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n鲁：\n泰瑞丝：\n章鱼：\n莱克莉丝：\n光盾：",
+      "members": [
+        {
+          "displayName": "鲁",
+          "characterName": "鲁",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "猫盾章鱼队（防守），大师快40胜率 宗师25胜率上下"
+        },
+        {
+          "displayName": "泰瑞丝",
+          "characterName": "泰瑞丝",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": true,
+          "preferDps": true,
+          "preferExWeapon": false,
+          "requirementNote": "泰瑞斯3w物抗血其他堆魔抗或者输出"
+        },
+        {
+          "displayName": "章鱼",
+          "characterName": "马莫尼勒",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "猫盾章鱼队（防守），大师快40胜率 宗师25胜率上下"
+        },
+        {
+          "displayName": "莱克莉丝",
+          "characterName": "莱克莉丝",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "风盾双90"
+        },
+        {
+          "displayName": "光盾",
+          "characterName": "格兰希特",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferHp": true,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "光盾偶像皮开先发制人！，抗性鲁90物抗纯血"
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_627/497891/2026/8/2/17546784mtjotiya.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_774/h_625/497891/2026/8/2/98867745mtjouasn.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_777/h_626/497891/2026/8/2/45824513mtjov649.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_777/h_625/497891/2026/8/2/37658590mtjowkdr.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_779/h_624/497891/2026/8/2/90609125mtjoxhdj.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_36",
+      "title": "b站MirVain的 新版戴盾队（进攻）",
+      "side": "进攻",
+      "initialSp": 5,
+      "winrate": "实测日常宗师90胜率",
+      "preemptive": "",
+      "note": "b站MirVain的\n新版戴盾队（进攻）\n实测日常宗师90胜率\n原创为萌新果泥，\n海伦娜章鱼风盾抗性双90，沙拉物抗105，戴安娜90魔抗其他堆魔法力\n（章鱼的最好带魔法暴击项链，加海伦娜的buff可以直接a死没有魔抗的c位，如果是物理的有时候会处理不掉）\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n海伦娜：\n戴安娜：\n莎拉：\n章鱼：\n莱克莉丝：",
+      "members": [
+        {
+          "displayName": "海伦娜",
+          "characterName": "海伦娜",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "海伦娜章鱼风盾抗性双90"
+        },
+        {
+          "displayName": "戴安娜",
+          "characterName": "黛安娜",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": true,
+          "preferExWeapon": false,
+          "requirementNote": "戴安娜90魔抗其他堆魔法力"
+        },
+        {
+          "displayName": "莎拉",
+          "characterName": "莎赫拉查德",
+          "targetDef": 105,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "沙拉物抗105"
+        },
+        {
+          "displayName": "章鱼",
+          "characterName": "马莫尼勒",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "海伦娜章鱼风盾抗性双90"
+        },
+        {
+          "displayName": "莱克莉丝",
+          "characterName": "莱克莉丝",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "海伦娜章鱼风盾抗性双90"
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_573/h_470/497891/2026/7/25/59099336mt89ghdd.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_585/h_472/497891/2026/7/25/16853808mt89i125.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_580/h_470/497891/2026/7/25/33408350mt89jjv0.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_584/h_472/497891/2026/7/25/41407941mt89kbti.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_580/h_471/497891/2026/7/25/39919096mt89kvd6.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_38",
+      "title": "b站MirVain的 爱丽洁强攻队（进攻）",
+      "side": "进攻",
+      "initialSp": 5,
+      "winrate": "大师95胜率 宗师80多胜率上下",
+      "preemptive": "",
+      "note": "b站MirVain的\n爱丽洁强攻队（进攻）\n大师95胜率 宗师80多胜率上下\n思路为萌新果泥，抗性黎伟塔可以选择双90和纯魔抗，屁弓双90或者物抗纯血，90物抗血爱丽捷\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n黎维塔：\n爱丽洁：\n杰尼斯：\n莎拉：\n鲁：",
+      "members": [
+        {
+          "displayName": "黎维塔",
+          "characterName": "黎维塔",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "抗性黎伟塔可以选择双90和纯魔抗"
+        },
+        {
+          "displayName": "爱丽洁",
+          "characterName": "爱丽洁",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "爱丽洁强攻队（进攻），大师95胜率 宗师80多胜率上下"
+        },
+        {
+          "displayName": "杰尼斯",
+          "characterName": "杰尼斯",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": true,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "屁弓双90或者物抗纯血"
+        },
+        {
+          "displayName": "莎拉",
+          "characterName": "莎赫拉查德",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "莎拉：，鲁："
+        },
+        {
+          "displayName": "鲁",
+          "characterName": "鲁",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "鲁："
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_627/497891/2026/7/21/32925489mt2ktaxg.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_779/h_626/497891/2026/7/21/46679303mt2ku8mz.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_775/h_624/497891/2026/7/21/12947672mt2kuvxu.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_625/497891/2026/7/21/82809275mt2kvls2.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_777/h_625/497891/2026/7/21/43818058mt2kwefu.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_40",
+      "title": "b站MirVain的 海伦娜莎拉队（进攻）",
+      "side": "进攻",
+      "initialSp": 5,
+      "winrate": "实测宗师胜率80%左右",
+      "preemptive": "",
+      "note": "b站MirVain的\n海伦娜莎拉队（进攻）\n实测宗师胜率80%左右\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n海伦娜：\n莎拉：\n黎维塔：\n杰尼斯：\nUT妈：",
+      "members": [
+        {
+          "displayName": "海伦娜",
+          "characterName": "海伦娜",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "海伦娜莎拉队（进攻），实测宗师胜率80%左右"
+        },
+        {
+          "displayName": "莎拉",
+          "characterName": "莎赫拉查德",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "海伦娜莎拉队（进攻），实测宗师胜率80%左右"
+        },
+        {
+          "displayName": "黎维塔",
+          "characterName": "黎维塔",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "黎维塔：，杰尼斯："
+        },
+        {
+          "displayName": "杰尼斯",
+          "characterName": "杰尼斯",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "杰尼斯：，UT妈："
+        },
+        {
+          "displayName": "UT妈",
+          "characterName": "奥利维尔",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "UT妈："
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_439/h_352/497891/2026/7/21/97793884mt2jfyvb.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_772/h_627/497891/2026/7/21/33832566mt2jhqi6.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_774/h_626/497891/2026/7/21/65883029mt2jiye7.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_624/497891/2026/7/21/64174740mt2jjiar.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_776/h_625/497891/2026/7/21/76623841mt2jmkue.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_42",
+      "title": "b站MirVain的 猫盾闪避队（进攻）",
+      "side": "进攻",
+      "initialSp": 5,
+      "winrate": "，比较适合拿来练站位，胜率有时候也很可观",
+      "preemptive": "",
+      "note": "b站MirVain的\n猫盾闪避队（进攻）\n闪避队非常吃熟练度，建议jjc有一定基础的玩家玩\n，比较适合拿来练站位，胜率有时候也很可观\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\nUT：\n鲁：\n杰尼斯：\n露比雅：\n章鱼：",
+      "members": [
+        {
+          "displayName": "UT",
+          "characterName": "悠丝缇亚",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "UT：，鲁："
+        },
+        {
+          "displayName": "鲁",
+          "characterName": "鲁",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "猫盾闪避队（进攻），闪避队非常吃熟练度"
+        },
+        {
+          "displayName": "杰尼斯",
+          "characterName": "杰尼斯",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "杰尼斯：，露比雅："
+        },
+        {
+          "displayName": "露比雅",
+          "characterName": "露比雅",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "露比雅：，章鱼："
+        },
+        {
+          "displayName": "章鱼",
+          "characterName": "马莫尼勒",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "章鱼："
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_774/h_624/497891/2026/7/21/75059126mt2js3b0.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_776/h_623/497891/2026/7/21/54174886mt2jsxst.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_777/h_624/497891/2026/7/21/35481645mt2jv48s.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_625/497891/2026/7/21/01440915mt2jw7kk.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_775/h_623/497891/2026/7/21/40840330mt2jx19z.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_44",
+      "title": "b站MirVain的 魔法妹妹队（进攻）",
+      "side": "进攻",
+      "initialSp": 5,
+      "winrate": "实测大师胜率90左右，宗师只有80上下。",
+      "preemptive": "",
+      "note": "b站MirVain的\n魔法妹妹队（进攻）\n原创作者：我曾踏风而来。\n实测大师胜率90左右，宗师只有80上下。\ndj没爆发就正常放原皮循环，沙拉和魅魔t3可以看对面站位来调技能顺序\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n海伦娜：\n莎拉：\n杰尼斯：\nDJ：\n魅魔：",
+      "members": [
+        {
+          "displayName": "海伦娜",
+          "characterName": "海伦娜",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "海伦娜：，莎拉："
+        },
+        {
+          "displayName": "莎拉",
+          "characterName": "莎赫拉查德",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "沙拉和魅魔t3可以看对面站位来调技能顺序，pvp对装备要求较高"
+        },
+        {
+          "displayName": "杰尼斯",
+          "characterName": "杰尼斯",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "杰尼斯：，DJ："
+        },
+        {
+          "displayName": "DJ",
+          "characterName": "贝那卡",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "dj没爆发就正常放原皮循环，沙拉和魅魔t3可以看对面站位来调技能顺序"
+        },
+        {
+          "displayName": "魅魔",
+          "characterName": "伊柯利普斯",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "沙拉和魅魔t3可以看对面站位来调技能顺序，pvp对装备要求较高"
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_774/h_621/497891/2026/7/21/21094801mt2k31qo.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_781/h_626/497891/2026/7/21/39822272mt2k4rgb.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_775/h_625/497891/2026/7/21/81316861mt2k5kla.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_776/h_624/497891/2026/7/21/37516479mt2kayu5.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_775/h_623/497891/2026/7/21/01343376mt2kd0c9.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_46",
+      "title": "b站MirVain的 三嘲讽队（防守）",
+      "side": "防守",
+      "initialSp": 6,
+      "winrate": "适合防没有驱散的进攻，大师日常挂机有40左右，宗师20到30",
+      "preemptive": "UT妈和光盾偶像皮开先发制人！",
+      "note": "b站MirVain的\n三嘲讽队（防守）\n适合防没有驱散的进攻，大师日常挂机有40左右，宗师20到30\nUT妈和光盾偶像皮开先发制人！\n原创@萌新果泥，抗性要求光盾，赛尔，风盾全部双90，utm物抗纯输出，沙拉魔抗纯输出，要求满爆，爆伤没到700之前全叠爆伤，沙拉和utm可以互换位置\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n莎拉：\nUT妈：\n莱克莉斯：\n赛尔：\n光盾：",
+      "members": [
+        {
+          "displayName": "莎拉",
+          "characterName": "莎赫拉查德",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": true,
+          "preferExWeapon": false,
+          "requirementNote": "沙拉魔抗纯输出"
+        },
+        {
+          "displayName": "UT妈",
+          "characterName": "奥利维尔",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "UT妈和光盾偶像皮开先发制人！，原创@萌新果泥"
+        },
+        {
+          "displayName": "莱克莉斯",
+          "characterName": "莱克莉斯",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "莱克莉斯：，赛尔："
+        },
+        {
+          "displayName": "赛尔",
+          "characterName": "赛尔",
+          "targetDef": 90,
+          "targetMres": 90,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "赛尔，风盾全部双90"
+        },
+        {
+          "displayName": "光盾",
+          "characterName": "格兰希特",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "UT妈和光盾偶像皮开先发制人！，原创@萌新果泥"
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_775/h_625/497891/2026/7/21/22756455mt2khu7p.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_621/497891/2026/7/21/65362271mt2kj6qx.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_780/h_629/497891/2026/7/21/67381245mt2kk9mr.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_776/h_627/497891/2026/7/21/46187308mt2klg22.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_776/h_627/497891/2026/7/21/56141449mt2knfn2.png"
+      ]
+    }
+  ],
+  "colosseum": {
+    "title": "黄金竞技场攻略（S51~S52）",
+    "sourceUrl": "https://www.gamekee.com/zsca2/684719.html",
+    "dataDate": "2026-12-07",
+    "summary": "新玩法来咯，跟魔兽一个级别的奖励，每个人都必须玩！\n注意：黄金竞技场角色练度不吃装备！吃等级，破度，潜力和觉醒，以及新系统爆发，记得开三倍速！！！\n推荐大家还是以拿完低保作为首要目标！大伙还是以自身的练度和当前的匹配环境进行阵容的选择！\nPS：清不要无脑抄阵容！最好也不要一上来直接自动战斗一百场，这样非常不利于发现问题并解决，现版本所有的阵容都有时效性，会随着整体环境变化导致不好用，胜率低，如果出现这种情况的话可以多尝试几套阵容。\n非异常赛季以外，低保线为蓝宝石一往上，把每期竞技场任务做完还能拿到900代币，大伙别忘记打呀~\n好感度系统更新之后，大家注意要拉一拉角色的好感度！！\n因为满好感度会给游戏全局的暴击率加成，类似于收藏集的加成；\n现每赛季修改角色费用cost，抄作业记得看时间抄最新的\n也欢迎评论区的高分大佬分享自己的阵容，我看到后会收录到此主题帖内。\n阵容由up主：这里是一只赫子提供，兄弟们可以去up主页关注一下：\n点击这里\n往期保底是做完竞技场任务，结算时前10%蓝宝石一，但是因为新赛季俊C往商店新加了火种这个道具，导致原先可以搬空商店的兑换道具数量增加了，如果还是蓝宝石一的话就只能少换金币或者粉末了；如果要填平的话得550÷4，每期打到宗师三才行，难度太高所以还是推荐大家先把每期的火种、抽数、水晶啥的换完再换金币和粉尘！\n悲报：目前测试下来技能爆发能应用在黄金竞技场里的，且黄金竞技场里SP无限，导致爆发系统的增加SP消耗的负面效果在这个模式没有任何的影响，是一个纯粹的数值加强，这意味着会给环境带来巨大的破坏；\n之前黄金竞技场不吃装备数值还能维持一个虚假的平衡，事实上+0服装和+5服装数值差距也是巨大的，但是大部分玩家不是全+5服装所以体感不明显，且爆发系统出来后每个人都可以换，氪佬以后等俊C卖礼包更是可以把这些角色爆发全搞出来，这种最简单加数值的才是最恐怖的，以后低分段吃保底的攻略只会越来越难做，很可能会迎来数值崩坏时代...\n那么大家好这里是一只赫子，以后由我给大家更新黄金竞技场的板块内容！\n总所周知，因为现在的黄金竞技场更新，在各大玩家的不断探索下，阵容已经不断的完善，就我目前的游戏经验来看，我将其大致分为三种类型的队伍：\n反击队\n通常以辅助类+反击类技能角色为主，战斗过程大致为先给角色加BUFF提供伤害加成和护盾，等待对方打过来反击对面的角色为主要战斗手段。\n连击队\n通常以拥有连击数高+范围大类技能角色为主，战斗过程大致为用大面积或层数高的技能快速破坏对面的阵容为主要战斗手段。\n固伤队\n通常以单次伤害高，但覆盖范围小类技能角色为主，战斗过程大致为用高伤害的技能稳定击杀对面的角色为主要战斗手段。\n当然上述的分类仅仅是一个非常笼统的说法，其中不乏有非常多的变体阵容，具体情况需要具体判断，但总体上来说大部分情况下的克制关系是：固伤队→反击队→连击队→固伤队。\n所以大家在战斗的过程中，如果被一些阵容克制，而这些阵容在匹配环境中比较多的时候，千万不要头铁一直硬打，灵活变换阵容才是上分的好方式！也欢迎大家在评论区踊跃分享自己的阵容，我会将反响比较好的阵容加入主题帖内，感谢大家的反馈！！\n高胜率阵容（s53）﻿12月3日更新\n混合肉队\n角色配置：\n自然之爪鲁 /\n机器人女王莱克莉斯、\n奇迹圣诞马莫尼勒\n(#new)\n、\n堕落之星安洁莉卡\n角色要求：\n堕落之星安洁莉卡 点出1火爆发\n阵容简评：\n这套比较适合\n吃低保从1000分开始\n使用。先手庇佑可以选择携带按兵不动或是全肉，各有说法，按兵不动的沉默可以比较有效针对对方后手一号位，全肉则是增加容错；后手则是得带上按兵不动沉默对方先手角色。替换角色要注意cost点数的限制！在当前环境里的表现相当不错，有需要可根据环境微调站位！\n如果环境中水队比较多，就把\n自然之爪鲁\n换成\n机器人女王莱克莉斯\n可以更有效针对水队。\n先攻：\nor\n后攻：\nor\n﻿以下是先前赛季的作业：\n高胜率阵容（s52）﻿11月27日更新\n连击驱散队\n角色配置：\n苍蓝魔女莎拉、\n白缕轻缠木乃伊内肯达莉亚、\n代号S莎拉、\n海洋先锋卢班希亚、\n穿透魔弓艾尼尔、\n白雷尤里\n角色要求：\n苍蓝魔女莎拉 点出1火爆发、\n白缕轻缠木乃伊内肯达莉亚 范围潜、\n穿透魔弓艾尼尔 点出2火爆发\n(2火爆发增加技能范围、非必须)\n阵容简评：\n这套比较适合\n吃低保从1000分开始\n使用。\n比较适合打没有免驱的反击队和肉队，以及大量角色扎堆放置的阵容。\n先手增伤庇佑和大范围高伤害的角色可以快速清理对方的角色，\n如果遇到特别肉的阵容(携带很多抗性以及防护罩庇佑)则换成下面携带宿命之恩的固伤庇佑\n，后手则是带上按兵不动沉默对方先手角色。替换角色要注意cost点数的限制！在当前环境里的表现相当不错，有需要可根据环境微调站位！\n打到1800左右有一套使徒布莱德站第一排的阵容，让暗弓和代号S莎拉 位置互换即可。\n先攻：\nor\n后攻：\n固伤大刀队\n角色配置：\n自然之爪鲁、\n海滨度假伊柯利普斯、\n代号S莎拉、\n穿透魔弓艾尼尔、\nDJ贝娜卡、\n堕落之星安洁莉卡\n角色要求：\n海滨度假伊科利普斯 点出1火爆发、\n穿透魔弓艾尼尔 点出2火爆发\n(2火爆发增加技能范围、非必须)、\nDJ贝娜卡 范围潜\n阵容简评：\n这套比较适合\n中高分段\n使用。2000分后使用会更好，\n可以打环境里的大部分队伍，但极其吃练度，不推荐吃低保使用。\n先手携带固伤庇佑极大程度克制\n携带很多抗性以及防护罩庇佑的肉阵容\n，后手则是带上按兵不动沉默对方先手角色。\n堕落之星安洁莉卡\n可以换成其他角色，主要是第一回合吃伤害的作用，但是要注意cost点数的限制！在当前环境里的表现相当不错，有需要可根据环境微调站位！\n先攻：\n后攻：\n高胜率阵容（s51）﻿11月19日更新\nWiki用户酷酷向小土豆提供的\n低连携爆发队\n打1600-1900的肉光队，还是打1900以上的猫爸反击风队都好用。提尔可以换神ut，出云天花这种30费大范围低连携。教授皮是唯一个30费的驱散皮，没法换。牛牛也可以考虑换大范围皮或者换个驱散皮也行，我这个牛牛是中间有一段想同时吃绑定和和谐相关的庇佑带的，后面换打法了但是牛牛忘换了。站位可以镜像，但是别把教授沙拉和原皮沙拉放一起就行，不然容易被一下把两个驱散角色都打掉，挺伤的。\n先攻：\n后攻：\n高伤大刀队\n角色配置：\n海滨度假伊柯利普斯、\n苍蓝魔女莎拉、\n战场猛兽阿奇拉、\n天鸟御命出云天花、\n被封印的欲望阿奇拉、\n钢铁引擎拉菲娜 /\n星光守护者提尔\n角色要求：\n海滨度假伊科利普斯 点出1火爆发、\n天御鸟命出云天花 点出3火爆发\n(白嫖)\n、\n苍蓝魔女莎拉 点出1火爆发、\n被封印的欲望阿奇拉 点出1火爆发、\n钢铁引擎拉菲娜 范围潜\n阵容简评：\n这套比较适合\n吃低保\n使用。\n比较适合打没有免驱的反击队和肉队，以及大量增益的队伍。\n先手增伤庇佑和大范围高伤害的角色可以快速清理对方的角色，后手则是带上按兵不动沉默对方先手角色。\n天鸟御命出云天花\n和\n钢铁引擎拉菲娜\n可以换其他大范围高伤害的角色，但是要注意cost点数的限制！在当前环境里的表现相当不错，有需要可根据环境微调站位！\n图二的站位同样可以试试，牛牛换成提尔打倒三角也可以针对一些左边放的比较紧凑的阵容，如果打肉光队大魅魔伤害不够的话，把莎拉和大魅魔的位置和顺序都互换一下，让莎拉站前面第一个先出手，应该就能秒掉。\n先攻：\n后攻：\nor\n连击驱散队\n角色配置：\n自然之爪鲁、\n海洋先锋卢班希亚、\n苍蓝魔女莎拉、\n泳池派对莎拉、\n代号S莎拉、\n穿透魔弓艾尼尔、\n神射手内肯达莉亚\n角色要求：\n苍蓝魔女莎拉 点出1火爆发、\n穿透魔弓艾尼尔 点出2火爆发\n(2火爆发增加技能范围、非必须)、\n神射手内肯达莉亚 范围潜\n阵容简评：\n这套比较适合\n吃低保\n使用。\n比较适合打没有免驱的反击队和肉队，以及大量增益的队伍。\n先手连击庇佑和大范围高伤害的角色可以快速清理对方的角色，后手则是带上按兵不动沉默对方先手角色，让\n自然之爪鲁吃第一波伤害，\n海洋先锋卢班希亚\n和\n神射手内肯达莉亚\n可以换其他大范围高伤害的角色，但是要注意cost点数的限制！在当前环境里的表现相当不错，有需要可根据环境微调站位！\n先攻：\n后攻：\n高胜率阵容（s49）﻿11月5日更新\n混合爆伤队\n角色配置：\n小红帽鲁、\n苍蓝魔女莎拉、\nDJ贝娜卡、\n天鸟御命出云天花、\n海滨度假伊科利普斯、\n钢铁引擎拉菲娜、\n被封印的欲望阿奇拉\n角色要求",
+    "images": [
+      "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/11/4/403649.png",
+      "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_64/h_64/897819/2026/6/10/75887611mrduu7op.png",
+      "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_64/h_64/897819/2026/6/10/49301954mrdutbga.png",
+      "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_64/h_64/897819/2026/6/10/00699889mrduy1z4.png",
+      "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_64/h_64/897819/2026/6/10/57229313mrduqw5f.png",
+      "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_64/h_64/897819/2026/6/10/07578502mrduqces.png",
+      "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_64/h_64/897819/2026/6/10/57229313mrduqw5f.png",
+      "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_64/h_64/897819/2026/6/10/00699889mrduy1z4.png",
+      "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_64/h_64/897819/2026/6/10/49301954mrdutbga.png",
+      "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_64/h_64/897819/2026/6/10/07578502mrduqces.png"
+    ]
+  }
+}

@@ -36,7 +36,9 @@ jobs:
 
       - name: Scrape latest GameKee & browndust2.wiki data
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        run: python3 scraper/fetch_all.py
+        run: |
+          python3 scraper/fetch_all.py
+          python3 scraper/fetch_meta_guides.py
 
       - name: Commit updated data if changed
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'

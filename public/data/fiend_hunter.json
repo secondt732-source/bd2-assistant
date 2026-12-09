@@ -1,0 +1,195 @@
+{
+  "contentId": 733349,
+  "title": "本期魔兽（暗）",
+  "bossElement": "暗",
+  "weaknessElement": "光",
+  "bossDamageType": "物理",
+  "lowBarDamage": "1.7e",
+  "despairDamage": "20.7e",
+  "intro": "毫无疑问是我们神UT的定制魔兽，兄弟们觉得能成为悠天帝的可能吗？\n\n仅需神UT双皮+1无专，即可轻松绝望！这期是最近最简单的魔兽，如果只是打过困难拿满奖励的话，仅需一个神UT即可轻松打满！\n这期魔兽低保（打过困难）需要打 1.7e 伤害，打过绝望（极难）需要打 20.7e 伤害\n这期魔兽是物理伤害，需要全员穿物抗装备~\n（轴持续更新中~）\n萌新服装，爆发不齐全的话，最好不要抄代码，因为这个代码是自己的练度必须全部跟代码对上才行（破度，爆发，潜能），sp需要严格对上！！除非都是老登，否则很难抄到破度完全一样的阵容，兼容性非常非常差！",
+  "rotations": [
+    {
+      "id": "fh_733349_15",
+      "category": "标准轴",
+      "title": "攻略组CprilKat的 神UT标准轴（74e+）",
+      "estimatedDamage": "74e+",
+      "battleCode": "FHA7JE3P8G",
+      "configText": "攻略组CprilKat的\n神UT标准轴（74e+）\n此轴适合服装更齐全的宝子抄，是这次魔兽的标准轴\n此轴打的\n挑战难度\n队伍代码：\nFHA7JE3P8G\n（如复制不上请手动输入）\n配置：\n神UT：3622/366.56%（66C）绑圣诞皮\n输出：神UT圣诞+3，命运+5\n辅助：全满，好感度全满，\n如使用代码需海伦娜顶级偶像+5\n如SP不足可手动打、少开火，根据自身状况微调。\n如泰瑞丝扛不住需额外穿戴血量装备。\n本轴神UT可不开火，只影响伤害不影响轴。\n1队不需要穿装备，2队只要两套物理防装",
+      "members": [
+        {
+          "characterName": "悠丝缇亚",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "泰瑞丝",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "海伦娜",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_948/h_835/497891/2026/11/4/63626880mx8lq4m5.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_770/h_930/497891/2026/11/4/81022684mx8lqpt7.png"
+      ]
+    },
+    {
+      "id": "fh_733349_17",
+      "category": "标准轴",
+      "title": "B站超高校级的颠佬的 神UT高配标准轴（85e）",
+      "estimatedDamage": "85e",
+      "battleCode": "FH93B6UEBA",
+      "configText": "B站超高校级的颠佬的\n神UT高配标准轴（85e）\n此轴带了天守克蕾西亚，以及优化了1队相关的阵容，用到的火会多一些，伤害也会高一些。\n此轴打的\n挑战难度\n队伍代码：\nFH93B6UEBA\n（如复制不上请手动输入）\n配置：\n海伦娜需要堆部分生命力，穿物抗装备，顶偶+3以上\n小公主开1火，帕莱特+1就够\n用到了克蕾西亚的纠察社，+1够用\n神UT双皮满破，绑圣诞皮\n海伦娜和神UT",
+      "members": [
+        {
+          "characterName": "悠丝缇亚",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "海伦娜",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "布莱德",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "克蕾西亚",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_1028/h_577/497891/2026/11/7/34089801mxcottrn.png"
+      ]
+    },
+    {
+      "id": "fh_733349_19",
+      "category": "标准轴",
+      "title": "攻略组元太的 神UT简单标准轴（72e）",
+      "estimatedDamage": "72e",
+      "battleCode": "FHRYZ53B2Z",
+      "configText": "攻略组元太的\n神UT简单标准轴（72e）\n此轴适合至少全减费，以及配置比较好的宝子抄，本质单队，一队只打了一回合。\n此轴打的挑战难度\n队伍代码：\nFHRYZ53B2Z\n（如复制不上请手动输入）\n配置：\n神Ut双皮+5，63c潜力绑圣诞皮，副词条尽量全攻击力\n辅助基本全满，好感度全满\n辅助正常带全物抗就行",
+      "members": [
+        {
+          "characterName": "悠丝缇亚",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "fh_733349_26",
+      "category": "低保轴和萌新轴",
+      "title": "攻略组元太的 神UT双皮+1无专绝望轴（23e）",
+      "estimatedDamage": "23e",
+      "battleCode": "FH745CX2BZ",
+      "configText": "攻略组元太的\n神UT双皮+1无专绝望轴（23e）\n此轴适合辅助初步抽齐，点出必需爆发，然后神UT双皮齐全的萌新\n此轴打的\n挑战难度\n队伍代码：\nFH745CX2BZ\n（如复制不上请手动输入）\n配置：\n神UT双皮+1无专，63c，潜力绑圣诞皮，副词条尽量全攻击力\n潜能最好全点，原皮点出3级爆发，圣诞点出2级爆发\n辅助潜能最好点满，每期都会用\n1队不需要装备\n2队：神UT绑圣诞皮",
+      "members": [
+        {
+          "characterName": "悠丝缇亚",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_622/h_512/497891/2026/11/3/84218811mx7dq2k4.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_516/h_607/497891/2026/11/3/56725392mx7dqdjg.png"
+      ]
+    },
+    {
+      "id": "fh_733349_32",
+      "category": "三队卷分轴",
+      "title": "accleracter的 三队高配卷分轴（120e+）",
+      "estimatedDamage": "120e+",
+      "battleCode": "FH6UC8D4HG",
+      "configText": "accleracter的\n三队高配卷分轴（120e+）\n此轴适合老登玩家卷排名，用到的火以及输出很多，中登萌新慎抄\n此轴打的\n挑战难度\n队伍代码：\nFH6UC8D4HG\n（如复制不上请手动输入）\n配置：\n输出辅助全满，好感全满\n全员穿物抗装。\n注意尤里，米卡，赛尔需要堆适量生命值！请参考下方装备参考，生命值不能比参考低。\n尤里，绑回归偶像，生命值不能比这个低\n米卡埃拉，绑办公室OL皮，生命值不能比这个低\n赛尔\n神UT，绑圣诞皮",
+      "members": [
+        {
+          "characterName": "悠丝缇亚",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "赛尔",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "尤里",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "米卡埃拉",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_495/h_582/497891/2026/11/4/17042031mx8myny3.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_502/h_584/497891/2026/11/4/35656552mx8mz77b.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_505/h_593/497891/2026/11/4/80115539mx8n0wpu.png"
+      ]
+    }
+  ],
+  "extraCodes": [
+    {
+      "code": "FHHLN7Y3NW",
+      "desc": "小红帽+双+5神UT轴 62.5E"
+    },
+    {
+      "code": "FHRT6VEBFL",
+      "desc": "泳泰+双+5神UT轴 71E"
+    }
+  ],
+  "sourceUrl": "https://www.gamekee.com/zsca2/733349.html",
+  "dataDate": "2026-12-09"
+}
