@@ -220,7 +220,7 @@
       ]
     },
     {
-      "id": "fh_733349_17",
+      "id": "fh_733349_18",
       "category": "标准轴",
       "title": "B站超高校级的颠佬的 神UT高配标准轴（85e）",
       "estimatedDamage": "85e",
@@ -916,7 +916,7 @@
       ]
     },
     {
-      "id": "fh_733349_19",
+      "id": "fh_733349_20",
       "category": "标准轴",
       "title": "攻略组元太的 神UT简单标准轴（72e）",
       "estimatedDamage": "72e",
@@ -1876,7 +1876,7 @@
       "images": []
     },
     {
-      "id": "fh_733349_26",
+      "id": "fh_733349_27",
       "category": "低保轴和萌新轴",
       "title": "攻略组元太的 神UT双皮+1无专绝望轴（23e）",
       "estimatedDamage": "23e",
@@ -2839,12 +2839,208 @@
       ]
     },
     {
-      "id": "fh_733349_32",
+      "id": "fh_733349_33",
       "category": "三队卷分轴",
-      "title": "accleracter的 三队高配卷分轴（120e+）",
+      "title": "Shimonami しもなみ的 三队高配卷分轴（126e+）",
+      "estimatedDamage": "126e+",
+      "battleCode": "",
+      "configText": "Shimonami しもなみ的\n三队高配卷分轴（126e+）\n此轴适合卷排名的抄，应该是最终轴，用到的火非常多，中登萌新慎抄！\n此轴打的\n挑战难度\n队伍代码：暂无\n配置：\n全员满配，好感全满\n装备请严格参考下方装备参考，要不然容易中途死\nUT的防装需要高精炼，海伦娜绑客栈，堆适量生命\n1队：\n2队：\n3队：",
+      "members": [
+        {
+          "characterName": "达丽安",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "黎维塔",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "杰尼斯",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "墨菲亚",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "海伦娜",
+          "role": "辅助/抗伤",
+          "targetDef": 90,
+          "targetMres": 0,
+          "preferDps": false,
+          "preferHp": true
+        }
+      ],
+      "battleFlows": [
+        {
+          "tempId": "881",
+          "spSetting": {
+            "total": 5,
+            "roundAdd": 0
+          },
+          "remark": "",
+          "roundCount": 1,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                {
+                  "pos": 0,
+                  "characterName": "达丽安",
+                  "costumeName": "启示之梦",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/29/215120.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                null,
+                {
+                  "pos": 2,
+                  "characterName": "黎维塔",
+                  "costumeName": "暗黑圣女",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "pos": 3,
+                  "characterName": "杰尼斯",
+                  "costumeName": "水上守护者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/3/120508.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                null,
+                null,
+                null,
+                null,
+                {
+                  "pos": 8,
+                  "characterName": "墨菲亚",
+                  "costumeName": "白日梦兔女郎",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/18/192014.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                null,
+                {
+                  "pos": 10,
+                  "characterName": "海伦娜",
+                  "costumeName": "顶尖偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/708052.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "黎维塔",
+                  "costumeName": "暗黑圣女",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 2,
+                  "characterName": "海伦娜",
+                  "costumeName": "顶尖偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/708052.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 3,
+                  "characterName": "达丽安",
+                  "costumeName": "启示之梦",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/8/29/215120.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 4,
+                  "characterName": "杰尼斯",
+                  "costumeName": "水上守护者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/6/3/120508.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 5,
+                  "characterName": "墨菲亚",
+                  "costumeName": "白日梦兔女郎",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/18/192014.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                }
+              ]
+            }
+          ],
+          "requiredCostumes": [
+            {
+              "characterName": "达丽安",
+              "costumes": [
+                "启示之梦"
+              ]
+            },
+            {
+              "characterName": "黎维塔",
+              "costumes": [
+                "暗黑圣女"
+              ]
+            },
+            {
+              "characterName": "杰尼斯",
+              "costumes": [
+                "水上守护者"
+              ]
+            },
+            {
+              "characterName": "墨菲亚",
+              "costumes": [
+                "白日梦兔女郎"
+              ]
+            },
+            {
+              "characterName": "海伦娜",
+              "costumes": [
+                "顶尖偶像"
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_616/h_509/497891/2026/11/9/70730385mxfy5ncn.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_624/h_510/497891/2026/11/9/63992567mxfy64dq.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_623/h_514/497891/2026/11/9/50825156mxfy6hud.png"
+      ]
+    },
+    {
+      "id": "fh_733349_35",
+      "category": "三队卷分轴",
+      "title": "accleracter的 三队卷分轴（120e+）",
       "estimatedDamage": "120e+",
       "battleCode": "FH6UC8D4HG",
-      "configText": "accleracter的\n三队高配卷分轴（120e+）\n此轴适合老登玩家卷排名，用到的火以及输出很多，中登萌新慎抄\n此轴打的\n挑战难度\n队伍代码：\nFH6UC8D4HG\n（如复制不上请手动输入）\n配置：\n输出辅助全满，好感全满\n全员穿物抗装。\n注意尤里，米卡，赛尔需要堆适量生命值！请参考下方装备参考，生命值不能比参考低。\n尤里，绑回归偶像，生命值不能比这个低\n米卡埃拉，绑办公室OL皮，生命值不能比这个低\n赛尔\n神UT，绑圣诞皮",
+      "configText": "accleracter的\n三队卷分轴（120e+）\n此轴适合老登玩家卷排名，用到的火以及输出很多，中登萌新慎抄\n此轴打的\n挑战难度\n队伍代码：\nFH6UC8D4HG\n（如复制不上请手动输入）\n配置：\n输出辅助全满，好感全满\n全员穿物抗装。\n注意尤里，米卡，赛尔需要堆适量生命值！请参考下方装备参考，生命值不能比参考低。\n尤里，绑回归偶像，生命值不能比这个低\n米卡埃拉，绑办公室OL皮，生命值不能比这个低\n赛尔\n神UT，绑圣诞皮",
       "members": [
         {
           "characterName": "阿里内斯",
@@ -3060,6 +3256,14 @@
     }
   ],
   "extraCodes": [
+    {
+      "code": "FHCLPXYHGJ",
+      "desc": "79亿高连携绝望轴："
+    },
+    {
+      "code": "FH3H9MXKZA",
+      "desc": "39亿无火高连携绝望轴："
+    },
     {
       "code": "FHHLN7Y3NW",
       "desc": "小红帽+双+5神UT轴 62.5E"
