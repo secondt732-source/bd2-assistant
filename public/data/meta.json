@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-15T01:20:31Z",
+  "updatedAt": "2026-12-16T00:58:25Z",
   "counts": {
     "characters": 88,
-    "costumes": 193,
-    "formations": 187,
+    "costumes": 194,
+    "formations": 188,
     "gearCatalog": 152,
     "guides": 5,
     "failed": 0
   },
   "failedSources": [],
   "sourceHashes": {
-    "gamekee_727096": "a184a1ba3d35514a",
+    "gamekee_727096": "ef7e9f8b429d4d8f",
     "gamekee_721512": "3f7e504793308291",
     "gamekee_720274": "681ff18b55f51f91",
     "gamekee_720262": "27d8e54bbfc46f34",
@@ -32,7 +32,7 @@
     "gamekee_593603": "f9eaffa21e58b4ef",
     "gamekee_593531": "2906be9b03512172",
     "gamekee_593608": "43444ed05d0c005c",
-    "gamekee_593601": "e5b024202a3537cc",
+    "gamekee_593601": "7dae05c277e588e3",
     "gamekee_593614": "f91e025fca4199ad",
     "gamekee_593623": "73033dd1c3b8c6ed",
     "gamekee_593626": "882914d339b1dc64",
