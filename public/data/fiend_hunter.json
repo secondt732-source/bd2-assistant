@@ -124,12 +124,269 @@
       ]
     },
     {
-      "id": "fh_740834_23",
+      "id": "fh_740834_21",
+      "category": "标准轴",
+      "title": "啃土大魔王的 神UT单c高配轴（115e）",
+      "estimatedDamage": "115e",
+      "battleCode": "FHYMDNKP6R",
+      "configText": "啃土大魔王的\n神UT单c高配轴（115e）\n适合\n集中资源培养了神UT的玩家\n，但是如果有+0的斐杰双皮，有对应的魔法装备，还是推荐正常玩斐杰。\n队伍代码：FHYMDNKP6R\n配置：\n神UT66c，双皮+5，点出爆发\n辅助基本全满，好感度全满",
+      "members": [
+        {
+          "characterName": "海伦娜",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "伊柯利普斯",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "芮彼泰雅",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "西利亚",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "厄尔比斯",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "神圣悠丝缇亚",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        }
+      ],
+      "battleFlows": [
+        {
+          "tempId": "940",
+          "spSetting": {
+            "total": 0,
+            "roundAdd": 0
+          },
+          "remark": "",
+          "roundCount": 1,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                {
+                  "pos": 2,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                {
+                  "pos": 4,
+                  "characterName": "伊柯利普斯",
+                  "costumeName": "梦中的新娘",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/679187.png",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "pos": 5,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "纯白祝福",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "pos": 6,
+                  "characterName": "西利亚",
+                  "costumeName": "化妆舞会兔女郎",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/558858.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                null,
+                null,
+                null,
+                {
+                  "pos": 10,
+                  "characterName": "厄尔比斯",
+                  "costumeName": "救赎之手",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/971885.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "厄尔比斯",
+                  "costumeName": "救赎之手",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/971885.png",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 2,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 3,
+                  "characterName": "芮彼泰雅",
+                  "costumeName": "纯白祝福",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/812056.webp",
+                  "actionType": "skills",
+                  "sp": 2
+                },
+                {
+                  "order": 4,
+                  "characterName": "西利亚",
+                  "costumeName": "化妆舞会兔女郎",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/72324/2025/2/17/558858.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 5,
+                  "characterName": "伊柯利普斯",
+                  "costumeName": "梦中的新娘",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/679187.png",
+                  "actionType": "skills",
+                  "sp": 4
+                }
+              ]
+            }
+          ],
+          "requiredCostumes": [
+            {
+              "characterName": "海伦娜",
+              "costumes": [
+                "B级偶像"
+              ]
+            },
+            {
+              "characterName": "伊柯利普斯",
+              "costumes": [
+                "梦中的新娘"
+              ]
+            },
+            {
+              "characterName": "芮彼泰雅",
+              "costumes": [
+                "纯白祝福"
+              ]
+            },
+            {
+              "characterName": "西利亚",
+              "costumes": [
+                "化妆舞会兔女郎"
+              ]
+            },
+            {
+              "characterName": "厄尔比斯",
+              "costumes": [
+                "救赎之手"
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_522/h_623/497891/2026/11/21/59287363mxx1cluh.png"
+      ]
+    },
+    {
+      "id": "fh_740834_26",
       "category": "低保轴和萌新轴",
-      "title": "小胖子元太的 斐杰双+0标准低保绝望轴（95e）",
+      "title": "攻略组元太的 斐杰双+0无火低保轴（122e）",
+      "estimatedDamage": "122e",
+      "battleCode": "FH6J5PB4RT",
+      "configText": "攻略组元太的\n斐杰双+0无火低保轴（122e）\n最终优化版的低保轴，更少的资源消耗，更多的伤害！\n本轴打的\n挑战\n难度\n队伍代码：\nFH6J5PB4RT\n（复制不了手动输入）\n3队无火轴代码：\nFH4EBNMKDB\n（复制不了手动输入）\n配置：\n斐杰双皮+0无专，潜能基本点满，无火\n斐杰圣诞皮刚需范围潜能\n克蕾西亚天守尽量爆发潜力点满，每期都要用\n常用辅助的爆发潜力也是尽量点满\n帕莱特原皮刚需点范围",
+      "members": [
+        {
+          "characterName": "克蕾西亚",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        }
+      ],
+      "battleFlows": [
+        {
+          "tempId": "942",
+          "spSetting": {
+            "total": 15,
+            "roundAdd": 4
+          },
+          "remark": "",
+          "roundCount": 1,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "actionOrder": []
+            }
+          ],
+          "requiredCostumes": []
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_622/h_506/497891/2026/11/21/73161897mxx71v9m.png"
+      ]
+    },
+    {
+      "id": "fh_740834_28",
+      "category": "低保轴和萌新轴",
+      "title": "攻略组元太的的 斐杰双+0爆发低保轴（95e）",
       "estimatedDamage": "95e",
       "battleCode": "FHW628NU5J",
-      "configText": "小胖子元太的\n斐杰双+0标准低保绝望轴（95e）\n垫了两队，不过2队只打了一回合，用到的角色都是常用角色，应该都有。斐杰双皮开了2级爆发，可以不开爆发，只会少伤害\n本轴打的\n挑战\n难度\n队伍代码：\nFHW628NU5J\n（复制不了的话请手动输入）\n配置：\n斐杰双皮+0无专，都开了2级爆发（可以不开）\n斐杰圣诞皮刚需范围潜能\n克蕾西亚天守尽量爆发潜力点满，每期都要用\n常用辅助的爆发潜力也是尽量点满\n帕莱特原皮刚需点范围\n1队，只有芮彼要防装\n2队不需要装备\n3队：",
+      "configText": "攻略组元太的的\n斐杰双+0爆发低保轴（95e）\n垫了两队，不过2队只打了一回合，用到的角色都是常用角色，应该都有。斐杰双皮开了2级爆发，可以不开爆发，只会少伤害\n本轴打的\n挑战\n难度\n队伍代码：\nFHW628NU5J\n（复制不了的话请手动输入）\n配置：\n斐杰双皮+0无专，都开了2级爆发（可以不开）\n斐杰圣诞皮刚需范围潜能\n克蕾西亚天守尽量爆发潜力点满，每期都要用\n常用辅助的爆发潜力也是尽量点满\n帕莱特原皮刚需点范围\n1队，只有芮彼要防装\n2队不需要装备\n3队：",
       "members": [
         {
           "characterName": "海伦娜",
@@ -335,7 +592,7 @@
       ]
     },
     {
-      "id": "fh_740834_26",
+      "id": "fh_740834_31",
       "category": "低保轴和萌新轴",
       "title": "夜雨星寞的 低配斐杰垫队自动轴（打过绝望）",
       "estimatedDamage": "",
@@ -529,7 +786,7 @@
       ]
     },
     {
-      "id": "fh_740834_32",
+      "id": "fh_740834_37",
       "category": "三队卷分轴",
       "title": "accleracter的 高配卷分3队轴（437e+）",
       "estimatedDamage": "437e+",
@@ -606,7 +863,7 @@
       ]
     },
     {
-      "id": "fh_740834_34",
+      "id": "fh_740834_39",
       "category": "三队卷分轴",
       "title": "accleracter的 高配3队轴（408e+）",
       "estimatedDamage": "408e+",
@@ -652,7 +909,7 @@
       ]
     },
     {
-      "id": "fh_740834_36",
+      "id": "fh_740834_41",
       "category": "三队卷分轴",
       "title": "Mystery1739的 爆发三队轴（378e+）",
       "estimatedDamage": "378e+",
@@ -966,5 +1223,5 @@
     }
   ],
   "sourceUrl": "https://www.gamekee.com/zsca2/740834.html",
-  "dataDate": "2026-12-18"
+  "dataDate": "2026-12-21"
 }
