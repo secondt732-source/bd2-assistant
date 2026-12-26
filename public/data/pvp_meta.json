@@ -1,11 +1,425 @@
 {
-  "sectionTitle": "新版本pvp推荐阵容（26年11月23日更新）",
+  "sectionTitle": "新版本pvp推荐阵容（26年12月25日更新）",
   "pvpSourceUrl": "https://www.gamekee.com/zsca2/618249.html",
   "pvpTierUrl": "https://www.gamekee.com/zsca2/673845.html",
-  "pvpDate": "2026-11-23",
+  "pvpDate": "2026-12-25",
   "teams": [
     {
       "id": "pvp_618249_10",
+      "title": "MirVain的 单嘲讽先驱强攻（进攻）",
+      "side": "进攻",
+      "initialSp": 5,
+      "winrate": "宗师日常挂机90胜率上下",
+      "preemptive": "",
+      "note": "MirVain的\n单嘲讽先驱强攻（进攻）\n宗师日常挂机90胜率上下\n沙拉，洛琪希90物抗（没有洛琪希可以换猫爸但是站位要大改），风盾，章鱼90双抗，黎伟塔按视频中的配，绑爆伤皮，2个固定血量，6个爆伤 其他全百分比血量\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\n莎拉：\n莱克莉斯：\n黎维塔：\n章鱼：\n洛琪希：",
+      "members": [
+        {
+          "displayName": "罗安",
+          "characterName": "罗安",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "鲁",
+          "characterName": "鲁",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "海伦娜",
+          "characterName": "海伦娜",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "莱维亚",
+          "characterName": "莱维亚",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "泰瑞丝",
+          "characterName": "泰瑞丝",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        }
+      ],
+      "battleFlow": {
+        "tempId": "959",
+        "spSetting": {
+          "total": 0,
+          "roundAdd": 0
+        },
+        "remark": "",
+        "roundCount": 1,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              null,
+              null,
+              null,
+              {
+                "pos": 3,
+                "characterName": "海伦娜",
+                "costumeName": "B级偶像",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              null,
+              {
+                "pos": 5,
+                "characterName": "莱维亚",
+                "costumeName": "田径社社长",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/884086.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "pos": 6,
+                "characterName": "泰瑞丝",
+                "costumeName": "保健部",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/589868.webp",
+                "actionType": "skills",
+                "sp": 3
+              },
+              {
+                "pos": 7,
+                "characterName": "罗安",
+                "costumeName": "名人兔女郎",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/889321.webp",
+                "actionType": "skills",
+                "sp": 6
+              },
+              null,
+              null,
+              null,
+              {
+                "pos": 11,
+                "characterName": "鲁",
+                "costumeName": "白色猫咪",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/17/416212.webp",
+                "actionType": "skills",
+                "sp": 1
+              }
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "罗安",
+                "costumeName": "名人兔女郎",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/889321.webp",
+                "actionType": "skills",
+                "sp": 6
+              },
+              {
+                "order": 2,
+                "characterName": "鲁",
+                "costumeName": "白色猫咪",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/17/416212.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "order": 3,
+                "characterName": "海伦娜",
+                "costumeName": "B级偶像",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "order": 4,
+                "characterName": "莱维亚",
+                "costumeName": "田径社社长",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/884086.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "order": 5,
+                "characterName": "泰瑞丝",
+                "costumeName": "保健部",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/86082/2025/2/17/589868.webp",
+                "actionType": "skills",
+                "sp": 3
+              }
+            ]
+          }
+        ],
+        "requiredCostumes": [
+          {
+            "characterName": "海伦娜",
+            "costumes": [
+              "B级偶像"
+            ]
+          },
+          {
+            "characterName": "莱维亚",
+            "costumes": [
+              "田径社社长"
+            ]
+          },
+          {
+            "characterName": "泰瑞丝",
+            "costumes": [
+              "保健部"
+            ]
+          },
+          {
+            "characterName": "罗安",
+            "costumes": [
+              "名人兔女郎"
+            ]
+          },
+          {
+            "characterName": "鲁",
+            "costumes": [
+              "白色猫咪"
+            ]
+          }
+        ]
+      },
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_782/h_629/497891/2026/11/25/87268453my2u7hd9.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_626/497891/2026/11/25/09263380my2u80ft.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_776/h_625/497891/2026/11/25/55284444my2uav9m.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_776/h_627/497891/2026/11/25/05496039my2ub7kn.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_776/h_626/497891/2026/11/25/50798512my2ubst6.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_12",
+      "title": "MirVain的 闪避猫盾魅魔（进攻）",
+      "side": "进攻",
+      "initialSp": 5,
+      "winrate": "",
+      "preemptive": "",
+      "note": "MirVain的\n闪避猫盾魅魔（进攻）\nut90魔抗纯血，猫盾物抗纯血或者90魔抗，屁弓120魔抗纯血或者双90，章鱼90物抗或者90魔抗，魅魔140物抗\npvp对装备要求较高，请严格参考装备参考！需要把好感度拉满！\n服装释放顺序就在“服装出手顺序”里看就行，站位都是一样的\nUT：\n杰尼斯：\n鲁：\n章鱼：\n魅魔：",
+      "members": [
+        {
+          "displayName": "海伦娜",
+          "characterName": "海伦娜",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "黎维塔",
+          "characterName": "黎维塔",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "神圣悠丝缇亚",
+          "characterName": "神圣悠丝缇亚",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        },
+        {
+          "displayName": "伊柯利普斯",
+          "characterName": "伊柯利普斯",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferHp": true,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": "闪避猫盾魅魔（进攻），ut90魔抗纯血"
+        },
+        {
+          "displayName": "布莱德",
+          "characterName": "布莱德",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferHp": false,
+          "preferDps": false,
+          "preferExWeapon": false,
+          "requirementNote": ""
+        }
+      ],
+      "battleFlow": {
+        "tempId": "958",
+        "spSetting": {
+          "total": 15,
+          "roundAdd": 0
+        },
+        "remark": "本层的凹分主c是神UT，图中面板是1933/578%，破度高的话可以降低面板要求。潜力点满，其他c位保证能秒小怪就行，不要带血量装！",
+        "roundCount": 1,
+        "rounds": [
+          {
+            "roundIndex": 1,
+            "turnLabel": "T1",
+            "extraAdd": 0,
+            "grid": [
+              null,
+              null,
+              null,
+              {
+                "pos": 3,
+                "characterName": "海伦娜",
+                "costumeName": "B级偶像",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              null,
+              {
+                "pos": 5,
+                "characterName": "布莱德",
+                "costumeName": "小公主",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/154009.webp",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "pos": 6,
+                "characterName": "伊柯利普斯",
+                "costumeName": "梦中的新娘",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/679187.png",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "pos": 7,
+                "characterName": "黎维塔",
+                "costumeName": "暗黑圣女",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              null,
+              null,
+              null,
+              {
+                "pos": 11,
+                "characterName": "神圣悠丝缇亚",
+                "costumeName": "找回的命运",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                "actionType": "skills",
+                "sp": 5
+              }
+            ],
+            "actionOrder": [
+              {
+                "order": 1,
+                "characterName": "海伦娜",
+                "costumeName": "B级偶像",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "order": 2,
+                "characterName": "黎维塔",
+                "costumeName": "暗黑圣女",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                "actionType": "skills",
+                "sp": 1
+              },
+              {
+                "order": 3,
+                "characterName": "神圣悠丝缇亚",
+                "costumeName": "找回的命运",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                "actionType": "skills",
+                "sp": 5
+              },
+              {
+                "order": 4,
+                "characterName": "伊柯利普斯",
+                "costumeName": "梦中的新娘",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/5/19/679187.png",
+                "actionType": "skills",
+                "sp": 4
+              },
+              {
+                "order": 5,
+                "characterName": "布莱德",
+                "costumeName": "小公主",
+                "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/11/154009.webp",
+                "actionType": "skills",
+                "sp": 4
+              }
+            ]
+          }
+        ],
+        "requiredCostumes": [
+          {
+            "characterName": "海伦娜",
+            "costumes": [
+              "B级偶像"
+            ]
+          },
+          {
+            "characterName": "布莱德",
+            "costumes": [
+              "小公主"
+            ]
+          },
+          {
+            "characterName": "伊柯利普斯",
+            "costumes": [
+              "梦中的新娘"
+            ]
+          },
+          {
+            "characterName": "黎维塔",
+            "costumes": [
+              "暗黑圣女"
+            ]
+          },
+          {
+            "characterName": "神圣悠丝缇亚",
+            "costumes": [
+              "找回的命运"
+            ]
+          }
+        ]
+      },
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_776/h_627/497891/2026/11/25/04459618my2twjth.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_779/h_627/497891/2026/11/25/28215056my2twxqr.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_779/h_627/497891/2026/11/25/83855575my2txad7.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_776/h_625/497891/2026/11/25/08884415my2txn5y.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_778/h_629/497891/2026/11/25/76907430my2ty1f9.png"
+      ]
+    },
+    {
+      "id": "pvp_618249_14",
       "title": "MirVain的 泳泰单驱散队（防守）",
       "side": "防守",
       "initialSp": 6,
@@ -212,7 +626,7 @@
       ]
     },
     {
-      "id": "pvp_618249_12",
+      "id": "pvp_618249_16",
       "title": "MirVain的 猫盾魅魔强攻队（进攻）",
       "side": "进攻",
       "initialSp": 5,
@@ -419,7 +833,7 @@
       ]
     },
     {
-      "id": "pvp_618249_14",
+      "id": "pvp_618249_18",
       "title": "MirVain的 猫盾爱丽洁队（进攻）",
       "side": "进攻",
       "initialSp": 5,
@@ -626,7 +1040,7 @@
       ]
     },
     {
-      "id": "pvp_618249_16",
+      "id": "pvp_618249_20",
       "title": "MirVain的 大魅魔强攻队（进攻）",
       "side": "进攻",
       "initialSp": 5,
@@ -833,7 +1247,7 @@
       ]
     },
     {
-      "id": "pvp_618249_18",
+      "id": "pvp_618249_22",
       "title": "MirVain的 双嘲讽强攻队（进攻）",
       "side": "进攻",
       "initialSp": 5,
@@ -953,7 +1367,7 @@
       ]
     },
     {
-      "id": "pvp_618249_20",
+      "id": "pvp_618249_24",
       "title": "MirVain的 暗弓爱丽洁强攻队（进攻）",
       "side": "进攻",
       "initialSp": 5,
@@ -1160,7 +1574,7 @@
       ]
     },
     {
-      "id": "pvp_618249_22",
+      "id": "pvp_618249_26",
       "title": "MirVain的 单嘲讽强攻队（进攻）",
       "side": "进攻",
       "initialSp": 5,
@@ -1270,7 +1684,7 @@
       ]
     },
     {
-      "id": "pvp_618249_24",
+      "id": "pvp_618249_28",
       "title": "b站MirVain的 爆发ut闪避队（进攻）",
       "side": "进攻",
       "initialSp": 5,
@@ -1446,7 +1860,7 @@
       ]
     },
     {
-      "id": "pvp_618249_26",
+      "id": "pvp_618249_30",
       "title": "b站MirVain的 新6sp防守队（防守）",
       "side": "防守",
       "initialSp": 6,
@@ -1653,7 +2067,7 @@
       ]
     },
     {
-      "id": "pvp_618249_28",
+      "id": "pvp_618249_32",
       "title": "b站MirVain的 新版黎维塔强攻队（进攻）",
       "side": "进攻",
       "initialSp": 5,
@@ -1910,7 +2324,7 @@
       ]
     },
     {
-      "id": "pvp_618249_30",
+      "id": "pvp_618249_34",
       "title": "b站MirVain的 6SP防守队（防守）",
       "side": "防守",
       "initialSp": 6,
@@ -2670,7 +3084,7 @@
       ]
     },
     {
-      "id": "pvp_618249_32",
+      "id": "pvp_618249_36",
       "title": "b站MirVain的 11SP防守队（防守）",
       "side": "防守",
       "initialSp": 6,
@@ -2770,7 +3184,7 @@
       ]
     },
     {
-      "id": "pvp_618249_34",
+      "id": "pvp_618249_38",
       "title": "b站MirVain的 猫盾章鱼队（防守）",
       "side": "防守",
       "initialSp": 6,
@@ -2977,7 +3391,7 @@
       ]
     },
     {
-      "id": "pvp_618249_36",
+      "id": "pvp_618249_40",
       "title": "b站MirVain的 新版戴盾队（进攻）",
       "side": "进攻",
       "initialSp": 5,
@@ -3184,7 +3598,7 @@
       ]
     },
     {
-      "id": "pvp_618249_38",
+      "id": "pvp_618249_42",
       "title": "b站MirVain的 爱丽洁强攻队（进攻）",
       "side": "进攻",
       "initialSp": 5,
@@ -3284,7 +3698,7 @@
       ]
     },
     {
-      "id": "pvp_618249_40",
+      "id": "pvp_618249_44",
       "title": "b站MirVain的 海伦娜莎拉队（进攻）",
       "side": "进攻",
       "initialSp": 5,
@@ -3491,7 +3905,7 @@
       ]
     },
     {
-      "id": "pvp_618249_42",
+      "id": "pvp_618249_46",
       "title": "b站MirVain的 猫盾闪避队（进攻）",
       "side": "进攻",
       "initialSp": 5,
@@ -3591,7 +4005,7 @@
       ]
     },
     {
-      "id": "pvp_618249_44",
+      "id": "pvp_618249_48",
       "title": "b站MirVain的 魔法妹妹队（进攻）",
       "side": "进攻",
       "initialSp": 5,
@@ -3691,7 +4105,7 @@
       ]
     },
     {
-      "id": "pvp_618249_46",
+      "id": "pvp_618249_50",
       "title": "b站MirVain的 三嘲讽队（防守）",
       "side": "防守",
       "initialSp": 6,

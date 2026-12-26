@@ -383,6 +383,202 @@
     {
       "id": "fh_740834_28",
       "category": "低保轴和萌新轴",
+      "title": "出头鸟丶的 萌新低保轴（75.58e）",
+      "estimatedDamage": "75.58e",
+      "battleCode": "FH6MHLPLGT",
+      "configText": "出头鸟丶的\n萌新低保轴（75.58e）\n用到的辅助都是低破，只有b偶和黎维塔满破，比较适合周年庆入坑的萌新\n队伍代码：FH6MHLPLGT(复制无效可手打输入)\n萌新群：227041422\n配置：\n需要的详细配置请在下方折叠模块处查看~\n阵容角色的关键潜能\n需要的爆发：",
+      "members": [
+        {
+          "characterName": "尤里",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "海伦娜",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        },
+        {
+          "characterName": "神圣悠丝缇亚",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "米卡埃拉",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        },
+        {
+          "characterName": "黎维塔",
+          "role": "辅助/抗伤",
+          "targetDef": 0,
+          "targetMres": 90,
+          "preferDps": false,
+          "preferHp": true
+        }
+      ],
+      "battleFlows": [
+        {
+          "tempId": "956",
+          "spSetting": {
+            "total": 15,
+            "roundAdd": 0
+          },
+          "remark": "本层凹分主c是神UT，面板是1933/578%，图上练度是+2满潜能，另外俩能秒小怪就行，不要带血量装！！！\n有小神官可以替换米卡",
+          "roundCount": 1,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                {
+                  "pos": 2,
+                  "characterName": "尤里",
+                  "costumeName": "白雷",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/256114.webp",
+                  "actionType": "skills",
+                  "sp": 4
+                },
+                {
+                  "pos": 3,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                {
+                  "pos": 5,
+                  "characterName": "神圣悠丝缇亚",
+                  "costumeName": "找回的命运",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                  "actionType": "skills",
+                  "sp": 5
+                },
+                {
+                  "pos": 6,
+                  "characterName": "米卡埃拉",
+                  "costumeName": "神圣者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/27/542354.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "pos": 7,
+                  "characterName": "黎维塔",
+                  "costumeName": "暗黑圣女",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                null,
+                null,
+                null,
+                null
+              ],
+              "actionOrder": [
+                {
+                  "order": 1,
+                  "characterName": "黎维塔",
+                  "costumeName": "暗黑圣女",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/422711.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 2,
+                  "characterName": "海伦娜",
+                  "costumeName": "B级偶像",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/14/254919.webp",
+                  "actionType": "skills",
+                  "sp": 1
+                },
+                {
+                  "order": 3,
+                  "characterName": "神圣悠丝缇亚",
+                  "costumeName": "找回的命运",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/843213.webp",
+                  "actionType": "skills",
+                  "sp": 5
+                },
+                {
+                  "order": 4,
+                  "characterName": "米卡埃拉",
+                  "costumeName": "神圣者",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/497891/2025/2/27/542354.png",
+                  "actionType": "skills",
+                  "sp": 3
+                },
+                {
+                  "order": 5,
+                  "characterName": "尤里",
+                  "costumeName": "白雷",
+                  "icon": "https://cdnimg-v2.gamekee.com/wiki2.0/images/w_256/h_256/50118/157597/2025/2/17/256114.webp",
+                  "actionType": "skills",
+                  "sp": 4
+                }
+              ]
+            }
+          ],
+          "requiredCostumes": [
+            {
+              "characterName": "尤里",
+              "costumes": [
+                "白雷"
+              ]
+            },
+            {
+              "characterName": "海伦娜",
+              "costumes": [
+                "B级偶像"
+              ]
+            },
+            {
+              "characterName": "神圣悠丝缇亚",
+              "costumes": [
+                "找回的命运"
+              ]
+            },
+            {
+              "characterName": "米卡埃拉",
+              "costumes": [
+                "神圣者"
+              ]
+            },
+            {
+              "characterName": "黎维塔",
+              "costumes": [
+                "暗黑圣女"
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_1837/h_732/497891/2026/11/25/31621623my2o2vgs.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_1827/h_862/497891/2026/11/25/30967434my2o58px.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_1747/h_839/497891/2026/11/25/94608394my2o8urd.png"
+      ]
+    },
+    {
+      "id": "fh_740834_30",
+      "category": "低保轴和萌新轴",
       "title": "攻略组元太的的 斐杰双+0爆发低保轴（95e）",
       "estimatedDamage": "95e",
       "battleCode": "FHW628NU5J",
@@ -592,7 +788,7 @@
       ]
     },
     {
-      "id": "fh_740834_31",
+      "id": "fh_740834_33",
       "category": "低保轴和萌新轴",
       "title": "夜雨星寞的 低配斐杰垫队自动轴（打过绝望）",
       "estimatedDamage": "",
@@ -786,7 +982,7 @@
       ]
     },
     {
-      "id": "fh_740834_37",
+      "id": "fh_740834_39",
       "category": "三队卷分轴",
       "title": "accleracter的 高配卷分3队轴（437e+）",
       "estimatedDamage": "437e+",
@@ -863,7 +1059,7 @@
       ]
     },
     {
-      "id": "fh_740834_39",
+      "id": "fh_740834_41",
       "category": "三队卷分轴",
       "title": "accleracter的 高配3队轴（408e+）",
       "estimatedDamage": "408e+",
@@ -909,7 +1105,7 @@
       ]
     },
     {
-      "id": "fh_740834_41",
+      "id": "fh_740834_43",
       "category": "三队卷分轴",
       "title": "Mystery1739的 爆发三队轴（378e+）",
       "estimatedDamage": "378e+",
@@ -1223,5 +1419,5 @@
     }
   ],
   "sourceUrl": "https://www.gamekee.com/zsca2/740834.html",
-  "dataDate": "2026-12-21"
+  "dataDate": "2026-12-25"
 }
