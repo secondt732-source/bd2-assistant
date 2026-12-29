@@ -987,7 +987,7 @@
       "title": "accleracter的 高配卷分3队轴（437e+）",
       "estimatedDamage": "437e+",
       "battleCode": "FHLBCVPNRJ",
-      "configText": "accleracter的\n高配卷分3队轴（437e+）\n优化版的3队轴，使用到了神UT和小公主。\n跟下面轴相比用到的爆发更多，非卷分玩家慎抄！\n队伍代码：\nFHLBCVPNRJ\n（复制不了就手动输入）\n配置：\n全员满配，斐杰68c，绑原皮\n全员穿魔抗装备！\n由于是卷分轴，3队都要穿满装备\n1队：\n2队：\n3队：",
+      "configText": "accleracter的\n高配卷分3队轴（437e+）\n优化版的3队轴，使用到了神UT和小公主。\n跟下面轴相比用到的爆发更多，非卷分玩家慎抄！\n队伍代码：\nFHLBCVPNRJ\n(\n复制不了就手动输入)\n作者的硅基轴：\nFHHR2KYNPW\n(\n复制不了就手动输入)\n配置：\n全员满配，斐杰68c，绑原皮\n全员穿魔抗装备！\n由于是卷分轴，3队都要穿满装备\n1队：\n2队：\n3队：",
       "members": [
         {
           "characterName": "神圣悠丝缇亚",
@@ -1059,7 +1059,7 @@
       ]
     },
     {
-      "id": "fh_740834_41",
+      "id": "fh_740834_42",
       "category": "三队卷分轴",
       "title": "accleracter的 高配3队轴（408e+）",
       "estimatedDamage": "408e+",
@@ -1105,7 +1105,7 @@
       ]
     },
     {
-      "id": "fh_740834_43",
+      "id": "fh_740834_44",
       "category": "三队卷分轴",
       "title": "Mystery1739的 爆发三队轴（378e+）",
       "estimatedDamage": "378e+",
@@ -1419,5 +1419,5 @@
     }
   ],
   "sourceUrl": "https://www.gamekee.com/zsca2/740834.html",
-  "dataDate": "2026-12-25"
+  "dataDate": "2026-12-28"
 }
