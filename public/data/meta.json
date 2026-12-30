@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T06:08:39Z",
+  "updatedAt": "2026-12-30T05:14:11Z",
   "counts": {
     "characters": 88,
-    "costumes": 194,
-    "formations": 188,
+    "costumes": 195,
+    "formations": 189,
     "gearCatalog": 152,
     "guides": 5,
     "failed": 0
@@ -53,7 +53,7 @@
     "gamekee_632282": "0464782cf00e9f7f",
     "gamekee_593577": "a431994429fb24cc",
     "gamekee_593606": "a8f257c96dfe6440",
-    "gamekee_593625": "c7423f5777fb5248",
+    "gamekee_593625": "dfa2066a326d48b0",
     "gamekee_600786": "14af48d3275742c3",
     "gamekee_622875": "affd012fb1222843",
     "gamekee_638795": "217f27c4a0cf7d30",
@@ -100,8 +100,8 @@
     "gamekee_593572": "e231fe2838d301e6",
     "gamekee_guide_613945": "ad4e2cdecd5b97f8",
     "gamekee_guide_634481": "e6473396d3379de9",
-    "bd2wiki_team": "57e2609101f4098d",
-    "bd2wiki_pve": "324eadde7d2deebf",
-    "bd2wiki_pvp": "b306066c9ba15a34"
+    "bd2wiki_team": "c9c540a57f792784",
+    "bd2wiki_pve": "24f8ad008236cf78",
+    "bd2wiki_pvp": "6ba945f21d7f9e42"
   }
 }
